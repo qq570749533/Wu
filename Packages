@@ -3811,17 +3811,17 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.shepgoba.settingswidgets
 Architecture: iphoneos-arm64e
-Version: 1.2.4
+Version: 1.2.4-1
 Section: Tweaks
 Maintainer: shepgoba
-Installed-Size: 512
+Installed-Size: 240
 Depends: mobilesubstrate
 Filename: debs/com.shepgoba.settingswidgets_1.2.4_iphoneos-arm64e.deb
-Size: 32108
-MD5sum: 405fc387c9558eef7fb599c6fa23426f
-SHA1: eb8d821411577a81fb1bca6e17c01eed8fd15535
-SHA256: c073f2775a4e99bfea39f552e05f461c1c568a44bd8848e054214fb8e86cc9f3
-SHA512: d27ffb1da4c6bcc7aa238b1448085de1a4292714402adb22025bb22874812e7007a83e0bf812dcd5f7153ad04a0fbe517bd88a978c4a6ec714e2cfb560029b99
+Size: 31678
+MD5sum: 24cedf0b1f89fbb65244d7f951c6b97d
+SHA1: e1d6c69e1e59fd938f2c7684e435ea4c99d4eba8
+SHA256: c7c53674ca056e06043a8483512357d393cea2205132ac53f51482c13f9bf1d5
+SHA512: 8bc63047b20dbb259b3da8b2ef193183831c2f96bec967b9cb5514e12e7e46151a675844f335b2dece23ce65af2babd22253c8faf95c6126272f84da91861f0d
 Description: 将美观的小部件带到设置的首页！
 Name: SettingsWidgets
 Author: shepgoba
@@ -4080,18 +4080,18 @@ Author: Kyle Howells
 
 Package: com.sini.vitreux
 Architecture: iphoneos-arm64e
-Version: 1.4-1
+Version: 1.4-2
 Section: Tweaks
 Maintainer: 一个人的冬季
-Installed-Size: 7028
+Installed-Size: 812
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 233292
-MD5sum: fb4d1cba11a047ff904e55b51883bc0b
-SHA1: 966ded5e9a39cbf3e0a010e394fd9df0c375380b
-SHA256: 5491128a7fe5cdc366f14a7284b738473dc213eb3ed884300ecae365893e9210
-SHA512: dcf852addc5e9fa9190ceaf2c212cbaf4a995e35d8293ea1318dfa83a31d3b120c7de0fb4097f53a9c55130b3bdbdf797522da94ff98cddcb9cd998cf402a061
+Size: 222624
+MD5sum: 36883ff29bb2cefeac9d9462367dc245
+SHA1: c453c39a7c41f8b62110b00cc8ab03adda0e5990
+SHA256: bb954040de64f7aea10e11b24fa43b931073e2b9f0c0a3d106f70a67f951ff50
+SHA512: 34b8e8640923423acdbc4a0ebe5f9d5bf603682d1df491d41d6a22d8f232be096390ae3840e75f9e0b7069b3287f20ef221f0c1c9c873031cc29ce92dabcacf9
 Description: 仿iOS26液态玻璃
 Name: 液态玻璃
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
@@ -6565,16 +6565,17 @@ icon: https://huayuarc.github.io/icon/Speedster.png
 
 Package: com.sini.vitreuxpopupopaque
 Architecture: iphoneos-arm64e
-Version: 0.0.7
+Version: 0.0.8
 Section: Tweaks
 Maintainer: 一个人的冬季
-Depends: firmware (>= 15.0)
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/补丁完美.deb
-Size: 4748
-MD5sum: af1913f5f265a5fe311084fd61fefdc6
-SHA1: 6b17834b4da513aa0d5944cd30c9a9e48288d6c7
-SHA256: 5c2a48cb168158a16c805256b7b93ab12c89fb3c0440b143ba96ccfe1334680e
-SHA512: 356260465b7ea3e5577a5de2624d0af85ebd943be734c64d31ec522d50dbfa0c3117f8e62dfcd79a59a9c959b98b678aa05043657884b7dffe53282caa0bb05f
+Size: 4680
+MD5sum: 11dc06a591763eefe8196a04548f3f2d
+SHA1: 0ffb1570983636706bfb0a1580185e374408f7da
+SHA256: 3dc7be367ad77567d02c68e028a30fa14cc9ece51fea92bae6bda1e089c3b123
+SHA512: 0a711ac10b1c39ddecd091df839a07ec9975c97b021d4d904299255297f2e64190e3525dd79486df50e83a990bb3113d06b4d2310cd4eebf4e8ff105a2e1a4e4
 Description: 让锁屏弹出的电源选项窗口背景变回不透明的深灰色。
  只管这个弹窗，不会改动手电、相机按钮和底部电池条；
  弹窗关掉后后台自动停止检查，不额外占用资源。
