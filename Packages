@@ -6121,19 +6121,12 @@ Section: Tweaks
 Maintainer: Doimty
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
 Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
-Size: 578744
-MD5sum: 048d283e1f9fe3e2d14ddd86b5da6fcd
-SHA1: 7056c08d13b7d204c44c4885b03362e03ed2fa36
-SHA256: 0c63c2f1f74a5e87ab52d109d8715ab5da0379f62a09d8eb821e4304060b2555
-SHA512: 7d060c29506d1547f88e1ca59a9990f9f132f6ae43c25816f5a152598e01d39cbf289ad11c49ee49c6c718769c15f633ee63d062aab09951b6a3886325121e41
-Description: libhooker在RootHideProcursus下的可选进程与插件配置工具。本产品包含CoolStar开发的软件。仅限Procursus引导环境授权使用。
- * 新增搜索框实时过滤，批量操作仅作用于当前结果。
- * 同包多dylib合并为一条，整组开关联动。
- * 标题优先显示包名，副标题显示包描述；启用置顶、间距加大。
- * 真实图标替代占位图标，本地bundle优先，源索引/depiction兜底，带缓存。
- * 卸载插件后条目实时剔除，计数同步。
- * 点条目查看描述，长按跳转Sileo；归属反查去空格归一，修复前导空格导致跳转失败。
- * 备份支持改名，长按删除。
+Size: 513264
+MD5sum: 071ed4fac00b48d0f09f1499b095d734
+SHA1: 532c0b58e1d7f7b47fa1879cbaeb5c56dcb1ae67
+SHA256: 98a4aeffe0ea5aa94d461215f8fc299a1e108c5edd01f61bb9816e5b5c1b78ec
+SHA512: 287339444832f85e665248dda8883a7589509820eced2cb8a630b93bd6a7139946d650a01f505a5cabcc32e3ea6de15a3e8889840826cf0abac01f8e78cdacb5
+Description: libhooker 在 RootHide Procursus 下的可选进程与插件配置工具。本产品包含 CoolStar 开发的软件，仅限 Procursus 引导环境授权使用。
 Name: libhooker Configurator
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
