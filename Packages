@@ -3082,16 +3082,17 @@ Author: 半生年华&yaowell&Benja Guo
 
 Package: com.local.kbdefault
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.0.2
 Section: Tweaks
 Maintainer: wkk
+Installed-Size: 184
 Depends: mobilesubstrate
 Filename: debs/com.local.kbdefault_0.0.1-10_iphoneos-arm64e.deb
-Size: 6596
-MD5sum: e9f6cf57b207f2ed870cf3d70af0f15b
-SHA1: d47d2baef45baf6b634f1f42cdc5c63bdbb094b0
-SHA256: 3061d7dd9bf0e1b1213bc858c97d0da176fedfb8f59fa2685af9e60270d76403
-SHA512: 93fcd1a6eb1fdcaf9049ebe349d868065332e9a54cf993d81d5dfa79b85d7c32c91479ba74e6677711a9f8001e455a4a6c77257086ef835853b464ceb51cbeba
+Size: 6772
+MD5sum: a016bfaa4073c1a58a5f97de15fc7ccc
+SHA1: bb4ebf4f476629e24eb703e74e7f998b53b22c87
+SHA256: f0816969c22eded0ce3a4a2923b7a570948b0c23c339768822aa95bc821a73f7
+SHA512: c55e88ad069699ebe88151c2d106a8f64fb2a675f79337b9024a17e80e0a6197bf99ff4cab3a2116ee59012b4ebcec52f6e21a74cadf5a096bafe3a9751e5923
 Description: 唤起键盘时第三方输入法优先（密码/安全输入框跳过）。
 Name: 第三方输入法优先
 
