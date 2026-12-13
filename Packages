@@ -3474,16 +3474,17 @@ Author: 半生年华
 
 Package: com.notweakonce
 Architecture: iphoneos-arm64e
-Version: 1.0.0
+Version: 1.0.1
 Section: Tweaks
+Maintainer: wkk
 Installed-Size: 88
 Depends: firmware (>= 16.0), mobilesubstrate
 Filename: debs/com.notweakonce_1.0.0_iphoneos-arm64e.deb
-Size: 4754
-MD5sum: 3ec6d00682cedf59ad9d4f92deecc6b6
-SHA1: fb0b190ff303250ca4c6daf32b7de789e653599b
-SHA256: ccf85e32c41e7121d80e5f5845eaffeb3bb56cecf5c782f264e03df848df97e7
-SHA512: cd8ec7c5e989d8ace6ac3a8231779df0581f0d5f04e5085014404bbc1b376baac716028cc6034e504a4e09ab840f73a0dcae9cbd87e62b013c4958db0d86497e
+Size: 4808
+MD5sum: f57da9c2aed4e0d688f95bc9c81161f9
+SHA1: 0d25c2a1a0dee3e53edfe166a586427fe1355531
+SHA256: 0b71417ad6db606e151bbddb1401f9d600ced43cd63b90299ca0399f78cf4b93
+SHA512: e5db344be5fa34df191a919b79169b2ab3e8347f2f9aa0e09fe489ebf2b0eb77143f5a26791a27ca343d89edaee4bf56d48ed711fd8cfc2233de8374c2495831
 Description: 长按应用图标，本次启动不加载任何插件。
 Name: 长按无插件启动
 
@@ -6099,16 +6100,17 @@ Author: Banana
 
 Package: iya.iapple.siri
 Architecture: iphoneos-arm64e
-Version: 1.1.11-1
+Version: 1.1.11-2
 Section: Tweaks
 Maintainer: 一个人的冬季
+Installed-Size: 1224
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/iya.iapple.siri_1.1.4_iphoneos-arm64e.deb
-Size: 363376
-MD5sum: a971ff93a82c5a1540db83af8baf9cb5
-SHA1: 9985c5bf2fb7fb98260d3f8a224b80f4d70b503b
-SHA256: 67da36de5e4dd3dc528d115b5ca7686814c7736702791a75d8860ef4b47e5e9b
-SHA512: 22cc9ef9b51e3561024d08c08542d47d1de6f0bee8ac5362e28a0a178771e3b60e546d49404cc521ef7ba16367fa74c3198de5e588b0861b07be608c80ad3d58
+Size: 317260
+MD5sum: e0e3a2cad8b63b2862ab48efc25b0af5
+SHA1: 69a913facfb82ef88203b25cc0934ae2d31c9622
+SHA256: 920e00607eca068c3dc1f3635442d8e8df0e39069a234893b2c00e6abc898723
+SHA512: 781d19f9a8a61e9e995c275a881d334e706963b7d824ea1d9122755cccc5700df166a59b18fc8d9d12bcb0cda4bb189df70d2983be2929f9e1e2c50978a9dbc4
 Description: Siri边缘运行发光，保留原生球体
 Name: LiquidSiri
 
