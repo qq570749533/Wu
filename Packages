@@ -3640,16 +3640,17 @@ Icon: https://s1.imagehub.cc/images/2025/01/21/e16a2f8fe58b0bdadf3641c868a71141.
 
 Package: com.p2kdev.applock
 Architecture: iphoneos-arm64e
-Version: 1.1
+Version: 1.1.1
 Section: Tweaks
 Maintainer: P2Kdev
+Installed-Size: 188
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.p2kdev.applock_1.1_iphoneos-arm64e.deb
-Size: 18852
-MD5sum: e45d50e4d9b11e04cd64a25dc5d67c52
-SHA1: 5fcfd8b2e28df7e24442d1af2368e4e8b9e805ff
-SHA256: 0454c919fcc2a74a4aff5e6497a134588aa1905f20a1a035092e31aad3930ed0
-SHA512: 31064f8872a110745b3412b12d6522208b5070b2c30a02aa2f7ad14602274163d9c29070a2e479763ed6c852dbe775fc93018311a1106c7c84532edfb3576f67
+Size: 8628
+MD5sum: 9cd428df7653a7a534ca9d07ea418814
+SHA1: 0232f868ccdc337bce93f618769d2fd4068a82fc
+SHA256: 94b45861f295b0f9c74742bcb6cee03d71f6bbebada7d3cbdc7987e290bb9504
+SHA512: 7f6f020dec94f7042761ff81cab5e13bd7edc14eaa449e528ec60e1e9b695d52e09fe5320c60fd1363d74c2218f872831a1c60a9f774f1d913c49aea5c351739
 Description: 使用面容ID锁定应用程序（界面已汉化）
 Name: AppLock
 Author: P2Kdev
@@ -5139,17 +5140,17 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 
 Package: com.wkk.photohide
 Architecture: iphoneos-arm64e
-Version: 1.0-6
+Version: 1.0-7
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 168
+Installed-Size: 88
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wkk.photohide_1.0-6_iphoneos-arm64e.deb
-Size: 3534
-MD5sum: aca4ee481aa95805e53a0e32f73cd288
-SHA1: cdcb75415013f58ee841bb39b0bfc5d5d3f5ed7f
-SHA256: 3e89d2e9de822858255fac03c72f8bfbe102e404e1893e649c6450679046a49a
-SHA512: c98aeeacc6967e4a0bec1f933722a819bd11b4754267f6a75545b18f36a4f63cc8187358e8513228002422d15aa299bc0ace9e3fa1b74bfbeab2b898a95dd305
+Size: 3536
+MD5sum: 6b6a24be9287f04b11b47aa60381b260
+SHA1: 2408ef9761b6f68ef57e1b975ef76b0bcfdabc23
+SHA256: d7f4520f1b9926a8c81835682c69ddea9e51b5ce6c01fd7e299fe63fe209576b
+SHA512: fa96438d9bdab95d67aa613ce679bc54d108ece9a057641673242edb2b2753ee0669e8ff1185749d84f347d0fc41185831ee6b9dcb47a8cec0c3cb0a06bfbeee
 Description: 隐藏相簿标签页系统智能相簿
  * 隐藏：个人收藏、已隐藏、重复项目、导入项目、截屏
  * 保留：最近项目、最近删除
