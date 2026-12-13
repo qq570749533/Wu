@@ -4638,18 +4638,18 @@ Author: Tsangbaby
 
 Package: com.tsangbaby.kbrc
 Architecture: iphoneos-arm64e
-Version: 1.3.13
+Version: 1.3.13-5
 Section: Tweaks
 Maintainer: Tsangbaby
-Installed-Size: 208
+Installed-Size: 204
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.tsangbaby.kbrc_1.0.3_iphoneos-arm64e.deb
-Size: 22390
-MD5sum: 553e4f117b03fafe7a4c943a4ea1745b
-SHA1: e68d67a9c80fe62aa2ce92ea78ca94a4a2aed52f
-SHA256: 139b1af4bb2373f76ecee232726d2164af508b5a0b63485fa1e2ec1f9efd6241
-SHA512: e5c364e77502e7c4eafeeebdd8c0f37c4226e4f8ffacb7bc0981455c20ec284185a58ce8904e937ac22deb5b664d2e3e163ff87247d18f53d9d0c4a9c0f7e01b
-Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。
+Size: 21716
+MD5sum: 3c8beec2abb915237a8ac52cf5c0dcfd
+SHA1: d48a5d863c299c4b34722431976df4058a5d9fa4
+SHA256: bb41ec534daf6e3c233975d0184139e745899f347f1e5498dd8ece31475d9e50
+SHA512: a7f86837805e68b22e9ee89627825f82211b9b24a159eeabfafa68c356be0b43dd1aad24d1d317d3d10f44b9c60a5ea1277e9ac00d2ef195b1b8998ece8925ab
+Description: 调整面板顶部圆角加磨砂玻璃
 Name: GlassBoard
 Author: Tsangbaby
 
