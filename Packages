@@ -5050,18 +5050,18 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 
 Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64e
-Version: 1.0-6
+Version: 1.0-21
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 559
+Installed-Size: 576
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Filename: debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e.deb
-Size: 160100
-MD5sum: 3e5d5a609871af044863d2af5d6f2fad
-SHA1: 418f7c4190168f9b067d93e162a86663b7b09828
-SHA256: 7d13074ee512a6c27441dcfa0940d4c152603b9824338d0133a1faab75d21aa1
-SHA512: 4d9595730decdda9df95563b587985c2689ed77c437ed52f0e9f35751dd7883ac11d74ddaacc8c3d85d3d308a3f484ea54e75352c6c6e266243e343d9b270ee1
-Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Size: 160120
+MD5sum: 9ffaedaed2401924b8816c7b8ac6e2b7
+SHA1: f55d0ecf0eddca84d0d0566dfd1e5eb427952ba4
+SHA256: e2dd0f4b5ba2dee1894c7e128e84b1460ecb3df66b6ac0f6ceb13432ba692914
+SHA512: bdf29719f3887856099a224d71c4a09bfcfc726f8fe7f51eb377bc2ca4258932c6b9acd6bd5f0c1472eb96015f06bf458ad3043ff82be7816e124c2dc1576ff2
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化，已适配搜狗输入法）
 Name: 键盘小猫
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
