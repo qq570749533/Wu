@@ -5157,28 +5157,25 @@ Description: 隐藏相簿标签页系统智能相簿
 Name: 隐藏系统相簿
 Author: wkk
 
-Package: com.wkk.photohook
+Package: com.wkk.photohide
 Architecture: iphoneos-arm64e
 Version: 1.0-7
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 168
+Installed-Size: 88
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wkk.photohook_1.0-7_iphoneos-arm64e.deb
-Size: 7574
-MD5sum: 2c2c446ef5e862b72f7ac7e8df618351
-SHA1: 15f51a7edc1eebcacd5ab31cc1243829e8cf2eb8
-SHA256: 8170c1d1c1f41b98c4cffdf030706ebe593dfe98f1ec03366169dfbf11492727
-SHA512: 3ac8b764bfeb51ac1ab66aca91afd2ebbeddfc21efe114f9ed6dcefe71041ccbba5aefe7be476d42b47a36f9db4660a0719967f066473b2ef785f8cf0c8860f9
-Description: 相册优化隐藏不需要的页面
- * 跳过删除确认，直接删除照片（最近删除保留）
- * 禁用搜索页与为你推荐页
- * 移除人物与地点相簿
- * 相簿内增加全选按钮
- * 图片可无限放大
-Name: 相册优化
+Size: 3536
+MD5sum: 6b6a24be9287f04b11b47aa60381b260
+SHA1: 2408ef9761b6f68ef57e1b975ef76b0bcfdabc23
+SHA256: d7f4520f1b9926a8c81835682c69ddea9e51b5ce6c01fd7e299fe63fe209576b
+SHA512: fa96438d9bdab95d67aa613ce679bc54d108ece9a057641673242edb2b2753ee0669e8ff1185749d84f347d0fc41185831ee6b9dcb47a8cec0c3cb0a06bfbeee
+Description: 隐藏相簿标签页系统智能相簿
+ * 隐藏：个人收藏、已隐藏、重复项目、导入项目、截屏
+ * 保留：最近项目、最近删除
+ * 默认隐藏，无设置开关
+Name: 隐藏系统相簿
 Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/01/01/e181be0bd44589f6eadb6c2196dc6bb8.jpeg
 
 Package: com.wkk.photox
 Architecture: iphoneos-arm64e
