@@ -3695,26 +3695,27 @@ Name: CPU智能温控(iOS16/17)
 Author: qq391160
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
-Package: com.qq391160.pulloverplus
+Package: com.mlgm.pulloverx
 Architecture: iphoneos-arm64e
-Version: 1.0.567
+Version: 1.64
 Priority: optional
 Section: Tweaks
-Maintainer: qq391160
-Pre-Depends: rootless-compat(>= 0.9)
-Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
-Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Maintainer: mlgm
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro
 Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64e.deb
-Size: 722478
-MD5sum: d39c127b0a567ab260e7ba2a0a7b2c09
-SHA1: 77f55fd3c1c3b5ff49622e685922904ff0e13802
-SHA256: 8d3148324a1a6b20da9f0d529eb04312631e011fe602b173141fa77e52332d63
-SHA512: 3387e0e5c0c1d5bdb899e7695d654a468647e6eaa1088fb933a7bc534d25a44a3803aec284116a56ab6e30a1b8c4053a305a5c6aea1cafe1674b336208317f63
-Description: 此插件基于 PullOver X（原作者 mlgm）与 PullOver Pro 修改；本版为 qq391160 的增强版。
-Name: PullOver Plus
-Author: qq391160（基于 mlgm 的 PullOver X）
+Size: 469058
+MD5sum: 7a523171ad34868ce2e5b35391304731
+SHA1: 3981558ddd3aef5477810e188b3395d7d5949f77
+SHA256: c9313d56228210f410df9c123465bc6b90657151cf7c17284a4d8a5c1499c7ec
+SHA512: b38ac3a53c258800dd0eebf1497be4b4b21e39a588d9170b3542ccaab58bb8a1b1d263eb82ab981cad728c84d7a09f17124be8438ee76bee397822fc3f1a1cbb
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: 快捷分屏
+Author: mlgm
 dev: mlgm
 Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
 
 Package: com.raulsaeed.bhtiktok++
 Architecture: iphoneos-arm64e
