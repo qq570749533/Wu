@@ -1196,17 +1196,17 @@ Author: colby
 
 Package: com.colorblack.wetypematerialglass
 Architecture: iphoneos-arm64e
-Version: 1.2.6-21
+Version: 1.2.6-23
 Section: 输入法皮肤
 Maintainer: colorblack
-Installed-Size: 236
+Installed-Size: 404
 Depends: mobilesubstrate
 Filename: debs/com.colorblack.wetypematerialglass_1.2.6_iphoneos-arm64e.deb
-Size: 21204
-MD5sum: 8b8e9bbf4038c54a772f11df5d867ec3
-SHA1: 7128b7abc40cc9b08d8f0c17f1ca02d486681b55
-SHA256: 24a0548fe06a0f71b1b926bbb05a2094e82877452e56dd7ebd13f5bc432cb68d
-SHA512: e3d46877a4795e2bf23489cec60926f103bdeca0524e706416eab2a7b5d7a1e84fbcf1933ba785755a321f2ba4fa6f3234670209210b73efd46b616a2ba01901
+Size: 23564
+MD5sum: d30c22da0246adb792e5adfee0c0a294
+SHA1: 1771b615e72c12b22cf42a345e6056fd9fe8f395
+SHA256: 1ab7409488835a086918afb7b2cb8f30d297fbb82e604ab3e148c871265d5f05
+SHA512: 5cdefc85c59d7bbfff2df850e5814c12bd4ebec435fc0a07175e726e23cd79a928baa5ba957cc449fb0420179f4673898677e19bff72f0d0b473a1a7e5fbf98f
 Description: 微信输入法启用毛玻璃效果，独立适配浅色Dock风格毛玻璃，同时保留暗黑模式效果。
 Name: 微信输入法毛玻璃效果+圆角12
 Author: colorblack
