@@ -3298,17 +3298,18 @@ Author: Nathan
 
 Package: com.nathan.internalstoragesettings
 Architecture: iphoneos-arm64e
-Version: 1.1.4
+Version: 1.1.5
 Section: Tweaks
 Maintainer: Nathan Senter
-Installed-Size: 68
+Installed-Size: 92
 Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.nathan.internalstoragesettings_1.0.6-diag_iphoneos-arm64e.deb
-Size: 9976
-MD5sum: b26f09d3d678e616bde1383be0759a48
-SHA1: f0191e971407a6a24d780376255697fac601fdf3
-SHA256: ff62bdc63866629af58944c009ee439b97ed55220c5442f619d22f5f6f1f9ea7
-SHA512: 119bfad5d1b7ffefd278c58ad8ef0f90747f4750fcf0c4e467cad8e0670eb7f192b302dfc2319f395f5a803db896dda79f3fd1ba27089039b9fd44e92ca5e570
+Size: 9324
+MD5sum: 9ceb001c9fde84c93832f919b09781fa
+SHA1: 3897c78b2bb9eb37bb6bffeca61e60657e727143
+SHA256: 9be8a033b281e69362e3332f368db51b940301c2429ef9785778166b13526e69
+SHA512: 70d1d6b7ac56b537c68f50aa65db2a0c05c68ac891c00a94a60b59e20351f268301608ed26414b32fdcb6057b0442a7a81a124810ef6e7f12f71530c22329f13
 Description: 调整以启用隐藏存储设置
 Name: InternalStorageSettings
 Author: Nathan Senter
