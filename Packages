@@ -1944,11 +1944,11 @@ Maintainer: SOPPPra
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
 Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.sop.settingsrevamp
 Filename: debs/com.dao.settingsrevamp_3.0.1.1_iphoneos-arm64e.deb
-Size: 371660
-MD5sum: 220ec933848f401c0c2663e67602ae85
-SHA1: 7dad1a3f8524e8732a21e5f1cb855a374ab57d11
-SHA256: 3b471c5bbc59bcaeb02acc11cc7154f35503830d06cf9660da3e12e02a6a521e
-SHA512: c8313814ce322a12bf03f1aeccb42e8b1e369865eb2cf1c194bc28d427f6cf07a7be6de1f40b527ae8447df95eacc64a7b88c97f4e2478dfd5afacd7c9af8256
+Size: 371804
+MD5sum: 078631036636e630e39c53389c37f2be
+SHA1: f369cde27c213e9ebdce4eaf210c77a13ca4b293
+SHA256: 6bfb7a6c9bb63a8fa6f5be927e5556b6feee0adc31075b92d8a3738c63830b48
+SHA512: 3e7c844e13c394f187d821d5283e629dc45eaf01f0fb917615f5fe92a076e25aa5ced5e3a25a66011b1349391106fb923b2b36f491d9244048e989bb7597e778
 Description: 设置自定义、归类插件。
 Author: SOPPPra
 Name: SettingsRevamp(RootHide)
