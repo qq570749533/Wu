@@ -4103,17 +4103,17 @@ Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
 Package: com.sini921.appstoretroller
 Architecture: iphoneos-arm64e
-Version: 0.1.2-11
+Version: 0.1.2-13
 Section: 越狱插件
 Maintainer: SINI
-Installed-Size: 1580
+Installed-Size: 1764
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
 Filename: debs/com.sini921.appstoretroller_0.1.2-11_去作者外链版权横幅_应用商店增强_固化默认.deb
-Size: 272712
-MD5sum: a891191c92939cecd875fa049edadf88
-SHA1: f0f6cf93c2bbaf975fde7f22c4541d28118dd909
-SHA256: f2e437ecc90ad70e8535f6970f50c16519ee58d9750a3cbc3fb4f26eca712729
-SHA512: aa1571c062badd3bec588c92b1e6d651a4a3c15b3f70d6498aa9cf3946e6c6e2d994cc4aae8e9b9d330c9ff8ddeac2e43457224ccdbb3388bb7a0e3849c08bbe
+Size: 283970
+MD5sum: c74cc3bfcf7af41eda3a5e02239b2449
+SHA1: 12f45f74a41815929c69b5993729d8e73d56853b
+SHA256: c7393c66563a85d7a9e334f1bb9784723200d52abee8f4ced57e628590ae88cd
+SHA512: 21491ed2870a3eae803e78916fb5c96ca65120cadc4b8b700c5cebd3d339a614907a2f9e8c733d9073347f970d7732cc1da82b410a0417d22f776fc95554a9d5
 Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
 Name: AppStoreTroller(roothide)
 Author: SINI
