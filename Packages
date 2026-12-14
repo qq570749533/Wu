@@ -4172,17 +4172,17 @@ Author: Afnan Ahmad & SINI
 
 Package: com.sini921.cursorpro
 Architecture: iphoneos-arm64e
-Version: 0.0.1-4
+Version: 0.0.1-5
 Section: 越狱插件
 Maintainer: SINI
-Installed-Size: 460
+Installed-Size: 492
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
 Filename: debs/com.sini921.cursorpro_0.0.1-4_iphoneos-arm64e.deb
-Size: 116290
-MD5sum: 5f50ee7889f729ff2366a811dbd5931d
-SHA1: 73ab2fe79f0e9d4fa1427520cbcdd9de9bee309d
-SHA256: c303ebf042a37134a791fa39e0d58ab3f99b4a2f1c6d9a06f9cd1929277f5bf9
-SHA512: 2cfd1620bcd5573cef6a8c940812a9130131c284761e97a3ee1192d4bca36d5078e46c6b81262815b221469b2fcf5940a3877856597989104578765d3f38ed42
+Size: 52708
+MD5sum: df0ef83f45e51fc230d09086363300d3
+SHA1: 6ccbeef0eb431cc38a843cbc8754476ffb61ffff
+SHA256: 629791ab904786cc7a31ca21ae6e78f63855e6a850454c4c4de6b5ba5dd13c9f
+SHA512: 7226d62c9cc5e3f24aa78e4e602ec930ae273e99bbe6a7ec611e9e625f0bc9d18e5e798045ad98d3cd1b2544c408b7b1964eaa4ec22b3d0c402d871ede703445
 Description: 光标简单优化
 Name: CursorPro(roothide)
 Author: SINI
