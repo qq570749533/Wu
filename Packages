@@ -6183,6 +6183,33 @@ Description: 适用于隐根越狱的原生手电筒改版，支持iOS16至17；
 Name: iOS27手电筒
 Author: wkk
 
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64e
+Version: 9.3.78-1.86
+Section: Tweaks
+Maintainer: Hao
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64e.deb
+Size: 1731232
+MD5sum: 85a66eb81ad35f7ee754d7ea1c884515
+SHA1: 0ba4ed0db216f162fe8295f943833613c9eedf3a
+SHA256: c47003299f4cd4b33adc2462a06b538136aa4f167bbf4cb28ff2fea103d8d80f
+SHA512: aa2fa1598ed70a15e09b1bd66cbdba8b033c4d0b174b93046517635f253dba14313b2d1f206880fa6cd5d13fb4aaf6810c4a20f68e4a6a4af6b0993321c76a50
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
+Name: QQ彩虹糖
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+
 Package: netskao.cccellularrate
 Architecture: iphoneos-arm64e
 Version: 1.1-1
