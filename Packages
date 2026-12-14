@@ -503,16 +503,16 @@ Version: 3.9.0-9
 Section: zqbb Tweaks
 Maintainer: zqbb
 Installed-Size: 13952
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader, launchctl
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
 Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-9_iphoneos-arm64e.deb
-Size: 7833658
-MD5sum: c12853e8e7acc8a3c8eca446ddf8f8db
-SHA1: f9eb9a133b582bc11c9a63dadf99dfa8c51632e2
-SHA256: dccc6bf9e32f8e4dfa0e4360bb8331698fe5d659f89ef2aee915cafa43f7e9ce
-SHA512: 35c13e74343e557c93a33872f2321b790564c51f085c79f59569d6ade935e8e155da1be8fbfaa6b51f1f67b6e1bd877ea0884e1cbf53e89e6ded2624c3c5d553
-Description: 设置memorystatus以避免被系统杀死
+Size: 4015922
+MD5sum: 079956dadb8ca4972ca438d3b6d3db71
+SHA1: 5027b9cec955644b7b94412b8b668531f9c9ab68
+SHA256: 9e1305b93772374a9af322b2bc89776dea9b3711929ca3c6da937b586bb8e336
+SHA512: 425e86ce85426c0eaced0deeabf70189d5add39c0150b2d7844aab7b406b6498bcd9fbb3a324afa0cfe9b89167e7b49d7526dbb6f55f0d4c1805bdff40ebb4b9
+Description: 管理进程内存状态，避免应用被系统结束
 Author: zqbb
-Name: Hello Memory Status
+Name: 进程管理
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
 
