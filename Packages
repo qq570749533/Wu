@@ -4495,6 +4495,27 @@ Name: 位置自动允许一次
 Author: Snail <mu514983786@gmail.com>
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.sop.settingsrevamp
+Architecture: iphoneos-arm64e
+Version: 3.2
+Section: Tweaks
+Maintainer: SOPPPra
+Installed-Size: 235
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Filename: debs/com.sop.settingsrevamp_2.1.1_iphoneos-arm64e.deb
+Size: 52024
+MD5sum: 3a01cd90f9d199bb596c8039c433ed87
+SHA1: 1024d5ff27f5562aefe11044c5075d6e5e490ecf
+SHA256: 3a831e129f8c5e03f621213e57b9bcd96b4cf2cedada709ac623954c446dfa61
+SHA512: 3db74ed1c69982fc923705c3227c9ba25379cc37de9ac17ec1a14407cbc19f3c03604aacde29be3ffb40d0142fd15292cf1a861b0bcf8b5dbc1835c1995913ee
+Description: 自定义 iOS 设置页面，归类分组与外观美化
+Name: SettingsRevamp
+Author: SOPPPra
+Icon: https://i.postimg.cc/ry1s499R/icon-3x.png
+Depiction: https://sopppra.mooo.com/depictions/web/com.sop.settingsrevamp.html
+Sileodepiction: https://sopppra.mooo.com/depictions/com.sop.settingsrevamp.json
+
 Package: com.squidforce.hidenotificationbadges
 Architecture: iphoneos-arm64e
 Version: 0.0.1
