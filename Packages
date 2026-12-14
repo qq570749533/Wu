@@ -4500,15 +4500,15 @@ Architecture: iphoneos-arm64e
 Version: 3.2
 Section: Tweaks
 Maintainer: SOPPPra
-Installed-Size: 235
+Installed-Size: 236
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
 Filename: debs/com.sop.settingsrevamp_2.1.1_iphoneos-arm64e.deb
-Size: 52024
-MD5sum: 3a01cd90f9d199bb596c8039c433ed87
-SHA1: 1024d5ff27f5562aefe11044c5075d6e5e490ecf
-SHA256: 3a831e129f8c5e03f621213e57b9bcd96b4cf2cedada709ac623954c446dfa61
-SHA512: 3db74ed1c69982fc923705c3227c9ba25379cc37de9ac17ec1a14407cbc19f3c03604aacde29be3ffb40d0142fd15292cf1a861b0bcf8b5dbc1835c1995913ee
+Size: 53292
+MD5sum: ed1fdb37a04ff56589422f19316a0e7f
+SHA1: d9674516a28db8791da8ff0053c51406cdadff50
+SHA256: f992f2fd9692c50aa6db2eb37a8fd0c5b870e0ad5940e5aabae7964134a62f2b
+SHA512: 3ef19dec0450d6713b7fb96aa6edb0ce4c6b726afdf3e78f147c4c29a54d1824968d8d7275127ac0d3ea12d6294a0671c115849a5b72b85b82ae27f419e65afa
 Description: 自定义 iOS 设置页面，归类分组与外观美化
 Name: SettingsRevamp
 Author: SOPPPra
