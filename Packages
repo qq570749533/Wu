@@ -3552,20 +3552,21 @@ Icon: https://cydia.ichitaso.com/depiction/ccsupport/icon.png
 
 Package: com.opa334.choicy
 Architecture: iphoneos-arm64e
-Version: 1.5.4-3
-Section: 嗨-系统
+Version: 1.5.5
+Section: Tweaks
 Maintainer: opa334 <opa334@protonmail.com>
-Installed-Size: 1108
-Depends: mobilesubstrate, com.opa334.altlist (>= 1.0.4), preferenceloader
-Conflicts: com.opa334.choicy
+Installed-Size: 1033
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
 Filename: debs/com.opa334.choicy_1.5.4-3_iphoneos-arm64e.deb
-Size: 316224
-MD5sum: 67e44548a8dd0bcbc1d09cd1cccb866a
-SHA1: e550e2948b24ea613c9a2d6c0c2451a2b9554251
-SHA256: a693ed874b8b844648ea93ef643a34549b455f450959313fe14cd8b0d21a07e5
-SHA512: 6194c22c6a2f0c960243d90fd6c48a9f53cce97655fc0c8eb2a9311ba8f55edcf66536a76caba522f0bbfeabd514f39f0b19bb941dcca91f1f1a2d16aba0b798
-Description: 高级插件注入管理工具，支持按进程及全局控制插件加载，并可通过快捷方式临时切换插件状态。
-Name: Choicy(RootHide)
+Size: 340370
+MD5sum: aa9c0d7858a6f5853094a42d10644598
+SHA1: 695d3776d0ae28db928e3ce7eb26f3327d037038
+SHA256: 4cde385d890b9f0da9a314339245fd62e535dd98afc55e8f664986ae2543a577
+SHA512: bbffd4a2c024a9a6b55d57011b3697931e7a536bd607d86aadcdb90e7f017fb1aa0e5c306d89336618911930f65dc92afe76b9c83dd8e8a5f419b8aa343d2a67
+Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
+Name: Choicy屏蔽越狱-Roothide
+Depiction: https://opa334.github.io/depic/Choicy/index.html
 Author: opa334 <opa334@protonmail.com>
 
 Package: com.opa334.crane
