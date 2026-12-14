@@ -3283,15 +3283,15 @@ Architecture: iphoneos-arm64e
 Version: 1.2.5
 Section: Tweaks
 Maintainer: Nathan
-Installed-Size: 348
+Installed-Size: 333
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.nathan.dynamicnotland_1.2.5_iphoneos-arm64e.deb
-Size: 18018
-MD5sum: e6990eaddde87c22855f0ee74fd140c6
-SHA1: ff01d87c17cb9e1bdfc739b3cbae783ce15269b7
-SHA256: b31e2f72f952e537a7583492a548eaec3ff7f09f7d15dbea05fc912350f3680f
-SHA512: b961c9b480c3f088c29986cfa21f55b7b6b83b33e25f871069ad0f1a5d5429449b8d8c465369f05f79d1cc788d8aecea09131341dd7601ec3400d6a270e3d88a
+Size: 18010
+MD5sum: 187ce1cd3554f1eb401e8e55a0adc47e
+SHA1: 1fc07ec1a7b2b93db4ede8b828572cfb30fb49e4
+SHA256: 0cc9e8cc2d8d23babbe7d87b01bb0b35a2868aa7de752d01f1ad947b5bc320da
+SHA512: cbace146812d08116b7f91b408c6946e1b9cfafb49eff5a1d4d13a139678dbdd7879eb5843b96693c8f27a28f69bb540afafb85ba56adb696efc2486800b5359
 Description: 在14 Pro系列中隐藏不使用时的动态岛的调整！
 Name: DynamicNotLand
 Author: Nathan
