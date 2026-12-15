@@ -3543,17 +3543,17 @@ Icon: https://cydia.ichitaso.com/depiction/ccsupport/icon.png
 
 Package: com.opa334.choicy
 Architecture: iphoneos-arm64e
-Version: 9.9.9
+Version: 1.5.5-3
 Section: Tweaks
 Maintainer: opa334 <opa334@protonmail.com>
-Installed-Size: 528
+Installed-Size: 564
 Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
 Filename: debs/com.opa334.choicy_1.5.4-3_iphoneos-arm64e.deb
-Size: 97664
-MD5sum: d6d23240e7a848d30b7c23adf4d0ae1f
-SHA1: 689af884bf2874d6a2ee102314ce1cada00da284
-SHA256: 1ac3c2d5a8dcd4190755d5d5999d7f9de7af494b5b1b27635f3431cd712d6676
-SHA512: 5206c847910272a34dfbab94186f79fff524b8aa0a9cd75c7f5acfd3283f20b34036cf0431acdfeace28695a97f5405177dd944ed2d4222f8ac1b64d6fd546d7
+Size: 106612
+MD5sum: 29cedd20b57217b58385ace7a9218057
+SHA1: d1c5f45c6e141d3839e25b8944a41493d05659fa
+SHA256: df3df7b111ab7b0e6241fbaf40bf124d3e8bf3275adaa312c21df16449694e52
+SHA512: f650cdb244133c32c50631d51dde2151efab556b7e9b8a6c4ff35fd57d109d71460c2cbf47f17f136ed755169b19737d9d275fb5fcc3b709e8112485a42ca532
 Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
 Name: Choicy
 Depiction: https://opa334.github.io/depic/Choicy/index.html
