@@ -614,20 +614,19 @@ SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.inject.manager
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 2.5
-Section: Tweaks
+Section: zqbb Tweaks
 Maintainer: zqbb
-Installed-Size: 232
+Installed-Size: 1120
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0)
 Conflicts: zp.stopautolaunchapps
 Filename: debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
-Size: 50552
-MD5sum: 6c16d77f550cac27b5ea61e9b66b3c1b
-SHA1: bcde3c4d77cfd0e59fa5aa15fb9ab73581784478
-SHA256: 9dd8f382b9793e726e13622ad0e231ed336af8ec170586cd9b435e06ae583c4e
-SHA512: d5a02d9081c07f69808fb871090461f8a507266519453dfe716acb5f056d89413ca102134b5e21b06d4d0643377618cd2df51fb20f24ac6088784c6240e2bc06
-Description: 禁用ios热启动神经网络引擎,别在后台热加载app咯! 
- - 优点:节约内存,少杀后台. 
- - 玄学:减少重启概率
+Size: 254958
+MD5sum: 9ff3658e382c7273059e6f7b8e60def5
+SHA1: a417b2c7aa1e8b41329f23015ecb236ccfda9b10
+SHA256: bf70e961ba56bca2a9e1333f78062e09167e13e91765868624b830e30ce17a7a
+SHA512: 461d79877d554c3cc0b1a5577e07093ec8db8a4d0876da46da252a9fbebebb6f9ea2af5801df3012595edb9eceb0859b2021453cb12a930cbb6dd325fc1f759d
+Description: 别在后台热加载app咯! 
+ - 优点:节约内存,少杀后台.
 Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
