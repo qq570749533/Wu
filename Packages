@@ -620,11 +620,11 @@ Installed-Size: 232
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0)
 Conflicts: zp.stopautolaunchapps
 Filename: debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
-Size: 50556
-MD5sum: 9d73713e1d9430908c9310c5bc84d5d4
-SHA1: d4fb4a53e4cf13b8b80b4204a388563f8ff7b031
-SHA256: a8769e651b11f21955b84b930dad4c0902c117ce0b817fc891927f72cc5e96e4
-SHA512: 39d83d7c67c08bf8bf73f54af2da3dfcad5be42eb22aa332bf956024199ae197cf844c80ddc669dfb2814c4ee0a75aadff37374d1a91516c2c8a66c1f94f9457
+Size: 50552
+MD5sum: 6c16d77f550cac27b5ea61e9b66b3c1b
+SHA1: bcde3c4d77cfd0e59fa5aa15fb9ab73581784478
+SHA256: 9dd8f382b9793e726e13622ad0e231ed336af8ec170586cd9b435e06ae583c4e
+SHA512: d5a02d9081c07f69808fb871090461f8a507266519453dfe716acb5f056d89413ca102134b5e21b06d4d0643377618cd2df51fb20f24ac6088784c6240e2bc06
 Description: 禁用ios热启动神经网络引擎,别在后台热加载app咯! 
  - 优点:节约内存,少杀后台. 
  - 玄学:减少重启概率
