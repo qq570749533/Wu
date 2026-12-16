@@ -6584,6 +6584,23 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 Author: 季伯腾
 
+Package: com.clean.app
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Applications
+Maintainer: kanuo
+Installed-Size: 188
+Depends: firmware (>= 15.0)
+Filename: debs/清理.deb
+Size: 38004
+MD5sum: 63244ef7fcd689fa140135d91d676514
+SHA1: 8352901d2a1a507440683fdb6493b1233a261870
+SHA256: 894942155b5894f185966df9d3db54c36d66ffb7e2169f8e2bcb7a7a9f067de8
+SHA512: 8a2d393498a5181bd255d43c43a5db5b6bb93e98f975e2e2749035692b1fb7437abbdfd005c115c9c9f28d1b2dc1a9750dd0b4753b953a0359759d98fed72c40
+Description: 一款系统快速清理缓存工具，可扫描并清理越狱环境与系统中的缓存、日志与临时文件。
+Name: Clean
+Author: kanuo
+
 Package: com.kalert.tweak
 Architecture: iphoneos-arm64e
 Version: 5.0.2-1+debug
