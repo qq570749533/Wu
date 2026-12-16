@@ -3563,15 +3563,15 @@ Architecture: iphoneos-arm64e
 Version: 1.5.5-3
 Section: Tweaks
 Maintainer: opa334 <opa334@protonmail.com>
-Installed-Size: 564
+Installed-Size: 528
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
 Filename: debs/com.opa334.choicy_1.5.4-3_iphoneos-arm64e.deb
-Size: 108886
-MD5sum: c09ff815a7cb99a58093f8b3a40d00e7
-SHA1: 7149d2ffd1a6c1c54e13a34227ac4d71d34c6eac
-SHA256: 61cdb9d95534b85aa0a5010a718e736778bceee5cbc781cb28e9abc6025a405d
-SHA512: b0137663caeaa65c24f6de9a4f1a08c8cc469e588ffb3884d7ba3ac0c3e010b69939a60f3acc02a65267391212b70b623673350d0f7bb595ddab455d89a367f1
+Size: 107098
+MD5sum: d9853198e033979d88835d7d811a5a1c
+SHA1: d02b561d7a1e60cde009da399394a67155f4fa75
+SHA256: 5a2d694eb763bb7c124f37fdf9af7c1c27752862f5e40dd93616cc029ea16f0d
+SHA512: 0852af3a70154309a53ccb86734ba83410e9201cb38daf1289c73b72760ead31800fe77c15f4fdb6046689d878b362168286f48fb1610863cd9ce208f87e9b4b
 Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
 Name: Choicy
 Depiction: https://opa334.github.io/depic/Choicy/index.html
