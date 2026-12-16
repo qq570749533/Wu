@@ -3547,13 +3547,14 @@ Version: 1.5.5-3
 Section: Tweaks
 Maintainer: opa334 <opa334@protonmail.com>
 Installed-Size: 564
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
 Filename: debs/com.opa334.choicy_1.5.4-3_iphoneos-arm64e.deb
-Size: 106612
-MD5sum: 29cedd20b57217b58385ace7a9218057
-SHA1: d1c5f45c6e141d3839e25b8944a41493d05659fa
-SHA256: df3df7b111ab7b0e6241fbaf40bf124d3e8bf3275adaa312c21df16449694e52
-SHA512: f650cdb244133c32c50631d51dde2151efab556b7e9b8a6c4ff35fd57d109d71460c2cbf47f17f136ed755169b19737d9d275fb5fcc3b709e8112485a42ca532
+Size: 108886
+MD5sum: c09ff815a7cb99a58093f8b3a40d00e7
+SHA1: 7149d2ffd1a6c1c54e13a34227ac4d71d34c6eac
+SHA256: 61cdb9d95534b85aa0a5010a718e736778bceee5cbc781cb28e9abc6025a405d
+SHA512: b0137663caeaa65c24f6de9a4f1a08c8cc469e588ffb3884d7ba3ac0c3e010b69939a60f3acc02a65267391212b70b623673350d0f7bb595ddab455d89a367f1
 Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
 Name: Choicy
 Depiction: https://opa334.github.io/depic/Choicy/index.html
