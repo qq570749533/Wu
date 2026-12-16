@@ -1321,18 +1321,18 @@ Author: crctdd
 
 Package: com.crctdd.dasx
 Architecture: iphoneos-arm64e
-Version: 0.0.3
+Version: 0.0.5
 Section: Tweaks
 Maintainer: crctdd
-Installed-Size: 88
+Installed-Size: 200
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
 Conflicts: cn.zqbb.stopautolaunchapps
 Filename: debs/com.crctdd.dasx_0.0.3_iphoneos-arm64e.deb
-Size: 5452
-MD5sum: d11a7a91a8073490dcaa6f52ad6ff9c5
-SHA1: 85418abb21d96844351e07da1d22b5f7adb717a6
-SHA256: 53ed3f6eef0d2cfa868293d9f036452a6be103f0f285d01d0dac03c37e91f5ca
-SHA512: 5081d3d78ca56fef1deff26117680525634c8bc7991befe2acc59c9e5ab9e2bafa74fae238d32d08c156f9b441303fa22da946f3b16bcf5c4e51db0032bfc866
+Size: 6700
+MD5sum: a6e15d515c98aec87c498287626f654c
+SHA1: 703566172416323654df3c31344e350d23e5b009
+SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
+SHA512: f8002821e967c3f1902452608fe83a0ccfffbeed151f338478ce3cf55ba41da3976afa5e28d785e824505a31f867d8b093486cbc4fc938b67f7af609dad02eda
 Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
 Name: DasX
 Author: crctdd
