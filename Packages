@@ -2249,24 +2249,6 @@ Name: DynamicX
 Author: 半生年华
 Icon: https://abc07968695-a11y.github.io/Sileo/DynamicX.png
 
-Package: com.dyyy.localgift
-Architecture: iphoneos-arm64e
-Version: 1.0-561
-Section: Tweaks
-Maintainer: DYYY
-Installed-Size: 428
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/com.dyyy.localgift_1.0-561_iphoneos-arm64e.deb
-Size: 176214
-MD5sum: 88d416cc82a300d6eab39d14cf050aea
-SHA1: d6ed7cde1f65fd5f10016a3a5b95b18a18da1a8f
-SHA256: 64d86d075a5065fddeae823960e05f06a9012f2ea47902754401f3213227284b
-SHA512: a540e88831a1a5f026412c3e6df0288428b186a55dbeca036f8c763eb2a76e5d0315d5889b7175ce638a06163ae6b5b8d159d9bff84c3bc2d4c5255ddc464267
-Description: 抖音直播间本地刷礼物独立版（零扣钻特效、自定义钻石与公屏财富等级、在线观众榜同步、稀有礼物捕获库）
-Name: boss
-Author: DYYY
-
 Package: com.evgeniy.hotspotvpn
 Architecture: iphoneos-arm64e
 Version: 1.0
