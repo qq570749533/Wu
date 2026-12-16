@@ -5650,6 +5650,23 @@ Name: CellBell
 Author: yaowell & 半生年华
 icon: https://huayuarc.github.io/icon/cellbell.jpg
 
+Package: com.yaowell.cowbellx
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: yaowell
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: debs/com.yaowell.cowbellx_1.0.0_iphoneos-arm64e.deb
+Size: 18942
+MD5sum: bab0e4d99d714604839d2028f495c9de
+SHA1: fc584135865064d261fd4406b4dd462c8e3363db
+SHA256: 43d94873479f09b4b5c6b4a6dc88a5b9d20b729e6d3b3463b701376a73d15885
+SHA512: e8a81117ef2f4b42e7eb9e57d153e2c3c4da2689537fe17c8d42b52a38ebc1e39bdca464be3d82ec094350b8ae28991f73186504fdc191cf2978140acb4cc8ee
+Description: 低电量模块电池显示百分比图标 填充条随电量实时变化。
+Name: CowbellX
+Author: yaowell
+
 Package: com.yaowell.hideavcontrols
 Architecture: iphoneos-arm64e
 Version: 1.1
