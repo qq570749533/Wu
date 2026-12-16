@@ -3711,18 +3711,18 @@ Version: 2.1.8
 Priority: optional
 Section: Tweaks
 Maintainer: qq391160
-Installed-Size: 2359
+Installed-Size: 4924
 Depends: firmware (>= 16.0)
 Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
 Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
 Filename: debs/com.qq391160.cpucore_2.0.999_iphoneos-arm64e.deb
-Size: 497488
-MD5sum: f0ec5e5f6b78c46a4366bffce243236a
-SHA1: b4db0bbaaffa7492a747713369fd2426e6f9fa4d
-SHA256: e201acfeb98620946391268e1555a2b7f44ef81b4362e84890be31a64b8ff0e6
-SHA512: dc2ac32d9323533cd53105ceed5f4a01a6909846217a794243d887892901f37e3b9abba340cf3b6b56a69a1c78cb97d8d23880d930565bd4bf6d31310f444909
+Size: 2000932
+MD5sum: ac50f2d3fb1daa3a39d32e7f623c5f4b
+SHA1: 51c93182442995a80fe746db86469c410187daa0
+SHA256: 02cbe4313f256137137dbcea444900a6a3ed898c8813c9e31ff01aa6df29b9f6
+SHA512: 67b8a794bedeb165240688eae9476bb9051156e4791a64ddf642e4926e5206c7aa9db3774d1c934d0d83dde4aa8ae86f66ce0542b5cd6948ead9710b4bb416ce
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
-Name: 智能温控
+Name: CPU智能温控(iOS16/17)
 Author: qq391160
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
