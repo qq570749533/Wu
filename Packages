@@ -1104,21 +1104,21 @@ Description: 系统计算器预览计算结果
 Name: 计算器预览
 Author: 一个人的冬季
 
-Package: com.ccdatarate
+Package: com.sim
 Architecture: iphoneos-arm64e
-Version: 1.1-34
+Version: 1.1
 Section: Tweaks
 Maintainer: 一个人的冬季
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.ccdatarate_1.1-30_iphoneos-arm64e.deb
-Size: 189316
-MD5sum: 2190603e8d96d596db858251b1a7d443
-SHA1: 6482baa0282abcaebb63a5d77422ec5c03a9fc38
-SHA256: 852e034b6985902a8ec10bcc2f4a0ea313698c1646232e0ce035c20e7683ddc8
-SHA512: 57812416ace991e9f3e2e1e0c53357c03e9bc8676a7ef9baf2130dd2efd959fb381a2cc3c50dc1cd6e259261d7a77b5cc8fa70430c90f1ab8010f33f68ac6146
-Description: SIM切换和5G/4G切换
-Name: CC数据速率切换
+Size: 193454
+MD5sum: deb23ad856779926d94b25d02f59ae9f
+SHA1: 271d33a06c44c0a1cc31744d36902db7c4753644
+SHA256: 9190b10b1afbe9c125e6233e9dc7d4711cb9230f937369b10ffc3ff72b4e0388
+SHA512: 13393733b69e5a86ad9e712d68c70c4a1314429e4f381a50314247d9565d4611bb8c378f1ec76ec928ff29b94e0266be632c7adf216d8c1740801931e09b28d6
+Description: SIM切换和5G/4G切换，需要安装补丁。
+Name: 数据速率切换
 Author: 一个人的冬季
 
 Package: com.ccdnd
