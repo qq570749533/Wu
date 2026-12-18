@@ -3135,17 +3135,17 @@ Author: 半生年华&yaowell&Benja Guo
 
 Package: com.local.kbdefault
 Architecture: iphoneos-arm64e
-Version: 1.0.2
+Version: 1.0.4
 Section: Tweaks
-Maintainer: wkk
-Installed-Size: 184
+Maintainer: 一个人的冬季
+Installed-Size: 72
 Depends: mobilesubstrate
 Filename: debs/com.local.kbdefault_0.0.1-10_iphoneos-arm64e.deb
-Size: 6772
-MD5sum: a016bfaa4073c1a58a5f97de15fc7ccc
-SHA1: bb4ebf4f476629e24eb703e74e7f998b53b22c87
-SHA256: f0816969c22eded0ce3a4a2923b7a570948b0c23c339768822aa95bc821a73f7
-SHA512: c55e88ad069699ebe88151c2d106a8f64fb2a675f79337b9024a17e80e0a6197bf99ff4cab3a2116ee59012b4ebcec52f6e21a74cadf5a096bafe3a9751e5923
+Size: 4688
+MD5sum: e002a311754a74770f96dcc867971482
+SHA1: f03377c0cb26d89174dceda932063679abc01f9e
+SHA256: bcb0864b10f9c188fe667c19c2823fdce0a5cb6dc632fdea3a6ec482e9d7c918
+SHA512: 8c84480f4f1c51adc80f4c11191b0b5d671c2d8b6971266fe1b2d804a0a75b92dadf7318a9dd48d5f9a6545e1917918393debed6bd5693d74648cf23030cde91
 Description: 唤起键盘时第三方输入法优先（密码/安全输入框跳过）。
 Name: 第三方输入法优先
 
