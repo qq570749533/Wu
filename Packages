@@ -61,6 +61,22 @@ Description: 让你的设备免受DarkSword/Coruna漏洞攻击。WebContent流�
 Name: Lockdown-Roothide
 Author: roothide
 
+Package: com.sini.menusleepinject
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: 一个人的冬季
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/MenuSleepInject_1.4.0_arm64e 2.deb
+Size: 12042
+MD5sum: 9277c351ed122ea34cfabfef8e3c6525
+SHA1: beceeb9ca19232dfd389f94d475b8ce595de8b73
+SHA256: 6fb48cdc9f0116ea79022e503938728bf1b063ed71ea99b3667a29bec4fc021e
+SHA512: 16a0220ecb5b4a46b2be5be3bc534e062ca3f540aa9c60feb485566272c22b827798408a31f3979b72fa15df8f068ca4fbdda50239d2fcc56d5ccd9e156eae96
+Description: 电源菜单补丁
+Name: 电源菜单补丁
+
 Package: com.nan.miic
 Architecture: iphoneos-arm64e
 Version: 0.1.0
