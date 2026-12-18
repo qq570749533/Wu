@@ -3987,7 +3987,7 @@ Sponsor: P2KDev
 icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/autofillfix/js.json
 
-Package: com.sini.ccrespring
+Package: com.ccrespring
 Architecture: iphoneos-arm64e
 Version: 2.0.0-33
 Section: Tweaks
@@ -3996,11 +3996,11 @@ Installed-Size: 704
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 13.0), com.opa334.ccsupport
 Filename: debs/com.sini.ccrespring_2.0.0-1_iphoneos-arm64e.deb
-Size: 64764
-MD5sum: 56fb98df7f6b6414adc37d7fdcb65172
-SHA1: 1e4126960dc1d1a5b8407ce504886631359118e8
-SHA256: 359156c19b353b44ee7f4a63162d433547a54201d1166e21ee56a4d0534e0bc8
-SHA512: c76766d3e6425baa5218371acf6dcbc893f4a2a6202097631a9c33678d9be259f0f97bbb6101bac2d867ed67d09d8a9d815e19bb26b9c25fbfc555cfe564a867
+Size: 111702
+MD5sum: 85d44b0125bf71fc4414251a17a43ade
+SHA1: 91801be5233099f7d19b43e8d51155ac92e95a31
+SHA256: 4c4314e5d050974a5038df7ed9acd9d8f8df174f235d060c51acf312fa8a3455
+SHA512: 99eb684968532d4777b3813760943834234db21a8059d1f400ad6d15dce6bbeecfb92752ef5d756d0d67df53efe907320d320b3e1ceb2a46795397cec88b7865
 Description: 控制中心快捷电源菜单（休眠/注销/重启/关机/安全模式/软重启/重启用户空间)
 Name: CCRespring
 Author: Mr.Zhang
