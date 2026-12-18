@@ -22,16 +22,16 @@ Architecture: iphoneos-arm64e
 Version: 4.2.0-beta.1
 Section: Tweaks
 Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
-Installed-Size: 2799
+Installed-Size: 2748
 Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
 Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
 Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
 Filename: debs/EvoCenter_固化默认配置_4.2.0-beta.1.deb
-Size: 895810
-MD5sum: b0f1973a835219ebd112cc3ccc2ce86f
-SHA1: 8cff7cde95771da6fea794ce6b4abd68c9636a8d
-SHA256: c69647b82c91d0bffbfd1c83383155903cffe2d2acebcb45b2bcf5144b748198
-SHA512: 3ce92a73d0aed364fac0a1c76c203e1c5f85f525fef50a377dc037f97ec121997288fbcd33fe2f54e92b9597258d2b1641341c28b67d477e2090c350f8f02dd5
+Size: 602404
+MD5sum: 032b3530b2bdc3e54b7779905c9d4823
+SHA1: ed7d3a024c4b10b23778e9f4dc9b6d6e60053141
+SHA256: 70267e1573f654d454d4bb04878fc96b7d7b9c3e6a9001eae5369632da23e585
+SHA512: 3895c2e2792b7b5cc29b3bfad17d06350f781a1a67f2a8eea5260ff2293deff1fbfd935fda14f2b0c2fb219e64e33e395b84ee4d58dbcccbd7de47e0e54e7b0c
 Homepage: https://eleveny123.github.io/evocenter.html
 Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64e设备专用，arm64设备请下载legacy版本。
  调节模块尺寸、自定义圆角大小和控制中心背景透明度。
