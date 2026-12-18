@@ -1532,19 +1532,19 @@ Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.1.4
 Section: Tweaks
-Maintainer: crctdd&mowang
-Installed-Size: 851
+Maintainer: crctdd
+Installed-Size: 519
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/com.crctdd.memtrim_0.0.3_iphoneos-arm64e.deb
-Size: 74004
-MD5sum: ec2d57ffd51a965e0fba00c51d4eeb0a
-SHA1: 4b846ba032504bbd28978739f86ee1486edb4356
-SHA256: 008df54856320f2278f9ffca6e645148f33f2d33a7c2fb0cd285e26db447dd42
-SHA512: bd743b8fa6cadbe96d596007181e2110ecc237ea2b9216736550bc047dcf0c5dddcd599f8acbb662b084bef9dbb161232fc5fe5aeeb03e488db0e94cba54689d
+Size: 68700
+MD5sum: baf61b6ac8bf8302762f7ab671f4bd6c
+SHA1: 6e097ff5845e1b999ad343177982fc8f5d8149b6
+SHA256: b2931a3f31885285b066d224f10c23a966c3612b34cb9cb3019ad80f73e52b44
+SHA512: f487b5d585126cab0cf6319c87ffd634a973215d7628afaf0e8d50b7ff98cd4fc1d395613e56a35f8223be2fd208400b01240061b368363bca057ef58c7a9121
 Homepage: https://crctdd.github.io/repo/
-Description: MemTrim具有可配置的自动RAM阈值（MB）。
-Name: 内存优化
-Author: crctdd&mowang
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
 
 Package: com.crctdd.mobileslideshowhook
 Architecture: iphoneos-arm64e
