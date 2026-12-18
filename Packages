@@ -6712,14 +6712,14 @@ Architecture: iphoneos-arm64e
 Version: 0.0.8
 Section: Tweaks
 Maintainer: 一个人的冬季
-Installed-Size: 72
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Installed-Size: 56
+Depends: firmware (>= 15.0)
 Filename: debs/补丁完美.deb
-Size: 4680
-MD5sum: 11dc06a591763eefe8196a04548f3f2d
-SHA1: 0ffb1570983636706bfb0a1580185e374408f7da
-SHA256: 3dc7be367ad77567d02c68e028a30fa14cc9ece51fea92bae6bda1e089c3b123
-SHA512: 0a711ac10b1c39ddecd091df839a07ec9975c97b021d4d904299255297f2e64190e3525dd79486df50e83a990bb3113d06b4d2310cd4eebf4e8ff105a2e1a4e4
+Size: 4536
+MD5sum: 55d57624ff708ca5dff2b67571d0f873
+SHA1: 112c7aa6e8f8c08c916f7048ffd9a84cbd52d362
+SHA256: 592768cb78faab4084e171eefc076b835b2d1567cb5d3241178a0236571b333a
+SHA512: 66771731d6c873240e9aef43c1634eac9c020f7cbd1a216e4323bbe9f2441880fb403009c148e5711ab02f95c3721e46e9e9a5731a4824501c1000586a0b5108
 Description: 让锁屏弹出的电源选项窗口背景变回不透明的深灰色。
  只管这个弹窗，不会改动手电、相机按钮和底部电池条；
  弹窗关掉后后台自动停止检查，不额外占用资源。
