@@ -5894,13 +5894,14 @@ Architecture: iphoneos-arm64e
 Version: 0.0.2-1+debug
 Section: Tweaks
 Maintainer: daniel
+Installed-Size: 76
 Depends: mobilesubstrate
 Filename: debs/daniel.batman_0.0.2-1+debug_iphoneos-arm64e.deb
-Size: 12962
-MD5sum: 5c3f26e1e5168624e8cd9b8a056ccd82
-SHA1: a72719797f86fa659c041aa13b2fa8e0c151b186
-SHA256: 00d7d7fbae8a2f0c738b098ab7e7e5f7254a19fd57a4edcdc8736223f004a162
-SHA512: 5e0bee2cfdb56330417724ffa673dae730b5bf00237a4de0010814f09f7e0f38cb25098f2d3920d7fe10474e1e7f4b9da74d29a0fdb14ec25b9f375ccc0d2086
+Size: 7828
+MD5sum: f8aeb644ba29933128696ba4fc186725
+SHA1: a8e82c3ee9812bd0f66d75b50cf5ff50611d5e3b
+SHA256: d843426d0b77750221e964b1f64e6414a9dcf1d62f3df6c79573d8b0eec4c760
+SHA512: d7b2def2c4a752560dcaffdb6e1de889d8a769a20de78f6cabb2c4296d89789b3c82cb7992f8e98b5d9defb6b5fff4bb65d6b42493a027126406a2cae7c9e243
 Description: 显示更多电池信息
 Name: Batman (roothide)
 Author: daniel
