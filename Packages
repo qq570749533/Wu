@@ -2356,6 +2356,25 @@ Description: iOS15-17应用工具
 Name: AppTools
 Author: aReo
 
+Package: com.folder4
+Architecture: iphoneos-arm64e
+Version: 1.3-0
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.folder4_1.3-0_iphoneos-arm64e.deb
+Size: 12482
+MD5sum: c54af1e28cc7a483cb2dd7f4d3a2dd55
+SHA1: 0e99e8b420aba0170188238ebd5753d4fda06d9b
+SHA256: 7af10f86ffc659b87c7541ce6db567095ca9d0ba85c3225592e890835f1e3f91
+SHA512: b6a7b7f401d31babf5001825a742e53e70ef15c2265cfa063a808bbd9d1a4b4cc23b16644e5dd678ab400cd4b1533b018de402078940ec362c4f4b7d26e5e9bf
+Description: 4x4的文件夹布局/隐藏打开后的文件夹背景/打开文件夹内app自动关闭文件夹/调整打开后文件夹布局整体为中心/修复springboard奔溃后文件夹图标剩9个/配合源里文件夹阴影使用将springboard占用压榨到最低。
+Name: Folder4x4
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2026/01/17/9209c2f3055f3d518df1df10d0fee36e.png
+
 Package: com.fouadraheb.appdata
 Architecture: iphoneos-arm64e
 Version: 1.5.0-1
