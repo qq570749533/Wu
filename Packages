@@ -4557,6 +4557,24 @@ Name: 位置自动允许一次
 Author: Snail <mu514983786@gmail.com>
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.sneakycam
+Architecture: iphoneos-arm64e
+Version: 2.2.5-1
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1424
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.sneakycam_2.2.5-1_iphoneos-arm64e.deb
+Size: 141536
+MD5sum: 38831ce66ed1bbff5a18e5e908f903b3
+SHA1: 250c8b9fce6ac8950e5bfd5ff638bc2be879f65d
+SHA256: 5b7793867ea3b6685830a612c74a5c39fcffd8d6dd5479910bfbbbffc073ac30
+SHA512: 433b7ad309ee858cc8ed1e0c92cfa54ab1ee632d50ed7f6f9e0eb857c05ed804c10d85e88a901c48e09aac34a0dbb043c74ba7ddfdedba4e8bb3543e5ab6b057
+Description: iOS 16原生SneakyCam为多巴胺无根和RootHide构建。 SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。长按需要安装补丁
+Name: SneakyCam隐私相机
+Author: Spark
+icon: https://huayuarc.github.io/icon/SneakyCam.png
+
 Package: com.sop.settingsrevamp
 Architecture: iphoneos-arm64e
 Version: 3.2
