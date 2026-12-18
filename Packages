@@ -3820,6 +3820,22 @@ Tag: role::developer
 Name: PatchLoader
 Author: roothide
 
+Package: com.safarix.zh-hans
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: 一个人的冬季
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.safarix.zh-hans_1.0-1_iphoneos-arm64e.deb
+Size: 4108
+MD5sum: 1433d2150279e4887c000505fb72f30e
+SHA1: 6fb3a3293d09e635810cd17aeee14f60824ada05
+SHA256: 700dab09ad0e1b8642db9ba8ef950d7f3c0118d310613bc1bb21d6c1c8c9959f
+SHA512: d12ac44c506f9e842fcc0494b117e97078d1aff412fefc95c653e72710deebe6034278c16718193f2d2211aa352feb1bb2d9466fc4c495c093c3a1e7bfbd9e41
+Description: Safari X 汉化
+Name: Safari X 简体中文
+Author: 一个人的冬季
+
 Package: com.shanlian.auto
 Architecture: iphoneos-arm64e
 Version: 0.0.12-1
