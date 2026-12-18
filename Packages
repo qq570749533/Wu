@@ -1072,18 +1072,18 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
 Package: com.brkr1.tweaks.betterccvpn
 Architecture: iphoneos-arm64e
-Version: 3.8
+Version: 4.9.1.1
 Section: Tweaks
 Maintainer: Ntonia
-Installed-Size: 696
+Installed-Size: 872
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Filename: debs/com.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64e.deb
-Size: 214312
-MD5sum: 88afe28b3642eb9122f284be9300137f
-SHA1: 061b51f142980e726f835c3492c9913cb28e1877
-SHA256: 4ef8db41eb0583d4d92e5177d6b0215e8f439384acdd1ea4f814b072b183d750
-SHA512: 63caecddc9943dba268ced30da0c7a4843902691106552453a6b990092c1c9684c7fadd6c910ab192faa6aed6174e9a1262527c2e2138978fbe3018045cb4a67
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Size: 231216
+MD5sum: c82782ac3f7f688625471ac7d22b663b
+SHA1: d200e4dd7fb1869556f58021dfaad1412fe0d4c7
+SHA256: 6ba55322f2e95bf3085290f4e515354e620881a3f7a55bcc9dd51847c66d8b3f
+SHA512: 40133dbcd5963fe6ef0ea3356165fb67a23b03a9ce2f0540c5edbf7fbe7a1e931b4416d95f88bf2343533e78aab5d8a85a58533d378690314711504e69c39e55
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星（含轨道环）、涟漪开关与 Filza 素材入口。
 Name: VPN切换
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
