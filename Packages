@@ -5889,17 +5889,17 @@ SileoDepiction: https://rootless.002599.xyz/web/com.zqbb.limitcharging
 
 Package: daniel.batman
 Architecture: iphoneos-arm64e
-Version: 0.0.2-1+debug
+Version: 0.0.2-2
 Section: Tweaks
 Maintainer: daniel
-Installed-Size: 76
+Installed-Size: 69
 Depends: mobilesubstrate
-Filename: debs/daniel.batman_0.0.2-1+debug_iphoneos-arm64e.deb
-Size: 7828
-MD5sum: f8aeb644ba29933128696ba4fc186725
-SHA1: a8e82c3ee9812bd0f66d75b50cf5ff50611d5e3b
-SHA256: d843426d0b77750221e964b1f64e6414a9dcf1d62f3df6c79573d8b0eec4c760
-SHA512: d7b2def2c4a752560dcaffdb6e1de889d8a769a20de78f6cabb2c4296d89789b3c82cb7992f8e98b5d9defb6b5fff4bb65d6b42493a027126406a2cae7c9e243
+Filename: debs/daniel.batman_0.0.2-2_iphoneos-arm64e.deb
+Size: 7776
+MD5sum: 16c2264873ed910dd418e920bd434301
+SHA1: a3913422e26484332b7d3ed9f95c64446d50e074
+SHA256: fae1759e41c2e29cfb4187d3c5a8d450cddfaad5a8df08ec3b216482670c0530
+SHA512: 55bcf0a96984ff758355c621c58a4db5a6dcb37b8a190cf4a62e508cfc50df2cc6baed0ab3681afa259fcda557c7349142de9300f4eb59cc6d9d906a8224b3a2
 Description: 显示更多电池信息
 Name: Batman (roothide)
 Author: daniel
