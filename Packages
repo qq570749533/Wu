@@ -4448,17 +4448,17 @@ Author: SINI
 
 Package: com.sini921.randommagic
 Architecture: iphoneos-arm64e
-Version: 0.0.1-6
+Version: 0.0.1-7
 Section: 越狱插件
 Maintainer: SINI
 Installed-Size: 278
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
-Size: 77324
-MD5sum: 2b6c03f0fcca1095a1447583a2874b43
-SHA1: f9cb1e9a20fa222013b8f462bddd2ce0cfdba319
-SHA256: 706cfd506b54764fce0ea433601f61fffbee2c292176abbb0500d58f36446c44
-SHA512: a72b62dc0455ea9e30bed8671da1b7e925548c59519c1270181fb31bad4ead8b4c947684fccf4dc21b4d5cc062d1e3a1381e2c799ac63d5c5c40f0cc89a1c1ba
+Size: 77984
+MD5sum: ca48e981d4ae94bc049258a1069f0520
+SHA1: 1ccc10aa4168081a95d0ba5d6afd24d325c64933
+SHA256: d98b9d37d3d67da787271f3d4d61c39651bbf7eb635500c12514f71681be5f4c
+SHA512: d7d7245c38e7e01bbe21e73868d1d8b74acfb164ed917440c3cc24816fedcdd24ad2140d555b5f93abe02e9878dbadb1c6bda62882681493f7b32b8987a24df1
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Name: 图标动画
 Author: SINI
