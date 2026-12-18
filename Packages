@@ -2621,6 +2621,23 @@ Name: CCSIM
 Author: Huayuarc
 Icon: https://huayuarc.github.io/icon/ccsim.jpg
 
+Package: com.huayuarc.sneakycam.menuhook
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 76
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.huayuarc.sneakycam.menuhook_2.2.5-1_iphoneos-arm64e.deb
+Size: 9560
+MD5sum: 77bbe294ca465c30802b46be98ba710f
+SHA1: 914206c92613016f8bed6e7761236f441903979e
+SHA256: d5b647289b2473d397c0c905a9ec682b5fbab3ae9ee9de24c63697bb5668a716
+SHA512: 513b88828794b0c917419cf4b8144259375ba29f985c03fe840739907e436f6d8c6cac8fb31aac6f1bc31d5371a3d28e0a35d5e1e0f560c7d947de8b2d370ef5
+Description: SneakyCam 隐私相机附属补丁：长按相机 / 录像模块直接开启 / 关闭总开关，不弹任何菜单，仅注入 SpringBoard。配合 SneakyCam 主插件安装使用。
+Name: 隐私相机补丁
+Author: Spark
+
 Package: com.huayuarc.sneakycam
 Architecture: iphoneos-arm64e
 Version: 2.2.5-1
