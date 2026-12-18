@@ -3353,19 +3353,18 @@ Package: com.nathan.internalstoragesettings
 Architecture: iphoneos-arm64e
 Version: 1.1.5
 Section: Tweaks
-Maintainer: Nathan Senter
-Installed-Size: 92
-Pre-Depends: rootless-compat(>= 0.9)
+Maintainer: 一个人的冬季
+Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.nathan.internalstoragesettings_1.0.6-diag_iphoneos-arm64e.deb
-Size: 9324
-MD5sum: 9ceb001c9fde84c93832f919b09781fa
-SHA1: 3897c78b2bb9eb37bb6bffeca61e60657e727143
-SHA256: 9be8a033b281e69362e3332f368db51b940301c2429ef9785778166b13526e69
-SHA512: 70d1d6b7ac56b537c68f50aa65db2a0c05c68ac891c00a94a60b59e20351f268301608ed26414b32fdcb6057b0442a7a81a124810ef6e7f12f71530c22329f13
-Description: 调整以启用隐藏存储设置
-Name: InternalStorageSettings
-Author: Nathan Senter
+Size: 9624
+MD5sum: 4e48fb7c66d38eeecef64cf5a5f20bba
+SHA1: 15ed0680bbd21a1adc18ac6f7a71691176417943
+SHA256: c756383578f8194340501b52eda7e9cc6300847a03a13cc423b25ee94a2eae8b
+SHA512: f219f4aef368df73bbe0f2c84a851c3e273d42dd575fbf65688ecf1643fa9dbd381b845cfbdab68929b09a8af2f6bab0a96701a127dd9c072d0874a2497a4e6e
+Description: 调整以启用隐藏存储设置，并定向汉化 iPhone 储存空间页诊断弹窗、详情页标题与字段行
+Name: 内部存储设置
+Author: 一个人的冬季
 
 Package: com.netskao.batterycycletime
 Architecture: iphoneos-arm64e
