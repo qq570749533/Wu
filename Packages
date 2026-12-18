@@ -1134,6 +1134,24 @@ SHA512: d83e4d4276f042f72cf5feeef8f90147bff610366a885d8c07e6e233ad0f7025d28181a4
 Description: 控制中心专注模式单模块。
 Name: CCDND
 
+Package: com.ccrespring
+Architecture: iphoneos-arm64e
+Version: 2.0.0-1
+Section: Tweaks
+Maintainer: Mr.Zhang
+Installed-Size: 704
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 13.0), com.opa334.ccsupport
+Filename: debs/com.ccrespring_2.0.0-1_iphoneos-arm64e.deb
+Size: 111714
+MD5sum: 5c438061cc4297089927e93b8dcb11e8
+SHA1: 1d3ec591ae63d3a57398f1f2b1002291a24c70c5
+SHA256: eb866c24d7b01028871d25e65418de1229347d4e8fd23c5da1b82f4ec163a0a7
+SHA512: 77a78fe8f5e207d5a4c902f77e78900269f96922401aa0761ce938105bfd6c19d2e94626991d3b3c6c132d94571e4a4d5465f6794b046b8de3dd05e692f9f313
+Description: 控制中心快捷电源菜单（休眠/注销/重启/关机/安全模式/软重启/重启用户空间)，需要安装补丁。
+Name: CCRespring
+Author: Mr.Zhang
+
 Package: com.chargelimiter.mod
 Architecture: iphoneos-arm64e
 Version: 1.17.5
