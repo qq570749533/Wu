@@ -3135,19 +3135,20 @@ Author: 半生年华&yaowell&Benja Guo
 
 Package: com.local.kbdefault
 Architecture: iphoneos-arm64e
-Version: 1.0.4
+Version: 1.0.5
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 72
 Depends: mobilesubstrate
 Filename: debs/com.local.kbdefault_0.0.1-10_iphoneos-arm64e.deb
-Size: 4688
-MD5sum: e002a311754a74770f96dcc867971482
-SHA1: f03377c0cb26d89174dceda932063679abc01f9e
-SHA256: bcb0864b10f9c188fe667c19c2823fdce0a5cb6dc632fdea3a6ec482e9d7c918
-SHA512: 8c84480f4f1c51adc80f4c11191b0b5d671c2d8b6971266fe1b2d804a0a75b92dadf7318a9dd48d5f9a6545e1917918393debed6bd5693d74648cf23030cde91
+Size: 4856
+MD5sum: 2335dcf13fb936bd34fc8f2171e45fa5
+SHA1: 34e10d3fcd89a9184d7c4944b72b07005723888c
+SHA256: 3f7bd972d74d4532085893cbb008a535d83f3e4f18e4c0f67ae8046a2fc85ac1
+SHA512: 8a4541e08c816ea2da310441958e0e7b6d75692bd294c68965edbfd38fd1af8e2e21400da781bda7a4884413691a39aba945f609cb41d3161888a20edae73526
 Description: 唤起键盘时第三方输入法优先（密码/安全输入框跳过）。
 Name: 第三方输入法优先
+Author: 一个人的冬季
 
 Package: com.meo.awemenoads
 Architecture: iphoneos-arm64e
