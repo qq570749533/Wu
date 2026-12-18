@@ -100,19 +100,19 @@ Icon: https://s1.imagehub.cc/images/2025/01/06/75dc8800d1c97029204392465be466b4.
 
 Package: com.sini.qpbatteryglass
 Architecture: iphoneos-arm64e
-Version: 0.0.7
+Version: 0.0.8
 Section: Tweaks
 Maintainer: 一个人的冬季
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/QPBatteryGlass_0.0.1.deb
-Size: 8514
-MD5sum: 190cd57445a52042f0c1f7dc4cca73c4
-SHA1: e147311b16544e48172fe4baf2326bdd5e8532f1
-SHA256: a5b2251dab868e85b8fec6c0876e541fdc00fb6793271ad78e96c7039c9a4211
-SHA512: d60320a06a060581bb8a37241ebc002f08a9b5238fb1c4a18863358bfcefec01a39774fdc222bcbc4919f2f0c4f35209deddbee0ad1f8afd5fffe51688c53bc1
+Size: 7788
+MD5sum: b107f3d2ba119aadc246ee90470e0cd1
+SHA1: b572768731b3458ed485e94b217bad79db6e13d4
+SHA256: a6a55eb897609879c373ea473c8c84d95193e0e34b0ac803dabd5b97e849ecd9
+SHA512: d2783c668dbda0ae4d425e53bdeff093e45ad2527855cbfebe30171d8889a2d2a41cda4ffe09099f92f5744e0481f9e11e17778feac9c806e88bf9888665956c
 Description: 锁屏电池胶囊液态玻璃背景，仅作用于电池胶囊。
 Name: 电池胶囊液态玻璃
+Author: 一个人的冬季
 
 Package: com.nan.realitytmp
 Architecture: iphoneos-arm64e
