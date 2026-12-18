@@ -1113,11 +1113,11 @@ Installed-Size: 76
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.ccdatarate_1.0_iphoneos-arm64e-xz.deb
-Size: 9492
-MD5sum: 2297bcc69213c49082bdc1e8e0cede71
-SHA1: f1e84e6d090749138f627c033c14019eb01f1c4f
-SHA256: ea073f60765cd7e3c469a66567969b5e82d2434e08ae584b5e813a61c4ea00c0
-SHA512: acc4bf3194e299c34f5c11af2ffd64202b025aa16f3d8b987c7b9efd602cb47a5ca0ca8ffb42658221b836fa5c849a7ed22070614b1bbe2e7c4c29fdd2b32baf
+Size: 9312
+MD5sum: d2f6eb475595c34a74f7afbea28e41f4
+SHA1: 1574e908a6ada55405bdf6ef6fb1f2eff1c52244
+SHA256: ebf189930bff1930e2af55f304bce51c3c12915479a90341b5b43d93f2e33788
+SHA512: 9846002294d04032a632bac1341ed798cab1b94b56e92753e6935ba1b65fe70b166d64ee36bb6fcd16e4c1aa9bcbeb35f552bbe72184da440136d46739acf3b5
 Description: 数据切换补丁
 Name: 数据切换补丁
 Author: 一个人的冬季
