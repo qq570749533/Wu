@@ -3597,19 +3597,18 @@ Author: opa334 <opa334@protonmail.com>
 
 Package: com.opa334.crane
 Architecture: iphoneos-arm64e
-Version: 1.3.17-2
+Version: 1.3.18-2
 Section: Tweaks
 Maintainer: opa334
-Installed-Size: 3252
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Installed-Size: 3268
+Depends: firmware (>=11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.5), com.opa334.libsandy (>=1.1.6), com.opa334.libundirect (>=1.1.4) | firmware (<<14.0)
 Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
 Filename: debs/com.opa334.crane_1.3.17-2_iphoneos-arm64e.deb
-Size: 1129954
-MD5sum: 69e89122e13bea7fc3bc6f106ea94dcc
-SHA1: d41f2195f35de2c27995ba6a7937ea34e271b75c
-SHA256: 41cb2d382d498e8b2db59fa5d0994cdd8652d52e270d91c684cbfc64b14dee96
-SHA512: ee7a8c916b9c0c42830641cd9d8d7324e5cfedfa9890a7f64c07c52c79fa2bd2b5fb241bd26ae2ba68c58c94ee0a7aeb12c523e24e10747c7eb2821ed15b5e76
+Size: 1134382
+MD5sum: 726e1135ccd1b2994c6c173537e9139a
+SHA1: c73f8cc28ee96861d0d59358ee4cabfd34b9cd6b
+SHA256: 61ec519e17e4c06ce16b6fa324c90c37769926d0f3ff69f7b2614f6d53ef100f
+SHA512: b24c2855b5f33b1fc4953afa5fa52821aa4d327dfdce1e58159ae35ac8b211ebcd62d1d5459406b1a00809ad3daa32b5ca81f68f4dc5b64e56636a305496ca24
 Description: 为您的应用程序提供多个容器！
 Name: Crane
 Author: opa334
