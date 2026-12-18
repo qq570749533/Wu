@@ -1134,23 +1134,6 @@ SHA512: d83e4d4276f042f72cf5feeef8f90147bff610366a885d8c07e6e233ad0f7025d28181a4
 Description: 控制中心专注模式单模块。
 Name: CCDND
 
-Package: com.ccpack
-Architecture: iphoneos-arm64e
-Version: 1.0
-Section: Tweaks
-Maintainer: 整合打包
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.ccpack_1.0_iphoneos-arm64e.deb
-Size: 638610
-MD5sum: 8097a9fec356d55a13fb8a7432d4ea0c
-SHA1: d897d88153b75d9e349b38e9781e4f0d2ce373c6
-SHA256: 0d766cbd448cf7170e9460653d2b00c293d197c44aec67b55aa7ae1b8ae66da4
-SHA512: afaced21e2767f86b11439899cd83d71f97d21cf734271e6f2197a6de936765d7fdec660f733b2fa0f9c07d8d1e70aea9ee52be84baf21fca5038a0fa3fa5b56
-Description: 把8个控制中心插件整合成一个安装包：勿扰/专注、省电休眠、双卡流量切换、蜂窝网络类型切换、原生静音模块解锁、VPN开关、注销、临时绕过面容。
-Name: CC控制中心模块
-Author: 整合打包（原作者见各组件）
-
 Package: com.chargelimiter.mod
 Architecture: iphoneos-arm64e
 Version: 1.17.5
