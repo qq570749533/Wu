@@ -272,17 +272,16 @@ Icon: https://huayuarc.github.io/icon/avphotos.jpg
 
 Package: com.wkk.dndmyrecording
 Architecture: iphoneos-arm64e
-Version: 1.3.3
+Version: 1.3.7
 Section: Tweaks
 Maintainer: gilshahar7, 0xkuj
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
+Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/cn.llld.dndmyrecording_1.2.1_iphoneos-arm64e.deb
-Size: 14490
-MD5sum: ce525051432280471cfabfe2643bc7fb
-SHA1: 80f7170b1388bd9c377d31c1a9d2ec5913d15b4b
-SHA256: dc5220e7e57615ae4607cca005cf8ab9f4e2da9873bcffddd5ddfafc4c322e30
-SHA512: be8a1dcae01061e35b004c098c4d376f6716c1fc061fd977169da1d323378238e30c52d18436cfe558ab194200cdbf250b0f4a9c913061f423b830fe3d70ed0b
+Size: 5732
+MD5sum: 5109739e2cd51855bbab3ee163d43563
+SHA1: 89f45ea21daf262a1343c8f10b248b1e4436b029
+SHA256: 058e9fbdf28b2f88944379a08af6d5da0bb24d4c0d5c1b04e0795246d1c2db5a
+SHA512: 41ec24fcf2cfdd8cb3d7383d7a0f0dcadef0425c0aa780c995856a039bd7ba307475a46cf02c06300749feda2c609480c8ec5bd31cca0710b171fdd71d3001f1
 Description: 录屏时自动开勿扰；停止后撤销勿扰并切回录屏前的专注模式
 Name: DNDMyRecording
 Author: gilshahar7, 0xkuj
