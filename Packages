@@ -1597,6 +1597,23 @@ Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
 Name: 禁用负一屏编辑
 Author: crctdd
 
+Package: com.crctdd.memtrim.threshold
+Architecture: iphoneos-arm64e
+Version: 0.1.10
+Section: Tweaks
+Maintainer: crctdd
+Depends: com.crctdd.memtrim, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.memtrim.threshold_0.1.10_iphoneos-arm64e.deb
+Size: 25676
+MD5sum: 59ebef08bab8cecf433613073f1ecd8c
+SHA1: ed24b850be007cb7501a27464041b0458905aeac
+SHA256: 914b51fc17664149b6ef1e39a896a903e30a55e5aaf5f4c32e049daf4f903d27
+SHA512: 5703cb74db0406cb560f703b77bdca8f784b12a50f6552c6b4d7a09d736223a716c8c4f16fab5e0f287c21ecc30fd05b353a39742d583074d3eede31acd6c375
+Homepage: https://crctdd.github.io/repo/
+Description: MemTrim 自动优化插件。当系统剩余 RAM 低于设定阈值（MB）时自动触发内存优化，可选择内存优化 / 深度优化 / SpringBoard 优化模式。需配合 MemTrim 主插件使用。(支持 iOS 15-17)
+Name: MemTrim 自动优化
+Author: crctdd
+
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.1.10
