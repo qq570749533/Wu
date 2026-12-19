@@ -8,8 +8,8 @@ Components: main
 Description: qq570749533 的越狱软件源
 Support: https://qq570749533.github.io/Wu/
 MD5Sum:
- 49cb7fee19df3e3cab1471cb04bf79c0  304960 Packages
- 775b626fb9a507a6d61bf1027f9ba0cb  121779 Packages.gz
+ 21c3fd8ec48499c93b4cc2d7fc187a40  304960 Packages
+ 5dd9b998cce043f4aadba74e684e9ac6  121777 Packages.gz
 SHA256:
- 3ffbaa104be5bcd728111259bacda69002d600816e8b5f3e4e14d29dfa67baea  304960 Packages
- 6bd22ea7a68ab33119340191dfac59cb5aea7234f8cb8da66b352fdf33cf16a5  121779 Packages.gz
+ c7e41bd21470ad6cb88dfef5ec4fb72d7f47b56b5d8e29951b019011e04ddb12  304960 Packages
+ 2a53c753e24d5351e95d1ce4a08f99990c9e836a70c769eaa3f8559c3817cca7  121777 Packages.gz
