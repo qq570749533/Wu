@@ -3894,11 +3894,11 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.o
 Conflicts: com.c1d3r.pulloverpro
 Replaces: com.c1d3r.pulloverpro
 Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64e.deb
-Size: 575786
-MD5sum: 946bf59e462f3123d80139901a0f6279
-SHA1: 4c06fc08623c4fb96dc5d3d5df5c7b5608866b58
-SHA256: 471ff5f3f8e677b9d504595a65caea1588ee469a9726341952a2d9d38ae6a553
-SHA512: 53ba7d3feb8b9ce21d7b8ad5ed809cb1ab1d8d05c2d8dc53a6ca5732b1f1ea6d83dfd59448163b00fccc34fbfa9e79e9f6910fcf2ec53351e461e19617a2ceb4
+Size: 575940
+MD5sum: 25f692e2a880272feaf97275d3fd904b
+SHA1: 88e048742768557e5d2d5eea7eeed522fc67786f
+SHA256: fd40a220172ab50c1af36ceaba82083068b41c09b072e3d34c1da19d9a993237
+SHA512: 843d448cb233bf5e0cc67b03cae3b7b427accfb88f807071aa041d8796d7cb358271b01aaeb8346422696a73d499833cb9117dc124dccae502ed72311b4ed195
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: mlgm
