@@ -6372,15 +6372,15 @@ Architecture: iphoneos-arm64e
 Version: 1.1-1
 Section: Tweaks
 Maintainer: Nets
-Installed-Size: 616
+Installed-Size: 287
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/netskao.cccellularrate_1.1-1_iphoneos-arm64e.deb
-Size: 185000
-MD5sum: e3d1f2aec8bc7416d4ee2d1bb565847d
-SHA1: d72a56bc5781aa5feb6d6c8127cf4bcfd69734de
-SHA256: 63044c2ba88438ad48bcf917783ebb07b006b24e6325a0457f8a625229355a23
-SHA512: e5a16153a5c7095a10fbf6941926a71b48ed652ce703b7a2716b17a261dd2ac25183d4847ee7bc9c9997866ab8d32ecd0a1f3df7f1412f7cdaff39c40ff09e51
+Size: 70224
+MD5sum: cc23912fc437723fd39d6abc01da59f7
+SHA1: 80acee6d71101dc10fd044802f03e33f93f21ff3
+SHA256: d24c98b2c23228b941fb4845d910fd6bdc708d589751dd47240bc511f4c92a28
+SHA512: 6edbd9f1f347533b2bde997a41f33e83fc7b5bdeea98d4013a8a2d70472e3918fd56187df9bf762095827fd6e166b5196279e383c554ec0e36448b1b7d3a969b
 Description: 通过控制中心快速切换当前使用的2/3/4/5G蜂窝数据类型，仅显示当前设备设置中支持的类型
 Name: CCCellularRate
 Author: Netskao
