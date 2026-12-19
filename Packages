@@ -2977,11 +2977,11 @@ Maintainer: 一个人的冬季
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.cpdigitaldarkroom.evanesco, com.1conan.evanescoxi, com.randy420.evanescocc
 Filename: debs/com.itsevanesco_1.0_iphoneos-arm64e.deb
-Size: 68550
-MD5sum: f8748847a911677357f9efdb9cded95e
-SHA1: 85b5028c53897e1b260d992fc806299ac10f2c59
-SHA256: 5c0bceb8ae95274f95a9da713b1af8b9a26cd91f7a23ea03df0be7ef745eadfd
-SHA512: 235549159d2f603af90d45d07000a1b725811ffff2b8379f8d7fad1def4faebcdf34342e9765e15b8ff7a053b546ddba1ace06808e49fa03a221bb43f2dd6db0
+Size: 17234
+MD5sum: 3d7a3bd47b6ae680ff93f53170ff7ae6
+SHA1: 5a37691b9438d46118314b31285dc8a81368ea28
+SHA256: bcd7518d197bedb56e6dbdf0995859f19ba442b1e0636aae4f7bb6ce69a11652
+SHA512: 214dbba0c5d5ebb08e4cac944a9888ec29d2d2b2e8a8cb3e64a3263e6fe6b4637a4035dc5b95df57f0b5ea175038fd3a8e781c5776a6c29b2ae6398ca740609e
 Description: 不活动后清除主屏幕。
 Name: 不活动后清除主屏幕
 Author: 一个人的冬季
