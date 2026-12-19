@@ -5370,34 +5370,14 @@ Architecture: iphoneos-arm64e
 Version: 1.0-7
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 88
+Installed-Size: 72
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wkk.photohide_1.0-6_iphoneos-arm64e.deb
-Size: 3536
-MD5sum: 6b6a24be9287f04b11b47aa60381b260
-SHA1: 2408ef9761b6f68ef57e1b975ef76b0bcfdabc23
-SHA256: d7f4520f1b9926a8c81835682c69ddea9e51b5ce6c01fd7e299fe63fe209576b
-SHA512: fa96438d9bdab95d67aa613ce679bc54d108ece9a057641673242edb2b2753ee0669e8ff1185749d84f347d0fc41185831ee6b9dcb47a8cec0c3cb0a06bfbeee
-Description: 隐藏相簿标签页系统智能相簿
- * 隐藏：个人收藏、已隐藏、重复项目、导入项目、截屏
- * 保留：最近项目、最近删除
- * 默认隐藏，无设置开关
-Name: 隐藏系统相簿
-Author: wkk
-
-Package: com.wkk.photohide
-Architecture: iphoneos-arm64e
-Version: 1.0-7
-Section: Tweaks
-Maintainer: wkk
-Installed-Size: 88
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wkk.photohook_1.0-7_iphoneos-arm64e.deb
-Size: 3536
-MD5sum: 6b6a24be9287f04b11b47aa60381b260
-SHA1: 2408ef9761b6f68ef57e1b975ef76b0bcfdabc23
-SHA256: d7f4520f1b9926a8c81835682c69ddea9e51b5ce6c01fd7e299fe63fe209576b
-SHA512: fa96438d9bdab95d67aa613ce679bc54d108ece9a057641673242edb2b2753ee0669e8ff1185749d84f347d0fc41185831ee6b9dcb47a8cec0c3cb0a06bfbeee
+Size: 3268
+MD5sum: b4ce6365aa79e21d9015ab0db2cb6cf3
+SHA1: 263cc9f385a8099d812c9e9d52256976f1d3030a
+SHA256: 240177a24c332588f2112084bf9027b808cf204bbe0129bd3f0f0d8a49f78d7c
+SHA512: add639cd4eae630ec5a96ff893d3cb6e9b10a2fb0ef3490efb1ad6e3a0b01b33db833833d6a2b3ff266e5c92059e75f007e4043f64a03158de49a25f062b567d
 Description: 隐藏相簿标签页系统智能相簿
  * 隐藏：个人收藏、已隐藏、重复项目、导入项目、截屏
  * 保留：最近项目、最近删除
