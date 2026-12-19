@@ -1355,7 +1355,7 @@ Name: compass-hook
 Author: crctdd
 
 Package: com.crctdd.crane-switch
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Version: 0.0.1
 Section: Tweaks
 Maintainer: crctdd
@@ -1363,11 +1363,11 @@ Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
 Conflicts: com.crctdd.cranedd
 Filename: debs/com.crctdd.crane-switch_0.0.1_iphoneos-arm64.deb
-Size: 27692
-MD5sum: 5abbfa27657d23e17c0dff2beb7b32ed
-SHA1: 7026dfb6299f641ca617612d3c80680ff6fcbedf
-SHA256: 61e869ba5abddd5652794081405ab09281bf8bca0f07fdc49c60bf60c9359feb
-SHA512: 883079de633172153ac4d1f8164a9ca97064a834acbee9dc0d34f0073e8d865bcb2f49f0056ca336cc9e9bde5bb8b48c5d6f4bbd468b34b3edc5a5205d1507e7
+Size: 27858
+MD5sum: c9cc2cf98c517495a5f92e32742e806a
+SHA1: c2e77f354717a41272da8b5205058ca693e36bbc
+SHA256: c1930d859ca5267edbbfaf0a2b685c14dc1a2f67c8c2a82d6e92f134be5fe2f9
+SHA512: abdb546a0f09a76b869dbb24511da3b5f60de55976f9c4d6224dd38adefa07cd2d2b66cbf14f25254eab3eda2e81a7b0f695fa0bf7e2e119111f6776da9f1b80
 Description: 上拉 / 下拉 应用图标打开Crane切换面板，无设置项。(支持iOS 15-17)
 Name: Crane Switch
 Author: crctdd
