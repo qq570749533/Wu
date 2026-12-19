@@ -6182,6 +6182,26 @@ Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁�
 Name: TGM (Roothide)
 Author: Junhong
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 387
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/insulation_1.0.1_no-ccmodule_arm64e.deb
+Size: 79396
+MD5sum: 8a9d3072108a068d26a9e69a9eec341f
+SHA1: 958b72bee0b310464971ae89173586630a500e2d
+SHA256: 27f483b45980e604ee656d268bef41dc20ef63712d51e8d06a286854baecdd2f
+SHA512: 82668bcaa9bcbe8b65c68adf68cf13ee7e6cd2cb8815726d60cecb4ea893e8650e6192534aeb3aca91429c8ba23a10de6376648f5177d8b014259167b3a9d4ba
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: iya.banana.billie.ambientbadge
 Architecture: iphoneos-arm64e
 Version: 0.1.16
