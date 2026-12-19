@@ -1492,6 +1492,23 @@ Description: 设备互通粘贴时禁用弹窗，无设置项。(支持iOS 15-17
 Name: Disable CutPoP
 Author: crctdd
 
+Package: com.crctdd.dockdaoying
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64e.deb
+Size: 7174
+MD5sum: dacc6518d930f8493738e69fc36cc843
+SHA1: c98abc356067d5013497486d519e76c0067a76a3
+SHA256: aadb2054ffe6af24ef908bba65346f9e977b7497aa9800f4a40f9c86265e4e1f
+SHA512: a4770e8fb854ab13cf983ab7ee0facc85ddc3e1f8660b3598ff6ffa5892d2a23a9d1ac72e757c64674ae6cf1c0368bb67edb26189cf6bf9787085b3fd0d8b6af
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Name: 桌面底栏倒影
+Author: crctdd
+
 Package: com.crctdd.fileenhan
 Architecture: iphoneos-arm64e
 Version: 0.0.1
@@ -1561,6 +1578,23 @@ SHA256: 8f3143b5207b9a5b9985e91aab54241bb83858af77be141f2e89214ed4235e12
 SHA512: c574144027ee389e57304be9d181aaa6a4a5c41c43ffcb94edf153d7b860d1f269e97ac6eee81155c9c12b66e1ccf91c5a706f4183398d45c6046d8d67e7a375
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.jyfypbj
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64e.deb
+Size: 6398
+MD5sum: 8370014843a47db7701bfe236112e153
+SHA1: a88f9af4de047ce6132995e8df8803251febde6f
+SHA256: bc3290f03eafb765772a6f058deab06ba793621184ae5a082aba199000a8c863
+SHA512: e2f5c8f2fa0f331ad83f54ed8881190f0d932618002a24035deed292daa5f28511b3558a26da899455d1ae499c608be31d3a2b57e7bcb247cc7f6489b289e2ab
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Name: 禁用负一屏编辑
 Author: crctdd
 
 Package: com.crctdd.memtrim
