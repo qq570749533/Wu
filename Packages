@@ -4308,11 +4308,11 @@ Installed-Size: 812
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.sini.vitreux_1.4_iphoneos-arm64e.deb
-Size: 222788
-MD5sum: 7084737526ff1c79c672ca71f509f33a
-SHA1: 07c3c38890439c4ca7dca71b3f4670254f6a5ab5
-SHA256: 734d3c25397cd9352061be85892b84a3be0b354e4f8b8193fc775fb68fc7da0b
-SHA512: e729a698020854cff95cee1770fd3bfdca7a5d3c572e713ed13947968419b46a397998131bb25f79c56fefcf50007f64cb377dc4267ad171b9aea0ab2f9f4da6
+Size: 222924
+MD5sum: 9429b4bda5f287062ccc6b072bfce294
+SHA1: 2d553a4e468e6852b13cc42303e8933ab2595bce
+SHA256: 60fa06c12b470fa1722d7156e4d1f3121d92aa93a49ab87d9c0d5346e4f4666d
+SHA512: 1f3790510d9c620247138736fed54bf396b3ff936d2df9628e670a45343376a11ee290e2530f9dc4b4230cd33c674e43b5c469f39bbdc7fe8a3bfd10d040ad9a
 Description: 仿iOS26液态玻璃
 Name: 液态玻璃
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/vitreux/js.json
