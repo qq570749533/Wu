@@ -1599,17 +1599,17 @@ Author: crctdd
 
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
-Version: 0.1.4
+Version: 0.1.10
 Section: Tweaks
 Maintainer: crctdd
 Installed-Size: 519
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/com.crctdd.memtrim_0.0.3_iphoneos-arm64e.deb
-Size: 68700
-MD5sum: baf61b6ac8bf8302762f7ab671f4bd6c
-SHA1: 6e097ff5845e1b999ad343177982fc8f5d8149b6
-SHA256: b2931a3f31885285b066d224f10c23a966c3612b34cb9cb3019ad80f73e52b44
-SHA512: f487b5d585126cab0cf6319c87ffd634a973215d7628afaf0e8d50b7ff98cd4fc1d395613e56a35f8223be2fd208400b01240061b368363bca057ef58c7a9121
+Size: 68876
+MD5sum: f59bcf6647264b159c73966902358450
+SHA1: 6de9e823d8e75353ee0b33027bcf296f4622b314
+SHA256: cfdc65ec5385b22f95d00af234cffa4cf366b6c2509ecb6dc55fababc123c28d
+SHA512: 22ea3fbe7797ed849c525606bf377ce8c374d4cadfcee1c0dcd13afcd8ddd30e724070e4a7e78147f14ad66bcc3f3b47730e97f2e67484fb6904c86acdace797
 Homepage: https://crctdd.github.io/repo/
 Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
