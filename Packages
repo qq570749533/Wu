@@ -4783,15 +4783,15 @@ Package: com.tsangbaby.autoscroll
 Architecture: iphoneos-arm64e
 Version: 0.0.5
 Maintainer: Tsangbaby
-Installed-Size: 76
+Installed-Size: 56
 Depends: mobilesubstrate
 Filename: debs/com.tsangbaby.autoscroll_0.0.5_iphoneos-arm64e.deb
-Size: 14456
-MD5sum: f6dec4f5df2e50baf09efb9e4a7b3394
-SHA1: 57bba67ad254786d6d4ae9be2e28d43a0fb25f90
-SHA256: 43399ef0976101c5b2cf538415173017856c642c78bf6797a94cd8bc24e06459
-SHA512: 46e5690785adbadb021b0614977733a757c8ac7d54e6eb0fcd7a0439746f1eba7ac8c531f0a5c733f72501b614b7fcbc7821cb0bbe71928b1d250a802f117885
-Description: RootHide的自动滚动滚动行为调整（UI滚动视图+Telegram/Swiftgram核心列表）。
+Size: 3622
+MD5sum: b652bc3be7347bec24334600cd37c10a
+SHA1: 95a171e2d9b6372fce50675a24c0104b99efac5b
+SHA256: 70272d3e96c73850f64f3148659420118b6997eea9e123795d172aacc7e26e4b
+SHA512: c6a92ca45ca598a499415f815e47b519193e9af43622f56b7d317b99d1ef0b722e6fdeb4c2168aeeb80411e5f80eb62473dab50f82bb1c3f2fcb6d3e48210858
+Description: 手指滑动自动滚动页面，直到再次触摸屏幕停止滚动。
 Name: AutoScroll
 Author: Tsangbaby
 
