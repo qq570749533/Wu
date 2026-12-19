@@ -956,22 +956,22 @@ Author: Custom
 
 Package: com.azzou.rounderls
 Architecture: iphoneos-arm64e
-Version: 1.5-6+debug
+Version: 1.5.7
 Section: Tweaks
 Maintainer: Azzou
-Installed-Size: 2208
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 13), ws.hbang.common (>= 1.16), cy+cpu.arm64v8 | oldabi-xina | oldabi
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 13)
 Filename: debs/com.azzou.rounderls_1.5-6+debug_iphoneos-arm64e.deb
-Size: 14858
-MD5sum: 48574bd0aa46aba73a7cd761e6e62400
-SHA1: 872fd9cbcab6dec8deff2718220d83ef5c750b16
-SHA256: d3996c8a5a41c86ec0d77752cb4345d27a064e268b30322bca0bc853fd2903a0
-SHA512: 7dfbaf5503a7862b414af3d193346dda20dce004dc7c9f2aaf51cda2cbfad2706b1cafe011c6502f73f71437de8113c7e0873fc1038e9e1ebd9f441a5859493e
-Description: 稍作调整，让你的锁屏更圆润！ 下拉通知圆角
+Size: 4676
+MD5sum: 73b300d7f04b0a00e0bc5d37e37c98cd
+SHA1: 60be35782cfb9dc4639d59479a4241da2b0224a0
+SHA256: 4824cc6a95b52d4583f6ba5b5b6e6100c3909e14ed7f5ca0c126d880d0370314
+SHA512: 1cf1d5e9a53f9d5487f7e7dfba7ea4c0bfc51050e063a41cb998d314b541ac0bfebeadf6e82121e88d9791660b43935ab09e0b3d93eba6909f6c9e726906db26
+Description: 一个让锁屏边角更圆润的小插件。
 Name: RounderLS
 Author: Azzou
-Icon: https://huayuarc.github.io/icon/RounderLS.png
+Icon: https://raw.githubusercontent.com/AzzouDuGhetto/repo/master/depictions/rounderls/assets/icon.png
+SileoDepiction: https://raw.githubusercontent.com/AzzouDuGhetto/repo/master/depictions/rounderls/modernDepiction.json
 
 Package: com.b4db1r3.onenotificationlistffs
 Architecture: iphoneos-arm64e
