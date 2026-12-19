@@ -3162,6 +3162,24 @@ Description: 启用屏幕录制功能，即使在锁定屏幕上也能始终工�
 Name: RecordAnywhere
 Author: Muirey03 & lclrc
 
+Package: com.lclrc.recordanywhere
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Muirey03 & lclrc
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.lclrc.recordanywhere_1.1.0_iphoneos-arm64e.deb
+Size: 6224
+MD5sum: 806ae8fe6677321896b789cd54796d2c
+SHA1: eb81ab19aa30082a258d06760e85e2a4549540e0
+SHA256: 6fb1da38c6ccd344ccf2b021806f914c7ad2d7ca3de8c27550488238690f7f32
+SHA512: dd2d51bc85e8b59db5b78938dd71f3c2f93a8865d1385c918c76e1c549ced049ab6ab948aa8af3804231aecfe0772a278acbee0c16d43696138b8811b4fa3046
+Description: 使手机在锁屏状态也可以继续录屏。修复支持Dopamine，感谢原作者提供的思路。
+Name: 锁屏录屏RecordAnywhere
+Author: Muirey03 & lclrc
+
 Package: com.lenglengyu.ghallownetwork
 Architecture: iphoneos-arm64e
 Version: 0.0.1
