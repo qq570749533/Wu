@@ -4245,6 +4245,24 @@ Name: Senri
 Sponsor: sini921
 icon: https://sini921.github.io/repo/sileodepiction/icon/senri.png
 
+Package: com.senrizh.cn
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: sini921
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.sini.senricn, com.dao.senri.cn
+Replaces: com.sini.senricn, com.dao.senri.cn
+Filename: debs/com.sini.senricn_1.1.6_iphoneos-arm64e.deb
+Size: 12128
+MD5sum: 3cfb929ab8006e7440f65826d1fbadbf
+SHA1: 3242943ac24958d5f6538309fa9fa77329df5979
+SHA256: b484feb41feb4624fb616b734d7d15f2e41e473ee5b1552c465ddf0d063c94ee
+SHA512: d061bd343ce5ecf50f9c3337e77776fcb52db38bd0df5719e1526f32e419a73f13920378f1bdc3c6704a39e08c98b081353c86eb88c1ff3ddad0438490a806e9
+Description: Senri简体中文包
+Name: Senri简体中文包
+Author: sini921
+
 Package: com.sini.swipeselection
 Architecture: iphoneos-arm64e
 Version: 2.0
