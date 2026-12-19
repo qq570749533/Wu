@@ -2243,6 +2243,25 @@ Description: 每卡5G NR/4G LTE频段限制，具有自动安全回滚，以及�
 Name: 限制频段
 Author: doimty
 
+Package: com.doimty.promotion
+Architecture: iphoneos-arm64e
+Version: 1.0.15-1
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 112
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64e.deb
+Size: 35312
+MD5sum: c46b0714015b51fdb213809f3c31b106
+SHA1: 5b1c4d197ddc7da8c867c6aea93fd26ac5482644
+SHA256: a2b3fec77269fadc3275c21e8f3052c9fc64623c4f96358c84227b0e880b2ca6
+SHA512: 70201557e0a2a3aa394f360b0ce2d3283b3124c208844ac02da6fc71f61873fe2201748d5d2e315d9db0dea86c8f5123bc2ed80cc937f2c716a6ccf25ab5e175
+Description: 对支持的iPhone Pro机型进行高刷新策略调整，包括应用程序和系统刷新请求、持久的SpringBoard保活和自动游戏感知节奏。
+Tag: supports::roothide
+Name: ProMotion 120Hz
+Author: doimty
+
 Package: com.dvntm.fbos
 Architecture: iphoneos-arm64e
 Version: 0.0.1
