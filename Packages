@@ -3310,19 +3310,19 @@ Author: MoWang
 
 Package: com.mlgm.appdata
 Architecture: iphoneos-arm64e
-Version: 1.3.9
+Version: 1.4.0
 Section: Tweaks
 Maintainer: mlgm
-Installed-Size: 1236
+Installed-Size: 1240
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.fouadraheb.appdata
 Replaces: com.fouadraheb.appdata
 Filename: debs/com.mlgm.appdata_1.3.9_iphoneos-arm64e.deb
-Size: 409602
-MD5sum: de95f4509fcffe78f4c6026b7f959c9f
-SHA1: e824134a8e668d50880a4494021833fea9c64c4c
-SHA256: 5d9b01d0da0cb9567546e4886271f6fdb4fd0713522500f96772db1bd9fae50a
-SHA512: f23f79a23ef82d2f311468a1b44a5aebfe5edd3baf068a015ca754f5521b98806a3e06e894a5858bfb95e3865d0451485406cf208b2ff804d4012c0a36ef9e1c
+Size: 421346
+MD5sum: fbdd1eac5ef6f467a60dfa709d39e23f
+SHA1: 490ba86154fd187dd8d221ba37c0d0ac776cbd90
+SHA256: eb17b02fe4f25b9fcbded6df0c8a7cef845bc9e3da5be1e939ab4b1a47e6daed
+SHA512: de36a782810ce6628dce0c16820bad5fef7bb8809487c5543f29d35e1ae1fdef7747d1d646cf0f0a1aeb59761c92eeb3e4ea9e45913a0f5f0fde97c970423424
 Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
 Name: AppData
 Author: Fouad Raheb <support@fouadraheb.com>
