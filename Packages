@@ -148,6 +148,23 @@ Author: zhaonan
 SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.realitytmp/js.json
 Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
 
+Package: com.tk.sileodesccn
+Architecture: iphoneos-arm64e
+Version: 1.1-1
+Section: Tweaks
+Maintainer: 一个人的冬季
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Sileo描述汉化_1.1-1_arm64e_roothide.deb
+Size: 8800
+MD5sum: a5375895def9bff00bd96b010cda316f
+SHA1: cf6d0b5790d56b1f893924096ac3298a8c742dae
+SHA256: a454bfca99683289aab7686239d67b54de3895cf31788c52bbc4344bbb5367f1
+SHA512: 424145cedb89dfdc6268d8138a3acb2a21beb767b92ab2cfff0c4fdad119674e009540b832a6cf19598fd63f9188d1284a46dfab5c12e3a082461740f31fb8be
+Description: 在 Sileo 列表页直接把英文描述翻译为中文，无需进入详情页
+Name: Sileo描述汉化
+Author: 一个人的冬季
+
 Package: com.sini.vitpopupglass
 Architecture: iphoneos-arm64e
 Version: 0.0.21
