@@ -2443,6 +2443,22 @@ Description: iPhone 屏幕朝下放置时自动锁定设备
 Name: 设备朝下锁屏
 Author: qq570749533
 
+Package: com.fan.ring
+Architecture: iphoneos-arm64e
+Version: 1.4.5
+Section: Tweaks
+Maintainer: qq570749533
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.fan.ring_1.4.2_iphoneos-arm64e.deb
+Size: 14792
+MD5sum: 59e6d1ef8287ca096ba3632d1cb7d3d1
+SHA1: f7bea2ab1e41012226cedbd421ea2992e9ba0201
+SHA256: 26d5f13a3ffbcc4c8fc662f0ffc894592abb147f53201742ee1705db4d07e5b7
+SHA512: 390f3353d68ac7a13ab8c9398142977426107c2f5d5823fe1e84d8de5d1e7023c055ed8e64e902471efe4bf38e9a3b048d694f6acec1ad04a7cd4d30d6555006
+Description: 控制中心追加铃声音量竖向滑条与静音切换；边框对齐媒体卡、喇叭对齐左卡上方、拖动选择触感反馈
+Name: 铃声音量
+Author: qq570749533
+
 Package: com.fiore.calculatorhistory
 Architecture: iphoneos-arm64e
 Version: 1.3-1
