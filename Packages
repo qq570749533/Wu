@@ -2776,6 +2776,28 @@ Name: SneakyCam隐私相机
 Author: Spark
 icon: https://huayuarc.github.io/icon/SneakyCam.png
 
+Package: com.huayuarc.sneakycam
+Architecture: iphoneos-arm64e
+Version: 2.2.5
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/com.huayuarc.sneakycam_2.2.5_iphoneos-arm64e.deb
+Size: 119076
+MD5sum: 6f1c3929b85eb0e8a0a1ee818bdad865
+SHA1: 72a532d85ee09b3ea892fc5ec735b585369072d3
+SHA256: 90523d8186f4cd2d487081d8bfc027ffd8df820fec0a038a58da2644c94e913c
+SHA512: ab3b92d3b4e8e189773c2bb2d58efcdb490e02340cd868e85940bce080c7f0d500830b260fa51dde8f085092843edb180837c8ca96990d01096b09b64c682bab
+Description: 隐私相机（融合 ysxj 补丁版）
+ * iOS 15.0–17.3.1 全档适配（Dopamine/TrollStore rootless、RootHide、palera1n 均可用）
+ * 修复震动：CoreHaptics + UIImpactFeedback + 系统音三通道，锁屏/息屏/录像中都有效
+ * 修复息屏无法拍照/录像：后台相机授权补丁 + 音频会话常驻 + 息屏会话恢复
+ * 音量键双击拍照/录像，长按可设（默认长按音量+切前后摄）
+ * 录像中可切前后摄，多段录像自动合并，默认保存到系统相册
+Name: 隐私相机
+Author: Huayuarc,Spark
+icon: https://huayuarc.github.io/icon/SneakyCam.png
+
 Package: com.huayuarc.vpncc
 Architecture: iphoneos-arm64e
 Version: 0.1.0
