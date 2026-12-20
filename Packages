@@ -4434,11 +4434,11 @@ Maintainer: fiore & p2kdev & SINI
 Installed-Size: 1028
 Depends: mobilesubstrate, firmware (>= 16.0), com.opa334.libsandy
 Filename: debs/com.sini921.ccborder_1.1.2-44_iphoneos-arm64e.deb
-Size: 236570
-MD5sum: 14a15b7a2641420fe512f2cc792a3858
-SHA1: a2cbd7ed0885f71b5820b774c8d0e74f24d12f01
-SHA256: 943a0de4a906efca359b1ec4b20dc35c37d19d07468fbf81e531583421e2ddf3
-SHA512: 67ff9bb53b8fc331bf82714f43b220c2d7e5a915c1657d4be6e400d608514615f7d38bd81ba1f1f6cd581eba903cc9701f5406c974a3444cb1e09e5a1221ad58
+Size: 213576
+MD5sum: 68f9e47dc2d1ce7702bdca13f6b07af0
+SHA1: 2f432dec42c2905b0ec3e3abd3b1323b09ce3bd7
+SHA256: 4c9ed8b3bda4286902eaec246df9cfc259855f09971842ccd2f60bacd5a6ea9a
+SHA512: a56e3a711f64b333541fdf3fc009d4c44d81019a58c9052b5765558876bab31cea9f14f88b39af9fc0fae8cc7b1020d350ee6f861f0289a509fc6bd27b44b821
 Description: 控制中心调整，基于开源修改编译，去掉了AlderisColorPicker依赖
 Name: CCBorder(roothide)
 Author: fiore & p2kdev & SINI
