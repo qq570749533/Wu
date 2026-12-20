@@ -1615,20 +1615,21 @@ Author: crctdd
 
 Package: com.crctdd.memtrim.threshold
 Architecture: iphoneos-arm64e
-Version: 0.1.10
+Version: 0.1.10-1
 Section: Tweaks
-Maintainer: crctdd
-Depends: com.crctdd.memtrim, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Maintainer: crctdd&mowang
+Installed-Size: 256
+Depends: com.crctdd.memtrim, mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/com.crctdd.memtrim.threshold_0.1.10_iphoneos-arm64e.deb
-Size: 25676
-MD5sum: 59ebef08bab8cecf433613073f1ecd8c
-SHA1: ed24b850be007cb7501a27464041b0458905aeac
-SHA256: 914b51fc17664149b6ef1e39a896a903e30a55e5aaf5f4c32e049daf4f903d27
-SHA512: 5703cb74db0406cb560f703b77bdca8f784b12a50f6552c6b4d7a09d736223a716c8c4f16fab5e0f287c21ecc30fd05b353a39742d583074d3eede31acd6c375
+Size: 35796
+MD5sum: fb07de44b0fdfec1013e8075261cdd4f
+SHA1: 59f1e16d006a695444647f84b5edaca953dd0acd
+SHA256: f075f879b4a2f15096f08d7b8070ddbb951beee781ba4099073ceeb950844673
+SHA512: 0268245f8252acb2acebb094092f23c88b49da54e4064e26798dcdec7b0c43eff94e880d29a1b0a99e66246fe25128894ca4d6355f9b9ba438d00c295b15cfd7
 Homepage: https://crctdd.github.io/repo/
-Description: MemTrim 自动优化插件。当系统剩余 RAM 低于设定阈值（MB）时自动触发内存优化，可选择内存优化 / 深度优化 / SpringBoard 优化模式。需配合 MemTrim 主插件使用。(支持 iOS 15-17)
-Name: MemTrim 自动优化
-Author: crctdd
+Description: 剩余 RAM 阈值自动触发优化模块；触发日志超过 1MB 自动清空（需先安装主包 com.crctdd.memtrim）。
+Name: 自动优化
+Author: crctdd&mowang
 
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
