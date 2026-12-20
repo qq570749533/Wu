@@ -5797,16 +5797,16 @@ Author: xsxs18
 
 Package: com.xx.supervolume
 Architecture: iphoneos-arm64e
-Version: 0.1.23
+Version: 0.1.75
 Section: Tweaks
 Maintainer: xx
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
 Filename: debs/com.xx.supervolume_0.1.23_iphoneos-arm64e.deb
-Size: 371292
-MD5sum: b09d688aca56e48c6e8c9fcbaaa8d77b
-SHA1: 6fa5e8ee093f6fd03b0efae5daa104177715b5ee
-SHA256: f0355e5eca0afb18f2ef39fedea13b2a4d330310f3fe5a9dc06952589f5871f6
-SHA512: a7dd5a5574d0fe321d5a9b4a1b9c13453c2b564decb39d62da5c60e93c268b8054f4a5fe92dea3d02524502b9a2a9b5e20b7ffbc19acb9adc35aa29554bf3d72
+Size: 402746
+MD5sum: dc183149023b1bb191bcb8f25a54e6fb
+SHA1: 997fd18e0ed56e9f355f65e68e2d9a25b3800601
+SHA256: 3cd21fb3ac7c1a08351a3d5168363d51d632efa394317952ff2ac35d73c30e7d
+SHA512: 8cd227468e2c59af50ce67eedc72f97b88f2f182448590203aefcb78faa0fa659f4b7c88c194d1c2efabe23b5e1f509a635b104992342c2df59e07bf926b8ae7
 Description: 在iOS 16.0-17.3.1上，独立的AVPlayer和AVAudioPlayer音量，可选择播放混音。
 Name: 多路音频控制
 Author: xx
