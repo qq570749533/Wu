@@ -2952,6 +2952,23 @@ Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
 Name: TrollCM
 Author: iosdump
 
+Package: com.iosdump.zone.longpress
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: debs/com.iosdump.zone.longpress_1.0.1_iphoneos-arm64e.deb
+Size: 10480
+MD5sum: 7111949c11019c3c826eb7bdff78d6c0
+SHA1: 71335643987a3c81fb85e3004fc0acb1b6d59371
+SHA256: 5cdde23b01e788745253a111540beacf75e78d401a4335204fcd08cc4778e1ef
+SHA512: 056c30e7b0a3c689cd003d1496d10c7f420f943ad454e97dd888b8a817019d3bf052770e8d38169424c3a7eb5600a667c5ddc08ead6dd51de8aea6f766039a32
+Description: 交互壁纸补丁：长按切换壁纸包，短按在静态/视频/关闭三态间循环。
+Name: 交互壁纸补丁
+Author: iosdump
+
 Package: com.iosdump.zone
 Architecture: iphoneos-arm64e
 Version: 2.1.0
