@@ -2354,18 +2354,18 @@ SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/FilesBrowsingOnly/j
 
 Package: com.dvntm.oledkeyboards
 Architecture: iphoneos-arm64e
-Version: 0.0.3
+Version: 0.0.4
 Section: Bootstrap
 Maintainer: dvntm
 Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.dvntm.oledkeyboard
 Filename: debs/com.dvntm.oledkeyboards_0.0.3_iphoneos-arm64e.deb
-Size: 6208
-MD5sum: c3d987e7d4333c6b8436e2080239f66c
-SHA1: 6bda4556eccd7b7b3d5f6f499642d1c06576e8d7
-SHA256: 970b485bc96e32de1a5cc1cdaa88f217117d843d147b69be19087eea2d37b6cd
-SHA512: 853d61e1b2813718b1a753964b2ccbfb67399e327d5bdd448a2dce225241c32090a02dc6dd64819cacddb5eb3230a01a76e7ab71a13a66e12dfb213524d51720
+Size: 6044
+MD5sum: 65edf13aed978fba7076aefdc5486e65
+SHA1: 5e0233e1f898c32504649e6a27e3e63b29c1e189
+SHA256: 52cb42706e3cddc0dc629b06116bbb33186d9fa1d57fd04a20fe727a4831aeda
+SHA512: f7e67e019a699d193f378de4f1a423a07fef7052f2e765ab17cb83aa0f0527b8969fa187a5f4da90ea4740bc5b913d6c1f24d54e9a9034c82859f7f03a8ca642
 Description: 深色模式下键盘背景显示为纯黑
 Name: OledKeyboard 深色纯黑键盘
 Author: dvntm
