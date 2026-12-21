@@ -978,11 +978,11 @@ Maintainer: Azzou
 Installed-Size: 72
 Depends: mobilesubstrate, firmware (>= 13)
 Filename: debs/com.azzou.rounderls_1.5-6+debug_iphoneos-arm64e.deb
-Size: 3856
-MD5sum: 18cd00d525baa8466a14bd0d363716e4
-SHA1: fad56f3897bc70601b15f8df28dfc04a853ccc68
-SHA256: 95cd4532f00cb8412e913b9e4016a13f0cb4db6fd6df143f733318e991a87403
-SHA512: eab62bcd61a4aae3e3f20c69a8744b6e4a2294dc9562bece96dcedf38d066853ff7fbd2f79bf7401e36551c195a0b0ae9841cf60b360008d66a4bbee2dd14e11
+Size: 3508
+MD5sum: 3b36810bbc2cbd59823e22a4eb56c705
+SHA1: 390b138e773b5a2670ac64294c42a57bff9299b5
+SHA256: 306257ddcee4fcc87a09f028afa3f8982d40a20de389dbe2e114f017f1bda89d
+SHA512: 5223f4f68e17447226881d58272e7ae8b1c93d67fdca66cdea9e72ae83a0a7cbdceab505a544da7e17853ac6e6f5c396dd8b2a31d9a421fade1e35654efe7207
 Description: 一个让锁屏边角更圆润的小插件。
 Name: RounderLS
 Author: Azzou
