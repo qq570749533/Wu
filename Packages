@@ -2451,11 +2451,11 @@ Section: Tweaks
 Maintainer: qq570749533
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.fan.ring_1.4.2_iphoneos-arm64e.deb
-Size: 15264
-MD5sum: 84968953d4f2d93274c004f77ef65936
-SHA1: bbd72514259c9ec9f518881c240a420a8ad3a051
-SHA256: 840b62463261c32a32d794e6e48f3a1e98333dba0a270bafeee2015f5f0d3b15
-SHA512: 83556c88b38c73bfa8051194d1683714e9a0fddde11e2cfe8d495e8f42c93537af5c78adcfab381b72dfc27a08f89de1a4afd9201be672b1771547443b5321a3
+Size: 15276
+MD5sum: ef27fd9271e0e7de0e79e31442a3a115
+SHA1: 47e728d6e3336c53ab4345bfa62a11bf222101c0
+SHA256: 7fed4cff64ca78b61e7bc9d7d808a8fb88c2a4242eb9e7ad4f0f72a005e67f11
+SHA512: fe31710d306beef8d3d13424fce88166ba4e0a24acd56a3903c38a7a95736aafee0328c6bed72bc2887cd7c701b45df3bafd743f5cbc94227faf8a6400aeef65
 Description: 控制中心音量长按增加铃声模块、参数百分比、震动
 Name: 铃声音量
 Author: qq570749533
@@ -2744,17 +2744,17 @@ Icon: https://huayuarc.github.io/icon/ccsim.jpg
 
 Package: com.huayuarc.sneakycam.menuhook
 Architecture: iphoneos-arm64e
-Version: 1.0
+Version: 1.1
 Section: Tweaks
 Maintainer: Huayuarc
 Installed-Size: 76
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.huayuarc.sneakycam.menuhook_2.2.5-1_iphoneos-arm64e.deb
-Size: 9560
-MD5sum: 77bbe294ca465c30802b46be98ba710f
-SHA1: 914206c92613016f8bed6e7761236f441903979e
-SHA256: d5b647289b2473d397c0c905a9ec682b5fbab3ae9ee9de24c63697bb5668a716
-SHA512: 513b88828794b0c917419cf4b8144259375ba29f985c03fe840739907e436f6d8c6cac8fb31aac6f1bc31d5371a3d28e0a35d5e1e0f560c7d947de8b2d370ef5
+Size: 10514
+MD5sum: c1766121e6b6b61e0b9949969e6f190c
+SHA1: 0e4cd07630d0ad0d47202eca9dd6b2d16d97209c
+SHA256: 580f6af3bd17903f10e5c69d2c28562d290ec68da80a2a800e72e8dc896d05f3
+SHA512: 80920711c7aafd25727660b8ac7fd731426b7732bb29d7281a8585af9b99f5dcaa9976817ed913aebce555de0b074435f1c6a082d8b0b7b6d749593381ffd157
 Description: SneakyCam 隐私相机附属补丁：长按相机 / 录像模块直接开启 / 关闭总开关，不弹任何菜单，仅注入 SpringBoard。配合 SneakyCam 主插件安装使用。
 Name: 隐私相机补丁
 Author: Spark
