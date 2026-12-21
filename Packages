@@ -4029,17 +4029,17 @@ Author: roothide
 
 Package: com.safarix.zh-hans
 Architecture: iphoneos-arm64e
-Version: 1.0-3
+Version: 1.0-4
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 72
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.safarix.zh-hans_1.0-1_iphoneos-arm64e.deb
-Size: 5400
-MD5sum: 1a78db2f8c5a36eb8a06ab3e23dd7c6f
-SHA1: f77c017c6912cfba5d5685800d145346665832a0
-SHA256: 5a38f550edfc5350ae8d42739237db54dae699987e299014c2297e113a6da67a
-SHA512: f6684e584454e7d6b376510e546b6fdedb5ba2f9b8a37a55d9d4182870664a8667362084bf2d4ad72bde47016351894b998883d1b2180c7bd1be7134555a7745
+Size: 5384
+MD5sum: 934c414e23522ef44dbe3c490e6b8612
+SHA1: df1ba6d5383d9f9706432c272ff7a4017739bb2c
+SHA256: 7e683895079b9f80e4043d57a339bbc213bb699a10260119715759fea296080e
+SHA512: 75cf4b4e765af1e880fdb1cc9c234ff963c6c57bc4f26ae8b1fb5e4ee7da6e0a0108e04c2709b415f8f193108af6498e06e54c3d3172d78f773e68472b13a806
 Description: Safari X 汉化
 Name: Safari X 简体中文
 Author: 一个人的冬季
