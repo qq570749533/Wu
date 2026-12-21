@@ -4332,18 +4332,18 @@ icon: https://sini921.github.io/repo/sileodepiction/icon/senri.png
 
 Package: com.senrizh.cn
 Architecture: iphoneos-arm64e
-Version: 1.3.4
+Version: 1.3.5
 Section: Tweaks
 Maintainer: sini921
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.sini.senricn, com.dao.senri.cn
 Replaces: com.sini.senricn, com.dao.senri.cn
 Filename: debs/com.sini.senricn_1.1.6_iphoneos-arm64e.deb
-Size: 10744
-MD5sum: 36a64a7d9c164f1bc8c2a386b09afc22
-SHA1: 10176b757c68aa5918f850a4b7d1b10c16ef4fdb
-SHA256: 4ca1058c443cb286ba7772b508e2535bcffa5c3896abfbb80e60a4afe95e0523
-SHA512: a9d642910cef9e502150692e7766b1b1b6f0c7e812315e96f5e6791b3ef41a30b8b8865d187ac51cb42a2e7379a8fe05374ac9dd1ed1b1a2cf56704cddc11d28
+Size: 11460
+MD5sum: 2979ef10d9e9cb0bd04b52e173e7f066
+SHA1: 37d963f6fd466308feab9ff32bacb54b31608188
+SHA256: bd00699cefaa5920089f7102bf18782f03f8c146f0554bcd0c796ba92c6b23ca
+SHA512: 153ac0478197a57df3eb8f4e52cb55c69e5e6a3f8262e307595998d7a8e50a8ffb4e2db4d36d11f3de6c23aaffa54de67f6a12e4beae3c69389dde02092de9b5
 Description: Senri 设置界面简体中文汉化
 Name: Senri简体中文包
 Author: sini921
