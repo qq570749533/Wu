@@ -3376,6 +3376,24 @@ Description: 仅供学习交流，请在 24 小时内自觉删除。
 Name: AwemeNoAds
 Author: AwemeNoAds
 
+Package: com.milkway.apppro
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: Milkway
+Installed-Size: 652
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Filename: debs/com.milkway.apppro_1.1_iphoneos-arm64e.deb
+Size: 169344
+MD5sum: 7b5736db4c30ff6f14b50d002480d884
+SHA1: 2936c1f72cfb667823fbcc30b32d55c634abf8b7
+SHA256: 6924289f717986626a56e8dfe6dba89c94391b9af68a80e9f43275bded98a5ec
+SHA512: ba7ea3abd459ea2df760ba7af465a44fa71c8e2401b698dd9e0fb0d3f901a90904c1045c52e2892d438d23da90f19a4eb639abb894fdb0123328e29995e4cc5d
+Description: 在主屏幕直接查看与管理 App 数据（仅支持 iOS 15–16 越狱，RootHide 环境专用）
+Name: App Pro
+Author: Milkway
+
 Package: com.minis.cclighttime
 Architecture: iphoneos-arm64e
 Version: 0.1.27+roothide.1
