@@ -2784,11 +2784,11 @@ Maintainer: Huayuarc
 Installed-Size: 200
 Depends: firmware (>= 16.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.huayuarc.vpncc_0.1.0_iphoneos-arm64e.deb
-Size: 5750
-MD5sum: 857debc106602aaf5614a221c742c766
-SHA1: f62791e8c632099c3b0c37937cbe856ebb236d63
-SHA256: 7501fd19c8cd0a2cf0b9e91e9cba6597f24d93966321050b359aafe5f8d1b434
-SHA512: 4ee19d57188ffd69d2b15fb6074318ba7423da6b10b1f5ba90991fe5aeb6ddf56ab5148e612498d5cdcda64b81411f8a365fa239bae66a046b23d74ec104499c
+Size: 33056
+MD5sum: a353d51c004903472ea82299523786ed
+SHA1: 264d7b1f63c1b5431cdc4e4ca02fad50c50a6e87
+SHA256: d07d83b22c7bf271d0c0d27fb95320e40b8c43c4130f441e73e7a6e32dfaa59e
+SHA512: 2623e649fc95451b0da32dd1a58bcf31da369b3b878aae7faaddbb2a0bf4552292b436252bbf5365665a0e6c5f192b4663685b7f3ce114a1047b52e8869b39b5
 Description: 从控制中心切换并选择系统个人VPN配置。
 Name: VPN CC
 Author: Huayuarc
