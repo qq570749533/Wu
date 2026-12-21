@@ -3012,11 +3012,11 @@ Maintainer: iosdump
 Installed-Size: 76
 Depends: mobilesubstrate
 Filename: debs/com.iosdump.zone.longpress_1.0.1_iphoneos-arm64e.deb
-Size: 8540
-MD5sum: ea5d49564f14c8c1a06af8ab3a05dc91
-SHA1: dd4d86640e55caa258a9d7a210a215a1d94100a1
-SHA256: 09910cd7e6876e183e2ecc84e41629a1d53a5f47e74d6022660fc3a847f06425
-SHA512: 0e99d901aa99c61a99aca757618a75dbb4b6bc5bfd716c3c51c39acdc394d483ec15b989236807a675fd66d15f6893515965ff18000629f84535985dc3431544
+Size: 8612
+MD5sum: 99755c536b40ff537d0125ef408436f7
+SHA1: ab3c48f5781aea2207c7cd02e6ffdc5492eb2ec2
+SHA256: 6c1c4b7ecaadab9c7bb28b6f3fbc43fdf6af1e0dc4cc5b1fed04df540c232737
+SHA512: e5e1f6c8b8a869c399fc8e6d69e1d7a8f4e0ea74444037f44d5e0277c8bb27ce9856439770118f9449f3c51f8b4564ec96b26ae2c907e57e828ce0131376efe9
 Description: 交互壁纸补丁：长按切换壁纸包，短按在静态/视频/关闭三态间循环。
 Name: 交互壁纸补丁
 Author: iosdump
