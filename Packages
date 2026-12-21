@@ -6983,11 +6983,11 @@ Maintainer: 一个人的冬季
 Installed-Size: 56
 Depends: firmware (>= 15.0)
 Filename: debs/补丁完美.deb
-Size: 4832
-MD5sum: a31afcf07cf78096cec2f98e9ab0e3ab
-SHA1: 9d97af73b0fa464b0bd8df89333db09f84569946
-SHA256: 32a95e3ab62af26c62d084c7b981fec2e497745906a26c95713eec34add95c31
-SHA512: 17e1bea0cf0afa39e87ec857ce95aecfceba21cad0a6948d88a48ff47cc462da04aa65dd506b0f5307c4966f10d177ecd02de1982d2057f23b807acf2364bf81
+Size: 4860
+MD5sum: eb2a15ac1dba8d6bc78b957901c78155
+SHA1: ec1c2d42e91a73cf10dffe4a64fc282f264f904c
+SHA256: 24d7bd8078dcc46a3e0e3af47f185e41ef8ae34aaccd144d73153b51f3461f56
+SHA512: 7c8a3b47019bc5de0d226ac63c7168a8389b1ca8bc69d6e7c885e6f80b0cdf9446923fdae995ac1a66946cf35cff67123053c961fad1abaa99616645cdf5afb4
 Description: 让锁屏弹出的电源选项窗口背景变回不透明的深灰色。
  只管这个弹窗，不会改动手电、相机按钮和底部电池条；
  弹窗关掉后后台自动停止检查，不额外占用资源。
