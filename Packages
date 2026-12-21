@@ -4339,11 +4339,11 @@ Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.sini.senricn, com.dao.senri.cn
 Replaces: com.sini.senricn, com.dao.senri.cn
 Filename: debs/com.sini.senricn_1.1.6_iphoneos-arm64e.deb
-Size: 11460
-MD5sum: 2979ef10d9e9cb0bd04b52e173e7f066
-SHA1: 37d963f6fd466308feab9ff32bacb54b31608188
-SHA256: bd00699cefaa5920089f7102bf18782f03f8c146f0554bcd0c796ba92c6b23ca
-SHA512: 153ac0478197a57df3eb8f4e52cb55c69e5e6a3f8262e307595998d7a8e50a8ffb4e2db4d36d11f3de6c23aaffa54de67f6a12e4beae3c69389dde02092de9b5
+Size: 12068
+MD5sum: 19c6fd1d11aa808474bdeddb8d085932
+SHA1: eea406203aeb8563f4566e34b39e2860fc2b8299
+SHA256: 4222a0ff4855db37d64f8521b42aabf35bf8780454e56020def976da9160bf27
+SHA512: a1885095e33d88418c88fbf395e2cad1f7df331fd6f7d7523ca5d294780bac725f91e887668c5c236315e105cb4c19da9c5ba7c6d96472648040c0ddc7f7b186
 Description: Senri 设置界面简体中文汉化
 Name: Senri简体中文包
 Author: sini921
