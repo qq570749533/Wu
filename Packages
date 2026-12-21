@@ -2090,21 +2090,22 @@ Description: 设置自定义、归类插件。
 Author: SOPPPra
 Name: SettingsRevamp(RootHide)
 
-Package: com.dao.snowboard
+Package: com.spark.snowboard
 Architecture: iphoneos-arm64e
-Version: 1.5.37-Beta4
-Section: 嗨-系统
+Version: 2.0.6
+Section: Tweaks
 Maintainer: Spark
+Installed-Size: 788
 Depends: mobilesubstrate
 Filename: debs/com.dao.snowboard_1.5.37-Beta4_iphoneos-arm64e.deb
-Size: 153994
-MD5sum: 1ddaa849e80060d3e11fe43ce936f312
-SHA1: a3cde7aa2f70e2521f781d4ec5c4a0b7f0a52f6d
-SHA256: acc175d785181d400b78870f43bda86f9cd5b7337c2eefab370ddda59aab1b20
-SHA512: 0ee9a92df77efb44549ed83c6090a1f59231d20d72881edcf5d82edff3b087fdedfb3c7e9c3f8635e70f243961383dc19044feedcd15513f3705ddc46de1c461
+Size: 196132
+MD5sum: ea8ed9b96a873738f1265f8ef5700630
+SHA1: 1ecb4b0958f7dd0d34fd302c71946d8e891dbaee
+SHA256: d7b07cbbdc3597989479b42fdb21cab887ad876b1c42090768d95221e8782de0
+SHA512: b24cb77abfd7881b28f29825b5495b604af1f52051db469c9b59ecec148671d7643ac302b0123ad83a942842619a72f5394147b3ba46644f5c931f1c32d8d6e3
 Description: Snowboard主题引擎！roothide主题路径：[jbroot]/Library/Themes
-Name: SnowBoard(RootHide)
-Author: Spark & Dennis D. Bednarz
+Name: SnowBoard
+Author: Spark
 
 Package: com.dao.stella
 Architecture: iphoneos-arm64e
