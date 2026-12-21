@@ -2750,11 +2750,11 @@ Maintainer: Huayuarc
 Installed-Size: 76
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.huayuarc.sneakycam.menuhook_2.2.5-1_iphoneos-arm64e.deb
-Size: 10812
-MD5sum: 82a32b392d56c27a8fe689cfd4ab47fc
-SHA1: eae8f8bbaf13bdc148a74255f612bde52b132790
-SHA256: 54830837c1b7fa214497c83034356dba2da50a72115cc570a6b40538681306be
-SHA512: dbb5b202904f87b222780cd5847f7fe472b57a6277c16781849489431d4ebd69d0836b8ead26b7529237669af243aa2a81d96b16331fd06f7324afdec3fd0c79
+Size: 10818
+MD5sum: a86c45828f8f6f75653dc1b1757a141c
+SHA1: 1e357de3bae189ed3202bb68d285ecdcf800ef5e
+SHA256: b14f2dee52fb9b4b52a075c736d7e4a26ac1ef7a9c049f2b32f2812b8f4d0421
+SHA512: 2d28e8ed374b11703c5612570f77a437588caf69543a5221228a94206c8c469576f03dfa3cc0561a90572102d8936624338d95efb1c86b51272d0963327d4a3c
 Description: SneakyCam 隐私相机附属补丁：长按相机 / 录像模块直接开启 / 关闭总开关，不弹任何菜单，仅注入 SpringBoard。配合 SneakyCam 主插件安装使用。
 Name: 隐私相机补丁
 Author: Spark
