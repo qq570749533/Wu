@@ -69,11 +69,11 @@ Maintainer: 一个人的冬季
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
 Filename: debs/MenuSleepInject_1.4.0_arm64e 2.deb
-Size: 12042
-MD5sum: 9277c351ed122ea34cfabfef8e3c6525
-SHA1: beceeb9ca19232dfd389f94d475b8ce595de8b73
-SHA256: 6fb48cdc9f0116ea79022e503938728bf1b063ed71ea99b3667a29bec4fc021e
-SHA512: 16a0220ecb5b4a46b2be5be3bc534e062ca3f540aa9c60feb485566272c22b827798408a31f3979b72fa15df8f068ca4fbdda50239d2fcc56d5ccd9e156eae96
+Size: 12102
+MD5sum: edda12a1ade63252ded5365adefbce6f
+SHA1: 1890cc3a5378a64e2fa1bfb23f7e0236d493be8c
+SHA256: 1c2cf96dfba8726ea4ac1029d6c6cd3a63aed735981685a64a6f3bcaa63b3373
+SHA512: 4c35debe061ef78ed7c0b68494cbdc76c1d1c65bacd115607b087836d1ca63ed21cef70c3c97f3e5402d50b3f233929bea68bbca58648f831f9c347e50ba3389
 Description: 电源菜单补丁
 Name: 电源菜单补丁
 
