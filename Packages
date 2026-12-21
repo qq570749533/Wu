@@ -4033,13 +4033,13 @@ Version: 1.0-3
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 72
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.safarix.zh-hans_1.0-1_iphoneos-arm64e.deb
-Size: 5408
-MD5sum: a6143b6e4fdaa28f7de5d0ab887787d7
-SHA1: ef8f9acbf3549028ef452cba6d0de280a61e96b8
-SHA256: f3cbb955299ad06db8f32491b93a57c6858a0bb742c4c1f6bc0d27cbc7ecdce7
-SHA512: a06ab5bb82eb0e8bec22f670eb5fbea0de76f2c1436a8ccd00fe694e9e800ca98e88cf1f5d5b50f9cbeac8a93bd07b9182af8491bd791a27b145083071af86f9
+Size: 5400
+MD5sum: 1a78db2f8c5a36eb8a06ab3e23dd7c6f
+SHA1: f77c017c6912cfba5d5685800d145346665832a0
+SHA256: 5a38f550edfc5350ae8d42739237db54dae699987e299014c2297e113a6da67a
+SHA512: f6684e584454e7d6b376510e546b6fdedb5ba2f9b8a37a55d9d4182870664a8667362084bf2d4ad72bde47016351894b998883d1b2180c7bd1be7134555a7745
 Description: Safari X 汉化
 Name: Safari X 简体中文
 Author: 一个人的冬季
