@@ -294,11 +294,11 @@ Section: Tweaks
 Maintainer: gilshahar7, 0xkuj
 Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/cn.llld.dndmyrecording_1.2.1_iphoneos-arm64e.deb
-Size: 5732
-MD5sum: 5109739e2cd51855bbab3ee163d43563
-SHA1: 89f45ea21daf262a1343c8f10b248b1e4436b029
-SHA256: 058e9fbdf28b2f88944379a08af6d5da0bb24d4c0d5c1b04e0795246d1c2db5a
-SHA512: 41ec24fcf2cfdd8cb3d7383d7a0f0dcadef0425c0aa780c995856a039bd7ba307475a46cf02c06300749feda2c609480c8ec5bd31cca0710b171fdd71d3001f1
+Size: 5616
+MD5sum: 91264142bdca2e8342550af94f4b2c69
+SHA1: a7973ffb169a7274fb9d506f86879b20348664c8
+SHA256: ad87aea7d8c30b43526b0934fde75000b06432c1ea1e98a67cc79f3bd7a3394f
+SHA512: 6fe38255eda9314158b17bbf27604cd3f342e9f76bda18c11bf74228060a7e1a507b64b3f6a598aa191d93288b1ffb21b7f390d1696932eff9bea6b10e30e897
 Description: 录屏时自动开勿扰；停止后撤销勿扰并切回录屏前的专注模式
 Name: DNDMyRecording
 Author: gilshahar7, 0xkuj
