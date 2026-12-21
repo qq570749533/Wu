@@ -3075,19 +3075,19 @@ Author: original
 
 Package: com.iyaway.swapmem
 Architecture: iphoneos-arm64e
-Version: 1.2.1
+Version: 1.2.2
 Section: Tweaks
 Maintainer: Banana
-Installed-Size: 1144
+Installed-Size: 1176
 Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
 Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
 Replaces: com.iyaway.swapmem.test
 Filename: debs/com.iyaway.swapmem_1.2.0_iphoneos-arm64e.deb
-Size: 402354
-MD5sum: f515f66e0a18d6fb2480e9418a21fcd0
-SHA1: 0fb3f506dfb7b3d7beb36e33fac8e69faf7b3a7f
-SHA256: 2cb848ed53014aa73f8a41710d64567fb3615b41b656065e5b20ff5a8524a61f
-SHA512: 433785b382dc24cbf4f31f99a175ff91636f52af5d972ef08403f6f355b27d10435c5fb8dd262662c43cc24558e1abe4aa7725b92d0186fa1909bfc594616866
+Size: 439330
+MD5sum: 9f0e0337b83193e4ed008e6b3aa168f4
+SHA1: bd86aa4d1102481ef178cd9f2ed7664ac2a73f67
+SHA256: e09bd68f67b65924f4016a18d65085271685619aec24c3f64da8b6f167b30716
+SHA512: 9d94ccc641a76413f5f711bca17f00a083bdbc8dd327b9fd5bc52122446518c035dcc25e6d88cdf18dcd691d4677f5b295f3c9617ad4d58a6148041c3dfebda4
 Description: iOS 15-18的交换/冷冻设置和应用程序保护，可选自动启动和紧急保护。
 Name: SwapMem
 Author: gavin & Banana
