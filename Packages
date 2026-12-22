@@ -359,19 +359,18 @@ icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 
 Package: cn.octoforce.squidgesturepro
 Architecture: iphoneos-arm64e
-Version: 2.7.6K
+Version: 2.7.6K-1
 Section: Tweaks
 Maintainer: SquidForce, Backup
-Installed-Size: 6620
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
 Filename: debs/cn.octoforce.squidgesturepro_2.7.6K_iphoneos-arm64e.deb
-Size: 1123442
-MD5sum: 4017f5581b63f82cbf0a39202c06e423
-SHA1: 0ef4d99412c59ca9c85476e3773b98712a2f458f
-SHA256: a63b1ca11dca8ab88f20d905aa1abdafc738f5df5683f96281aecab5b036495a
-SHA512: 0414b6f053e319b9f4b81522edb9901ced76d3720835645410d758fe3ce5d771bfb9d2d6c7f154768a2ae09b082e7509677213d85acb24549a6d28e30e0b3d77
+Size: 952448
+MD5sum: e51730a31ba664f9d75a17b67dacdf59
+SHA1: 2bfbf4e95925a2ee197b136ba52a18c7e4185e3a
+SHA256: 157d35f4f2bf037c018a01376710ab5aeecb1e25810f3501a5d683c361ed1a9c
+SHA512: 7064fd8ac6b6910aa70a8349f1ad551e288a63665278d91fb7b210bfbd07b404a0712a820d3e01638c411f6128ec10321f9a9bf42a0b4a3b62e372e748b1871b
 Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
  * 触发方式
  * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
