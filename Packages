@@ -1227,22 +1227,22 @@ Author: Chloe
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/js.json
 Icon: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/icon.png
 
-Package: com.colby.fivegahelper
+Package: com.tk.fiveglogo
 Architecture: iphoneos-arm64e
-Version: 1.0.0
+Version: 1.0
 Section: Tweaks
-Maintainer: colby
-Installed-Size: 74
+Maintainer: 一个人的冬季
+Installed-Size: 76
 Depends: mobilesubstrate
 Filename: debs/com.colby.fivegahelper_1.0.0_iphoneos-arm64e.deb
-Size: 8888
-MD5sum: b6ebf6a440cfe712296a8d0dcf3a0fba
-SHA1: 5d9ff0922e1c90c1d682b2d0d96ad249c3ef9831
-SHA256: 9d74b07ec6589b65da53ecefcf61a5fe97c7954a6c5474217f4e6237c3f95de7
-SHA512: 3414016cdde04ce4a8499bb5b9778c4e8c92699a100366b3b84cfceb6d2bd890f1d37c41609034e1ba90076ea81a15e68281b54f775d7301a89e640306833c1b
-Description: 将状态栏 5G、5G+ 等蜂窝标识显示为 5Ga。
-Name: FiveGAStatusBar
-Author: colby
+Size: 3400
+MD5sum: 03fe54050a44f4b5911945cc3b962623
+SHA1: 42ce3dde1dedecaea9fd354d8c12a6245f5410c2
+SHA256: 8dc8d8d17554da418c4643c8c6463b69d9efb7e703fefe90f79d23d2c5df6093
+SHA512: e96077e58d5d31cb774b298862c76bae790deea8ee282527cde34590bb0b06b222fc93dfbe2bec867e7d5932a3a93c67b73f641a8cb8b9db7a9b46ed39b14716
+Description: 状态栏蜂窝数据网络标识 5G 替换为 5Gᴀ
+Name: 5Gᴀ标识
+Author: 一个人的冬季
 
 Package: com.colorblack.wetypematerialglass
 Architecture: iphoneos-arm64e
