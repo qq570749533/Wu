@@ -3893,6 +3893,24 @@ Name: AppLock
 Author: P2Kdev
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.com%2Ficon%2Fcom.clezz.touchr.png&s=180x180&f=webp
 
+Package: com.poq.sneakycam
+Architecture: iphoneos-arm64e
+Version: 2.2.5-1
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1424
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.poq.sneakycam_2.2.5-1_iphoneos-arm64e.deb
+Size: 260596
+MD5sum: 9ec8398565c1628d647d165173c45eee
+SHA1: 482a8b014a8afb68888c87c6ba0daca85a059988
+SHA256: c24dc71e46b76cc28f4d64da7e90e90c3dadc952abdc6221ad7e30371407543d
+SHA512: 1e6a3ea1d0b3bc8bd4ed0f236675748d0b973a429747cd3c47ef00d9e09401234d1b58250fe5205deb6eb19be47f293900ef3bba3dad9590a81933dc2f793f36
+Description: 一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心增加一键启用/关闭模块。视频或者照片默认保存路径：/var/mobile/Media/Camera。
+Name: SneakyCam隐私相机
+Author: Spark
+icon: https://huayuarc.github.io/icon/SneakyCam.png
+
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64e
 Version: 2.2-2beta16
