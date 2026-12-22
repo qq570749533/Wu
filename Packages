@@ -1154,23 +1154,6 @@ Description: 数据切换补丁
 Name: 数据切换补丁
 Author: 一个人的冬季
 
-Package: com.sim
-Architecture: iphoneos-arm64e
-Version: 1.1
-Section: Tweaks
-Maintainer: 一个人的冬季
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Filename: debs/com.ccdatarate_1.1-30_iphoneos-arm64e.deb
-Size: 193454
-MD5sum: deb23ad856779926d94b25d02f59ae9f
-SHA1: 271d33a06c44c0a1cc31744d36902db7c4753644
-SHA256: 9190b10b1afbe9c125e6233e9dc7d4711cb9230f937369b10ffc3ff72b4e0388
-SHA512: 13393733b69e5a86ad9e712d68c70c4a1314429e4f381a50314247d9565d4611bb8c378f1ec76ec928ff29b94e0266be632c7adf216d8c1740801931e09b28d6
-Description: SIM切换和5G/4G切换，需要安装补丁。
-Name: 数据速率切换
-Author: 一个人的冬季
-
 Package: com.ccdnd
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -3247,24 +3230,6 @@ Description: 启用屏幕录制功能，即使在锁定屏幕上也能始终工�
 Name: RecordAnywhere
 Author: Muirey03 & lclrc
 
-Package: com.lclrc.recordanywhere
-Architecture: iphoneos-arm64e
-Version: 1.1.0
-Section: Tweaks
-Maintainer: Muirey03 & lclrc
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/com.lclrc.recordanywhere_1.1.0_iphoneos-arm64e.deb
-Size: 6224
-MD5sum: 806ae8fe6677321896b789cd54796d2c
-SHA1: eb81ab19aa30082a258d06760e85e2a4549540e0
-SHA256: 6fb1da38c6ccd344ccf2b021806f914c7ad2d7ca3de8c27550488238690f7f32
-SHA512: dd2d51bc85e8b59db5b78938dd71f3c2f93a8865d1385c918c76e1c549ced049ab6ab948aa8af3804231aecfe0772a278acbee0c16d43696138b8811b4fa3046
-Description: 使手机在锁屏状态也可以继续录屏。修复支持Dopamine，感谢原作者提供的思路。
-Name: 锁屏录屏RecordAnywhere
-Author: Muirey03 & lclrc
-
 Package: com.lenglengyu.ghallownetwork
 Architecture: iphoneos-arm64e
 Version: 0.0.1
@@ -4070,7 +4035,7 @@ Maintainer: sini921
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.sini.senricn, com.dao.senri.cn
 Replaces: com.sini.senricn, com.dao.senri.cn
-Filename: debs/com.safarix.zh-hans_1.0-1_iphoneos-arm64e.deb
+Filename: debs/com.senrizh.cn_1.3.6_iphoneos-arm64e.deb
 Size: 12480
 MD5sum: 75fe5c96281763fc7f69ee9efbfd6433
 SHA1: 107d7a204d546bbcc0758c2785db897385b5e0cd
@@ -4153,6 +4118,23 @@ Author: SHTM
 Icon: https://orig.shtm.best/descriptions/com.shtm.neowave16/NeoWave16.png
 Depiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
 SileoDepiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
+
+Package: com.sim
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: 一个人的冬季
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Filename: debs/com.sim_1.1_iphoneos-arm64e.deb
+Size: 193454
+MD5sum: deb23ad856779926d94b25d02f59ae9f
+SHA1: 271d33a06c44c0a1cc31744d36902db7c4753644
+SHA256: 9190b10b1afbe9c125e6233e9dc7d4711cb9230f937369b10ffc3ff72b4e0388
+SHA512: 13393733b69e5a86ad9e712d68c70c4a1314429e4f381a50314247d9565d4611bb8c378f1ec76ec928ff29b94e0266be632c7adf216d8c1740801931e09b28d6
+Description: SIM切换和5G/4G切换，需要安装补丁。
+Name: 数据速率切换
+Author: 一个人的冬季
 
 Package: com.simon.ccmusic
 Architecture: iphoneos-arm64e
