@@ -4522,17 +4522,16 @@ Author: Skitty & SINI
 
 Package: com.sini921.fakesignalbar
 Architecture: iphoneos-arm64e
-Version: 0.1-11
+Version: 0.1-12
 Section: 越狱插件
 Maintainer: alias20
-Installed-Size: 176
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini921.fakesignalbar_0.1-11_iphoneos-arm64e.deb
-Size: 5998
-MD5sum: 1ebd351e59b2f74cce6ebe20e15b7911
-SHA1: 01c8ef76791f39049905932c7f2bcfdb26972b68
-SHA256: 734dac3a4a72bbf47441143761945288cb23f2874a573c97dfaafa3f3f36bf0d
-SHA512: 929c2c9503482f69e3d638f805868a6d6fc58276c753be2893ed214c501562caeb34aed9c58ca11997f27232e530ebf18b4300d8e219c9c7ac14c61faa54a34f
+Size: 6104
+MD5sum: 78d32f4d411a21becf2b982518c781d6
+SHA1: 14fb860d2e44f79fc31a887190710f1ce0fdebf2
+SHA256: 454ac656783613b1645a607ec28685fff13ce5424b3f9895ec48d443269d507c
+SHA512: 29ee9019ead45003ce907f6ee1b7718ea9729fbb6e28885aaa1729975fe9969c81647e5d2f16c8862cd6d866bf52b0fbf1106d2a360c52050fe5483e5ee2e027
 Description: 显示虚假5Ga
 Name: FakeSignalBar(roothide)
 Author: alias20 & SINI
