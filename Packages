@@ -3578,17 +3578,17 @@ Author: Nathan
 
 Package: com.nathan.internalstoragesettings
 Architecture: iphoneos-arm64e
-Version: 1.1.6
+Version: 1.1.7
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.nathan.internalstoragesettings_1.0.6-diag_iphoneos-arm64e.deb
-Size: 9948
-MD5sum: 703f2878e8d434e44153f1424a1f7ec3
-SHA1: 073514548908414b7876ebdf339d9f333e1b9237
-SHA256: f69daaca1b96406b6504f6bc089257163090f4d58e8e1e9d74f65b42d8097428
-SHA512: 5bcb52e336e0c3f3b9cbd1b9e72e78d0413c5d71b2347c2062933315cd7d25a30f8fe226426a8f79e57e52fefe6de437b1de9cdfa1b8a34811ff2e5c5cfac6f7
+Size: 10332
+MD5sum: 900e339cad1686ec7cc1ec4caef174ab
+SHA1: a5bc80c9480573c664efbf74134227e7fee13881
+SHA256: 0cd7b3fd1960562e069601f2edef9c9b2bcaf89208efd1df6c111438a10b8245
+SHA512: b972c67ef6c84b01465ef3fbcca0b3cdee74feca735957fe3b345dcfe6abc27a33f50e1b80d343683c5b1bbf13969e6b86d1831855db8eb58a7903c2f11f1656
 Description: 调整以启用隐藏存储设置，并定向汉化 iPhone 储存空间页诊断弹窗、详情页标题与字段行
 Name: 内部存储设置
 Author: 一个人的冬季
