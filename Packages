@@ -2429,17 +2429,17 @@ icon: https://huayuarc.github.io/icon/safesim.png
 
 Package: com.facedowntolock
 Architecture: iphoneos-arm64e
-Version: 1.1.0
+Version: 1.1.1
 Section: Tweaks
 Maintainer: qq570749533
 Depends: mobilesubstrate, firmware (>= 15.0)
 Replaces: com.cydiageek.facedowntolock
 Filename: debs/com.facedowntolock_1.1.0_iphoneos-arm64e.deb
-Size: 3736
-MD5sum: 86e7028b62ebdb40729460ea2e2e0130
-SHA1: eaa142f03e6a7517ae8661e442e6ca6294d7422a
-SHA256: a9504cff2559a61d22ca34a7663e056194cc1475da98cd79a13ad037351f9f40
-SHA512: 1fdcc26cd9d091bbf3aa5e371a8e0463bb5e24218623b3aad632fdd97153a771c62362d5470f027562fe043e5a6847dd7c61d1c9500ab8b42b135e8996285012
+Size: 4060
+MD5sum: 11517dc4755d6e4caa68fee837ad1aba
+SHA1: 8faa9b2d9bec13105c668aaac3c90286a5052734
+SHA256: 9e31aa95bcb4849de7381ab29c258fe37c2af7ece8f25c99c40db3c17417427c
+SHA512: ff6a1d0ee8b13cebf355b5a32c27d8f69c61eb6cd366dca0e2610101672dda3c5153c221b06cd8245cdc92ddc952f67c1c6a0950397c80b6fb3076b1cad760b1
 Description: iPhone 屏幕朝下放置时自动锁定设备
 Name: 设备朝下锁屏
 Author: qq570749533
