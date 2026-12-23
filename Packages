@@ -5059,24 +5059,6 @@ Author: unknown
 
 Package: com.user.autovpncontrol
 Architecture: iphoneos-arm64e
-Version: 0.0.7
-Section: Tweaks
-Maintainer: Liv
-Installed-Size: 193
-Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
-Filename: debs/com.user.autovpncontrol_0.0.7_iphoneos-arm64e.deb
-Size: 32928
-MD5sum: e93f7537c1e13f674d7797cda06ef682
-SHA1: 751753b5449061ea4465b06bba8a2c37853d1c06
-SHA256: ad8539480ee24866aa39f47fe9eda67aa203ca7dd480d3a268d99ffedc109232
-SHA512: 2c78a22f855309ee7d901711e634951da829f94ec4cc1efd562766962fb762646c900d915c42681100e669cd88c9e7eb795938673a0fe7eab0ec01b1951791c7
-Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
-Name: Auto VPN Control
-Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
-Author: Liv
-
-Package: com.user.autovpncontrol
-Architecture: iphoneos-arm64e
 Version: 0.0.9
 Section: Tweaks
 Maintainer: Liv
