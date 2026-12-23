@@ -5435,17 +5435,17 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 
 Package: com.wkk.photohide
 Architecture: iphoneos-arm64e
-Version: 1.0-7
+Version: 1.0-8
 Section: Tweaks
 Maintainer: wkk
 Installed-Size: 72
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wkk.photohide_1.0-6_iphoneos-arm64e.deb
-Size: 3268
-MD5sum: b4ce6365aa79e21d9015ab0db2cb6cf3
-SHA1: 263cc9f385a8099d812c9e9d52256976f1d3030a
-SHA256: 240177a24c332588f2112084bf9027b808cf204bbe0129bd3f0f0d8a49f78d7c
-SHA512: add639cd4eae630ec5a96ff893d3cb6e9b10a2fb0ef3490efb1ad6e3a0b01b33db833833d6a2b3ff266e5c92059e75f007e4043f64a03158de49a25f062b567d
+Size: 3148
+MD5sum: f2e23ac04456fe9e618f52241a33a9ce
+SHA1: 291b9c6bcafd5f7808853faacf4ff8a73f3676a9
+SHA256: 9919bf0eefe6614084a1cf2a2e7817d7ccc909a836b13979e3d432d4ac31ed82
+SHA512: 863ed7677874428dc0bcb0f70d38e0cc4c0781d2a9442799a0f0faf611f1140957ed9e85249c719eecae5907b71c78c2f3a4f48815f3dd361c4d7d759fc00782
 Description: 隐藏相簿标签页系统智能相簿
  * 隐藏：个人收藏、已隐藏、重复项目、导入项目、截屏
  * 保留：最近项目、最近删除
