@@ -971,17 +971,17 @@ Author: Custom
 
 Package: com.azzou.rounderls
 Architecture: iphoneos-arm64e
-Version: 1.5.7
+Version: 1.5.8
 Section: Tweaks
 Maintainer: Azzou
 Installed-Size: 72
 Depends: mobilesubstrate, firmware (>= 13)
 Filename: debs/com.azzou.rounderls_1.5-6+debug_iphoneos-arm64e.deb
-Size: 3508
-MD5sum: 3b36810bbc2cbd59823e22a4eb56c705
-SHA1: 390b138e773b5a2670ac64294c42a57bff9299b5
-SHA256: 306257ddcee4fcc87a09f028afa3f8982d40a20de389dbe2e114f017f1bda89d
-SHA512: 5223f4f68e17447226881d58272e7ae8b1c93d67fdca66cdea9e72ae83a0a7cbdceab505a544da7e17853ac6e6f5c396dd8b2a31d9a421fade1e35654efe7207
+Size: 3404
+MD5sum: e0d594611ce03f7080f15e6599e31517
+SHA1: fd9646e2610c4cea2de5ed93c003732e85ab9830
+SHA256: 60ea0f6a2c2b84914bb4a459126898f6f0a92dd7e6fe67efc1d927894739c2a6
+SHA512: 04225c76cdd6e907a620db48f66a53ecdf7c9541ccae3edf803dd3ab18027c2a0e16ee5ff23367abb098eb6cf3d8b8029d91c36de3d70b1bac137b27d663a5ba
 Description: 一个让锁屏边角更圆润的小插件。
 Name: RounderLS
 Author: Azzou
