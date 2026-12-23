@@ -6481,16 +6481,16 @@ Author: wkk
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64e
-Version: 9.3.78-1.91
+Version: 9.3.78-1.93
 Section: Tweaks
 Maintainer: Hao
 Pre-Depends: rootless-compat(>= 0.9)
 Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64e.deb
-Size: 1744964
-MD5sum: 9ea8c6b29380b7a63e19efa00ab320c5
-SHA1: 30d20ee4fcec6aaadcbbbc18acf77dfef6dbc50e
-SHA256: 803ffcdcc5bf415d6aabeffb88b33a1d31234c7c4b86ca532b64752d4ba9b53b
-SHA512: f16b90e6fcdef660152c9a6999427bc073e3dc3bf2aa03e671b3671c11abc88fd79ff7d7525e4879a0087faeb3bc0af67120a09dc2a712c789fcd11d74dc2f80
+Size: 2411170
+MD5sum: 9e22aa779a9f57bd6085fb6fdbaf8f15
+SHA1: a8270b040b16a6fc9497418385c953de4d620f56
+SHA256: 533c0475f08f85131d4895a36b3f9925cd48102ab1af5d9565842f3e24fb868e
+SHA512: 6ebc9a6071832a0588eca0a99d9a26c840e7c891d53055ccc1319eb892f2e6e5acceebd84dcb765f2ab648e5490c956391d41648042550805a07c86db400253d
 Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
  面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
  表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
@@ -6501,7 +6501,7 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
  拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
  .
- 1.91：新增密文密图。
+ 1.93：解密视频预览新增进度条与 0.5x 至 2.0x 倍速播放。
 Name: QQ彩虹糖
 Author: Hao
 
