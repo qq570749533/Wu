@@ -5075,6 +5075,24 @@ Name: Auto VPN Control
 Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
 Author: Liv
 
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64e
+Version: 0.0.9
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 193
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.user.autovpncontrol_0.0.9_iphoneos-arm64e.deb
+Size: 35822
+MD5sum: 8fc4802d346e08a9af3f11874651cea3
+SHA1: 8de8b1e0eb811a600a7bf16bbc5e8937a7565874
+SHA256: 5b27ec0b4eb9891c40c4b8aa4a4da316076e791854be6099d14919d96c6a43c4
+SHA512: 24dc1c742c802896d59d18387bba65f14129b0ce406b823461629a24d27df9118b3387b340517853b674093ccf9e6b32f925740eb0ee33a6c015b542af094617
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Liv
+
 Package: com.valo.reader.tweaks
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
