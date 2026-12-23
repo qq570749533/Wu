@@ -1140,15 +1140,15 @@ Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
 Maintainer: 一个人的冬季
-Installed-Size: 76
+Installed-Size: 96
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.ccdatarate_1.0_iphoneos-arm64e-xz.deb
-Size: 9320
-MD5sum: d3a18ddb37036c6f6cc2d87eaa2b424e
-SHA1: c5097d4479796e684de061a1a6d04029d88420fc
-SHA256: 1b9b3d61a7005fb77ff31edeaf9b8fc2bbc6a182d590ad93c4c7583854229d05
-SHA512: 62b34cc289c2f6ffcb0e57ab9bb57eee8b21af44a5946c38070678445ec1ba825af88dc7f2ba181de15911ab2d87d0862944892b5b9741924c624cfb398c4307
+Size: 9564
+MD5sum: d6109d340d7c61a6a3b30b9643e04705
+SHA1: 4f8d1bbd04e9a600a85af10934eae36a63324ac3
+SHA256: 233d581a86222064303a82a63bd7e78e0e6414f006a13fb622a69a1f2022545c
+SHA512: 64eb3d93628741407f83ff384a4bb920b17278769856b03a81b81ffd5aa416d893e055239299b458400fecb0cca73050b41d136d71689f55191c7a70bdd834b4
 Description: 数据切换补丁
 Name: 数据切换补丁
 Author: 一个人的冬季
