@@ -6358,17 +6358,17 @@ icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
 
 Package: iya.banana.flashlight18
 Architecture: iphoneos-arm64e
-Version: 1.2.2
+Version: 1.3
 Section: Tweaks
 Maintainer: Banana
 Installed-Size: 1349
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/iya.banana.flashlight18_1.0.1_iphoneos-arm64e.deb
-Size: 937420
-MD5sum: de09b79146cc04b9d54fe12af69d7be1
-SHA1: 067056674fcc6211292610b47bb47147a1645e63
-SHA256: e0366d3a02b1f405dcfcd1dfc51134ba03756f13d52c7a8a56b39890b2035110
-SHA512: 35525fbcf72a328289a13bddd0ad202b8b6fbf7bd1d17322648386e891c33332804f4c077baedfd523ab38d967b14c62e6a4c92a1b9738f85c4d44ec2d9f0d84
+Size: 937412
+MD5sum: 331155f71aba8b61e20c02bee6d4815e
+SHA1: d1b5c2d93c19f12b10ac49ff3ab51c29e6b78c23
+SHA256: d01e72c733726dfbaab8c8a400372cfd3a4492bf175493f1fc4d39fe5937e3ba
+SHA512: cd35207dc7852bef5a98dbd2a30b5da10e31f13e8015cc9bf02d6b1458a1c20f548235ad39be3109b3e87e71fd2b34582a95fed41cadec1cfa232bfb2d86cf62
 Description: 仿iOS18风格的手电筒控制。
 Name: Flashlight18
 Author: Banana
