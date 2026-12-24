@@ -5798,7 +5798,7 @@ Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xybp888.callassist16.dopamine.roothide
 Architecture: iphoneos-arm64e
-Version: 3.6.3
+Version: 3.8.0
 Priority: optional
 Section: Tweaks
 Maintainer: xybp888
@@ -5806,12 +5806,12 @@ Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
 Conflicts:
 Replaces:
 Filename: debs/com.xybp888.callassist16.dopamine.roothide_3.6.3_iphoneos-arm64e.deb
-Size: 3639616
-MD5sum: 5db1197d33b8c25d3d51d7b3e613ec04
-SHA1: bff2f785cd683fcd520abae389d6ccab258aa67a
-SHA256: 224715c16a5d237fd333b0b5582fafc1efa2e038d1fb0ba2490cccc3822cf41d
-SHA512: d1f1f10f3d1c9c1cfb4cb4dc7e30095fac3a0b7b1c5901d3c04e0b42b0729cbf64fd6e8e2bcfebb6a629e0e63363e7a9d7a01c2079f61fbf603f2eaf5a4f381f
-Homepage:
+Size: 3615996
+MD5sum: 1fcb291c84eebdb355230773612e3745
+SHA1: 50ffb67399fa15761d0076fb379c74d3acb7aa9b
+SHA256: 2e9cc853c4af8fe2ebae7652f714fcc0cded049207262b6be7340a5c41d1ef47
+SHA512: 4eb2ae3acd079de4f0d7cba6da8736682c32a150e7c59c65afe34e63d9e064c8947973c2177122b057bc003beb28d7972db07ff393041e8c9e64e40c7d7c8a3c
+Homepage: https://apt.htv123.com/
 Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
 Name: 电话助手iOS16-正式版(Roothide)
 Author: xybp888
