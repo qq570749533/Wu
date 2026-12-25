@@ -2831,6 +2831,24 @@ Description: 在时钟应用程序闹钟列表中添加搜索栏
 Name: AlarmSearch
 Author: iCraze
 
+Package: com.icraze.appenumfix
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.icraze.appenumfix_1.0_iphoneos-arm64e.deb
+Size: 3796
+MD5sum: 108c9499e49b2fe6e136dfe414b637f1
+SHA1: 35d5854f4829a2172e8d8a0cb29e3db57462bbaa
+SHA256: 765f88765c16d280ea4f82a72d52b7bc029dbe80fcd3544a16a8f94aabf83416
+SHA512: ce5e86e6757665b336712698c85458332eee5aac00fee2887ff56557e591d10dfecbfa976cc515a9c28e5db573939bdb603f5f3e70e5d210483d544d5b013332
+Description: 越狱调整以修补CVE-2025-31207，该漏洞允许沙盒应用程序枚举用户已安装的应用程序
+Name: AppEnumFix
+Author: iCraze
+
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64e
 Version: 1.2
