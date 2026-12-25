@@ -2864,6 +2864,24 @@ Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix (RootHi
 Name: MobileBackupFix
 Author: iCraze
 
+Package: com.icraze.notitapdelay
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.notitapdelay_1.2_iphoneos-arm64e.deb
+Size: 5640
+MD5sum: 08da89cba41113bd7feca8d5129d4afa
+SHA1: f66c48462a0f76d0af261cfc8c4a2256f0224f00
+SHA256: 3cc25310d26c2014b7e697def81b4f257896fae5fff52e58c8515425e906f483
+SHA512: c41af6457354da73f5d6d14e6eaf2740744bf390eb84b9e5b9c54cb2dbcb8ba0556e0bd3a8e845a98ccb35dae71453faff70dd764fb4a85c970863ece3c07d53
+Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
+Name: NotiTapDelay
+Author: iCraze
+
 Package: com.iiAXun.cameralevel
 Architecture: iphoneos-arm64e
 Version: 1.0.1
