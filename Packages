@@ -2813,6 +2813,24 @@ Description: 光标丝滑
 Name: SilkCursor
 Author: 半生年华
 
+Package: com.icraze.alarmsearch
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.alarmsearch_1.1_iphoneos-arm64e.deb
+Size: 15726
+MD5sum: 0333779139e645a6c95ea0d67a6f61bb
+SHA1: 4dd6bc0fdf555b94c71fd29fdee3b374cc01bc10
+SHA256: c70758f2dc6322a521457c9a0a12a994da99255941be97fea11c89aa8a031dd4
+SHA512: cd2d2f5b7d70d5e4682fb456e14f614f132dc4130d795029ce0a5834ed776cb287ad3060589a5b3912a613ee6d509613c5261cb21ff7bc007beac27057f4e796
+Description: Adds a search bar to the Clock app alarm list
+Name: AlarmSearch
+Author: iCraze
+
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64e
 Version: 1.2
