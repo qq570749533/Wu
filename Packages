@@ -2815,17 +2815,17 @@ Author: 半生年华
 
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64e
-Version: 1.1
+Version: 1.2
 Section: Tweaks
 Maintainer: iCraze
 Installed-Size: 136
-Depends: mobilesubstrate
+Depends: mobilesubstrate, firmware (>= 12.0)
 Filename: debs/com.icraze.boringsslcertfix_1.1_iphoneos-arm64e.deb
-Size: 6610
-MD5sum: db7d377493732c4e4c650a2406a3a3d0
-SHA1: 4dda8ce7e56c0beaf5913ef8c9f2a375463aece6
-SHA256: de3b6ed6f993a2de9c704467837ca3c0c2c8e4bfcde62b67310d9e90cb58d6e7
-SHA512: f0e445db3e93620a357d6b2263a3c6d35c2c334b85d86393e80e905597d93ec4caea858bc2b4650ba28a8a7bd7e994a4022340f2110dcbd0bdfdca078ec0cbaf
+Size: 6822
+MD5sum: 2780035eb42b6c755f90c4c109339a55
+SHA1: a9201d4aa6b5f65357f205f5ab5178b2bfe5ce06
+SHA256: 6489641e3f91112deb314e55405e31f20ff3073381e298f3d258792d7dcdd0d2
+SHA512: 1a1b3e4a8c669d9517ac88f42155dcb5105d83e68014c7611c91b36c08112dc07ba0648616d7601c6299d2b7b32dd60d00cd38ad4ef7967d7a1ab0e76b2170f4
 Description: CVE-2026-114015 BoringSSL叶子证书验证修复程序的后端
 Name: BoringSSLCertFix
 Author: iCraze
