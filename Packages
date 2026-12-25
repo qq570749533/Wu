@@ -2848,6 +2848,24 @@ Description: CVE-2026-114015 BoringSSL叶子证书验证修复程序的后端
 Name: BoringSSLCertFix
 Author: iCraze
 
+Package: com.icraze.complicationsfix
+Architecture: iphoneos-arm64e
+Version: 3.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.icraze.complicationsfix_3.0_iphoneos-arm64e.deb
+Size: 6354
+MD5sum: ebfe8a68e67b41e90737534346370a75
+SHA1: 6f1ec6a60068ee31bcc75e7e53105bc566044c9b
+SHA256: c6ae2366c92fb75f7d6c672058e4327886047e443e9beb6e18c688cf33e55f62
+SHA512: 958955764357759f5269df867dc8ee1cfd4bcaa7e183c0c2eee41de804d1744819cd3d164334f5841fc6c3aa0f264541788636ed2197d2ef3ca7a309d37972e9
+Description: Fix Complications tweak on iOS 15-17
+Name: ComplicationsFix
+Author: iCraze & AlexBurneikis
+
 Package: com.icraze.keepmyjb
 Architecture: iphoneos-arm64e
 Version: 1.1
