@@ -2909,12 +2909,12 @@ Section: Tweaks
 Maintainer: iCraze
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
-Size: 3928
-MD5sum: bc187f2a8847c5f99284207925c8114d
-SHA1: a1054f36b1408c0cee4f0d033e7c60f2a2663b58
-SHA256: 03113e5671e12ef0a6c273204ee5f7a5ae33e1f355e3ab89d3cd927e973dc112
-SHA512: 583bd405c9e29278b018f16296a87b4b315409409a298af864ac8652905c1d7c0241db3e30a3029d4e807fa542fe2114fdb780195156f5b2409a08744ad55e4f
-Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix (RootHide build)
+Size: 8420
+MD5sum: a4fcd74ed2cec4bb97f2beb79f7e188d
+SHA1: 034166f27a9ac3c8d8d3b61ee1fe216af0954a6d
+SHA256: 12089051dd1abf3f7d5dd4babbae1a55d7346850c3ef2cb33861a024826b8998
+SHA512: a658743a8efa0626dfcfdb4704025717c30f547ed9465ba14b9553ab3f133c888be30a75a2f174ff75ff748df070a551ec4fdc5991a40234cc011795454261b4
+Description: iOS 27.3.1 MobileBackup SQLite处理修复的后门（RootHide构建）
 Name: MobileBackupFix
 Author: iCraze
 
