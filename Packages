@@ -2858,10 +2858,10 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.icraze.complicationsfix_3.0_iphoneos-arm64e.deb
 Size: 6354
-MD5sum: ebfe8a68e67b41e90737534346370a75
-SHA1: 6f1ec6a60068ee31bcc75e7e53105bc566044c9b
-SHA256: c6ae2366c92fb75f7d6c672058e4327886047e443e9beb6e18c688cf33e55f62
-SHA512: 958955764357759f5269df867dc8ee1cfd4bcaa7e183c0c2eee41de804d1744819cd3d164334f5841fc6c3aa0f264541788636ed2197d2ef3ca7a309d37972e9
+MD5sum: c98be09cf83b2b318bc9e41d58a2403e
+SHA1: e442dde92fc154d238cdc5d971c0ec502b0c87e0
+SHA256: a8ce98123ade3f6de6ae5e3652d71b3d3c9d91c42b8743a1594525fd5ff68995
+SHA512: 89b7af0b0dcccddb3a8274ce23514512774a92bf99ac3b7dc18ff7384f44ab7b87e20e2a49d9bba1e8c766ecc2c151774abb3c6394cb9ac8ca360e0a22f7314e
 Description: Fix Complications tweak on iOS 15-17
 Name: ComplicationsFix
 Author: iCraze & AlexBurneikis
