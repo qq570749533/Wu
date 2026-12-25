@@ -4081,6 +4081,28 @@ Description: TikTok的一个很棒的调整！
 Name: BHTikTok++
 Author: raul saeed
 
+Package: com.roothide.lockdowns
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: DarkSword
+Maintainer: roothide
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.roothide.lockdown
+Filename: debs/com.roothide.lockdowns_1.0.3_iphoneos-arm64e.deb
+Size: 10926
+MD5sum: bcae5307a6234a6d465d834bdedb7abf
+SHA1: cf33b195b3e8fa1cd55c0d12325ae1af0a303d77
+SHA256: 7543471d7c68cc07c18852e4142ded2a791c83108117646062c95d5d6f1d1a76
+SHA512: e1a75ecd5ace6bc0a0309ec267560d7f43ae72271e6c662d63feb116d02356817da99ad56985ef4d2a34758be2d3ec2084b8eaeb22f735ceeadfc559075bc195
+Description: 该插件可有效防护DarkSword/Coruna攻击，保障设备安全
+ * 同时支持BootStrap半越狱，BootStrap需要手动对 Safari 开启注入
+ * JSC对WebContent过程的安全强化。配置JavaScriptCore选项以消除漏洞利用原语（addrof/fakeobj、JIT类型混淆、GC UAF）。三个安全级别：平衡、严格、最高。
+Name: Lockdown DarkSword
+Author: roothide
+Icon: https://TrollStoreX.Github.io/sileodepiction/Lockdown/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Lockdown/js.json
+
 Package: com.roothide.patcher
 Architecture: iphoneos-arm64e
 Version: 2.1.5
