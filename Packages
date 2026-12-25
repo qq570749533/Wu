@@ -2813,6 +2813,23 @@ Description: 光标丝滑
 Name: SilkCursor
 Author: 半生年华
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: debs/com.icraze.boringsslcertfix_1.1_iphoneos-arm64e.deb
+Size: 6610
+MD5sum: db7d377493732c4e4c650a2406a3a3d0
+SHA1: 4dda8ce7e56c0beaf5913ef8c9f2a375463aece6
+SHA256: de3b6ed6f993a2de9c704467837ca3c0c2c8e4bfcde62b67310d9e90cb58d6e7
+SHA512: f0e445db3e93620a357d6b2263a3c6d35c2c334b85d86393e80e905597d93ec4caea858bc2b4650ba28a8a7bd7e994a4022340f2110dcbd0bdfdca078ec0cbaf
+Description: CVE-2026-114015 BoringSSL叶子证书验证修复程序的后端
+Name: BoringSSLCertFix
+Author: iCraze
+
 Package: com.icraze.keepmyjb
 Architecture: iphoneos-arm64e
 Version: 1.1
