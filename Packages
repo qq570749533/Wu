@@ -2909,12 +2909,12 @@ Installed-Size: 136
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.icraze.notitapdelay_1.2_iphoneos-arm64e.deb
-Size: 5640
-MD5sum: 08da89cba41113bd7feca8d5129d4afa
-SHA1: f66c48462a0f76d0af261cfc8c4a2256f0224f00
-SHA256: 3cc25310d26c2014b7e697def81b4f257896fae5fff52e58c8515425e906f483
-SHA512: c41af6457354da73f5d6d14e6eaf2740744bf390eb84b9e5b9c54cb2dbcb8ba0556e0bd3a8e845a98ccb35dae71453faff70dd764fb4a85c970863ece3c07d53
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
+Size: 4318
+MD5sum: bfa5962c0a79adf9493eb6474160df35
+SHA1: 352f963a6f2eaff6f943c76c89f166e12e884b48
+SHA256: e2ee61ba4780ecdbdd26b9f5b5c60314f1262351bd393c51e3c4048df6e0ecc9
+SHA512: 4554a80ea3ea4fc2dbb91ffead95678817c024163a64fa2d08588327866ed7cc51392bb90fe55914867e4439a67c5472aeb606e46b56c1a4e1dcd7b6557cf53e
+Description: 在通知横幅出现的前0.5秒内禁用点击通知横幅。这有助于避免意外点击。
 Name: NotiTapDelay
 Author: iCraze
 
