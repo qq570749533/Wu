@@ -1,3 +1,20 @@
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64e
+Version: 0.0.2-1
+Section: Tweaks
+Maintainer: crctdd
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/AudioBoost-0.0.2-iphoneos-arm64e.deb
+Size: 236412
+MD5sum: 716e7b29f81ab7671ddb1abeeed96abd
+SHA1: 5bb41caa735bb62fe89d1205a640fac5cd2eb711
+SHA256: 4ff21f3b45e83994c15c17fb4710e519a00f0b90e6cc5ce9611baa242d3d2677
+SHA512: 354852a15dd1ff55c052533607f12d4e23d01afd44855d908bc75e9f9f939278c6a5a8bbee491ebc53e241bf5a2d4ab6ae65773a62c51bab24e09d17a8f02e46
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Name: 音质增强
+Author: crctdd
+
 Package: com.nan.disablesblockaftercrash
 Architecture: iphoneos-arm64e
 Version: 0.1.0
