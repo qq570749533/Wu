@@ -2040,17 +2040,17 @@ Author: rootfs
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64e
-Version: 1.6.0
+Version: 2.1.0
 Section: 嗨-工具
 Maintainer: Ryuk
 Depends: mobilesubstrate
 Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
 Filename: debs/com.dao.ryukgram_1.6.0_iphoneos-arm64e.deb
-Size: 19264692
-MD5sum: 1bb2914ddda9364a4ff2595e1866cedc
-SHA1: 108cc7427cbecaf4b11ebf1ae7043f7bcd816395
-SHA256: 7a87b849961cfc94953ae8ee5ad946190a8c02d7b23ffcd3ec583fd35fe2d04a
-SHA512: 829f311aa2861aed7e836eddd2a2d06013860ea223b54ea685572532395105fb8a69b149490f8d1ce43ec7916d94daa50430040625ae10902668656f76f8085e
+Size: 20565512
+MD5sum: af80ec46a2bad50153f7792f001069e3
+SHA1: 37b900237a562362d8cdefce55243c2fe9b45555
+SHA256: 68353bbb4307c7f63694cb37f3f3ada808ebc70bc1d5124516a3cd25240f1115
+SHA512: 479a475f1e3f1bf11c013c6afad2de6b5d9c854d07f236af7eb32bfcfc0fa6c2b184dfde17adc084adb63967dc8dcdf3bb9c92539442c5f4b3f9a221364c7b7a
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram(RootHide)
 Author: Ryuk
