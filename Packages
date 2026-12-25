@@ -3878,18 +3878,18 @@ Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.c
 
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64e
-Version: 2.2-2beta16
+Version: 3.0.0
 Priority: optional
 Section: Tweaks
 Maintainer: 热心网友
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/com.qimiao.WCRefine_2.2-2beta14_iphoneos-arm64e.deb
-Size: 11339256
-MD5sum: de90c4f8fda3e863b00b4c10c8b2cad3
-SHA1: 3b51c89eeee3fc41ffaa405361a3a2c70a2d7362
-SHA256: 5a4dd58054f39d687638291a1976db71a779b509b74bf9e5b316c078db3e295e
-SHA512: cfc953e8ba79d0fdbb797ab14fcc4b28541db913005ee197a34bd84899165711d94228ccdb197db09de0cba1a20827d529b6432df1f35db0349986566e38ed75
+Size: 14662972
+MD5sum: 916c74b2bad82012c0c0934d24bb5563
+SHA1: fb41e7f9893ba9f7d8ce4f23f879a46ba6615e36
+SHA256: 53c55a04bb1bb6db371812fcd2938b8129490584a8d4a8c550696bf9e88637d5
+SHA512: 42bfbe528246d5ba4752bbe2d0a2dbdedbcd0313358ee7f95eaef8c0319c6872760aeabf9c7d61c9cd5e6448752bddb667394388d4a6d945a7baa3f5da39a473
 Description: 微信优化的重制版，上百种功能优化你的微信。
 Name: WCRefine
 Author: 热心网友
