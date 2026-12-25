@@ -2875,12 +2875,12 @@ Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.icraze.darkpods_2.1_iphoneos-arm64e.deb
-Size: 4252
-MD5sum: 7f3d0f1066ef82f1cf7faffa922a132f
-SHA1: f8e7be6ee7b8c9ee64831334994886579536d314
-SHA256: fb7d625b6e74c956d7694a03119d3052dc9e0bcbf0b0aa4ef832f269446ba7d0
-SHA512: f40a786d81052392bc105a102a0527e07a2c5e17738638ca29a3ef12c896849dbe73ec57721ec0fb413e40ed41f078af5e7b6077bedd37f6eeec3b8f14be2e2a
-Description: Backport the iOS 17 AirPods popup to iOS 14-16
+Size: 3274
+MD5sum: 9692ba1dd0be7483a4f1d9e8a55b454c
+SHA1: 4c1773c2aafedd5be7cf6e5ac215821d6372c4ff
+SHA256: 578174ea1451ce80a2b0a46f04c6604d1e99c7846adc8964bc103e7c16131999
+SHA512: 93b620804ee89dd69eda3ee96528d40a23e73d11de26084400437ab67e5984ae0d38c7f2f4b61744238101bf31ad42896570cc6217dedf01adf466f03b3bfd44
+Description: 将iOS 17 AirPods弹出窗口移植到iOS 14-16
 Name: DarkPods
 Author: iCraze
 
