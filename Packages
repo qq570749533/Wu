@@ -2848,6 +2848,22 @@ Description: 隐藏“设置-通用-软件更新” & “设置-通用-传输或
 Name: 隐藏系统更新窗口
 Author: iCraze
 
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3928
+MD5sum: bc187f2a8847c5f99284207925c8114d
+SHA1: a1054f36b1408c0cee4f0d033e7c60f2a2663b58
+SHA256: 03113e5671e12ef0a6c273204ee5f7a5ae33e1f355e3ab89d3cd927e973dc112
+SHA512: 583bd405c9e29278b018f16296a87b4b315409409a298af864ac8652905c1d7c0241db3e30a3029d4e807fa542fe2114fdb780195156f5b2409a08744ad55e4f
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix (RootHide build)
+Name: MobileBackupFix
+Author: iCraze
+
 Package: com.iiAXun.cameralevel
 Architecture: iphoneos-arm64e
 Version: 1.0.1
