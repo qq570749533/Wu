@@ -2822,12 +2822,12 @@ Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.icraze.alarmsearch_1.1_iphoneos-arm64e.deb
-Size: 15726
-MD5sum: 0333779139e645a6c95ea0d67a6f61bb
-SHA1: 4dd6bc0fdf555b94c71fd29fdee3b374cc01bc10
-SHA256: c70758f2dc6322a521457c9a0a12a994da99255941be97fea11c89aa8a031dd4
-SHA512: cd2d2f5b7d70d5e4682fb456e14f614f132dc4130d795029ce0a5834ed776cb287ad3060589a5b3912a613ee6d509613c5261cb21ff7bc007beac27057f4e796
-Description: Adds a search bar to the Clock app alarm list
+Size: 14790
+MD5sum: fbe91e54ed02876e49801328b1359e84
+SHA1: 54eb5e174222f119e771f279ffa5c60b0b77402f
+SHA256: 5516dd455a6ee4e629b4eb85e59e840bdbd310cf5a1ffb0ea44d7dbf1597116e
+SHA512: 49e679999098474db85a9e93f12afac162e553a11499e6e32a22fc8c73a12f8e9b052c47f849df363405195f64e0ec7c754620b39906e35b2529fff7812743e7
+Description: 在时钟应用程序闹钟列表中添加搜索栏
 Name: AlarmSearch
 Author: iCraze
 
