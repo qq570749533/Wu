@@ -2866,6 +2866,24 @@ Description: Fix Complications tweak on iOS 15-17
 Name: ComplicationsFix
 Author: iCraze & AlexBurneikis
 
+Package: com.icraze.darkpods
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.darkpods_2.1_iphoneos-arm64e.deb
+Size: 4252
+MD5sum: 7f3d0f1066ef82f1cf7faffa922a132f
+SHA1: f8e7be6ee7b8c9ee64831334994886579536d314
+SHA256: fb7d625b6e74c956d7694a03119d3052dc9e0bcbf0b0aa4ef832f269446ba7d0
+SHA512: f40a786d81052392bc105a102a0527e07a2c5e17738638ca29a3ef12c896849dbe73ec57721ec0fb413e40ed41f078af5e7b6077bedd37f6eeec3b8f14be2e2a
+Description: Backport the iOS 17 AirPods popup to iOS 14-16
+Name: DarkPods
+Author: iCraze
+
 Package: com.icraze.keepmyjb
 Architecture: iphoneos-arm64e
 Version: 1.1
