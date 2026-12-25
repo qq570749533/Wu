@@ -2857,12 +2857,12 @@ Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/com.icraze.complicationsfix_3.0_iphoneos-arm64e.deb
-Size: 6354
-MD5sum: c98be09cf83b2b318bc9e41d58a2403e
-SHA1: e442dde92fc154d238cdc5d971c0ec502b0c87e0
-SHA256: a8ce98123ade3f6de6ae5e3652d71b3d3c9d91c42b8743a1594525fd5ff68995
-SHA512: 89b7af0b0dcccddb3a8274ce23514512774a92bf99ac3b7dc18ff7384f44ab7b87e20e2a49d9bba1e8c766ecc2c151774abb3c6394cb9ac8ca360e0a22f7314e
-Description: Fix Complications tweak on iOS 15-17
+Size: 5390
+MD5sum: 564ce6d2361820b7b72e29b06cd6366c
+SHA1: 5a8976a66393eef55a99902f85b7284c9f7f045f
+SHA256: 5ea129bc8ee994256e5a3b6022f66490b5a982f15fa240514b949e30dd6f8686
+SHA512: 1d3f39b345b5c16a372550f98b176df540286b8896d946485cedcedeaa399e4e36f722abbe796ae322027f3eff3c275f3eb756b6e4df1c9f82aca3e09bc635e3
+Description: 修复iOS 15-17上的并发症调整
 Name: ComplicationsFix
 Author: iCraze & AlexBurneikis
 
