@@ -1966,18 +1966,18 @@ SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/milkyway/js.j
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
-Version: 7.4.2
+Version: 7.5.0.1
 Section: 嗨-工具
 Maintainer: NeoFreeBird
-Installed-Size: 11620
+Installed-Size: 9656
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
 Filename: debs/com.dao.neofreebird.bht_7.3.2.1_iphoneos-arm64e.deb
-Size: 3615108
-MD5sum: c9f19adc66ac317fb4c352097112ebdc
-SHA1: 6212d673df663f15690457b6ab7dff4ad3084964
-SHA256: b4068e287a1cb224375783216a60410e5bf211cfa2c5defbfa7d97999c164dc8
-SHA512: eba66456ddc44fab26658006c1b856c272982c61f22678bbae6a73270dd47e334b2ca5e4075b565d2b0f4c2b4ae4c9df4e321021b7ca57514545bf9e48801936
+Size: 3613892
+MD5sum: 3e42cdeead4dfe1d4265dbb2661dae40
+SHA1: ae329070e7565116f1c1dbce14cd1db39463f96c
+SHA256: a1945f31c19417044715804d89d71b587cc45e92d61b5ecd099396be1687c8ad
+SHA512: bf39afd00ccd2d4fe6190a673cbaac295401afb34f9f6143add7416a2ad08582b43646c78a2ad196f2c79c0d66a6273a13bd213f6495c7bf50c104754627503e
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(RootHide)
 Author: NeoFreeBird
