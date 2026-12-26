@@ -5305,6 +5305,24 @@ Description: 读不舍手会员破解
 Name: 读不舍手会员破解
 Author: original
 
+Package: com.vpnrespring.restore
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: AutoVPNReconnect
+Installed-Size: 88
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.vpnrespring.restore_1.0.0_iphoneos-arm64e.deb
+Size: 5612
+MD5sum: 9041d70fa911ea7efe1d41a4a36d3b8b
+SHA1: 04b21647c000332ad912f9ce97f1c2891d257f31
+SHA256: 6434fc34e1b2836ebcdecaf8a69d3542825e4bc0e53c3487db87c335f0bf3f2b
+SHA512: fec735759f101e39a6fd65531805baa0cb0b37ac2f9a2b23742069f23db9486cbce0d6fc4f76a53d0bfc1e67e6aa54e085b03e9fb0c29448eae1444fc2cbb9b7
+Description: 重启桌面后尝试重连 VPN 并开启按需连接。
+Name: VPN 自动恢复
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: AutoVPNReconnect
+
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64e
 Version: 2.0.4
