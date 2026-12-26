@@ -4289,11 +4289,11 @@ Maintainer: 一个人的冬季
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Filename: debs/com.sim_1.1_iphoneos-arm64e.deb
-Size: 193454
-MD5sum: deb23ad856779926d94b25d02f59ae9f
-SHA1: 271d33a06c44c0a1cc31744d36902db7c4753644
-SHA256: 9190b10b1afbe9c125e6233e9dc7d4711cb9230f937369b10ffc3ff72b4e0388
-SHA512: 13393733b69e5a86ad9e712d68c70c4a1314429e4f381a50314247d9565d4611bb8c378f1ec76ec928ff29b94e0266be632c7adf216d8c1740801931e09b28d6
+Size: 175800
+MD5sum: 14706a861fa6af9112f6d80d59b1404d
+SHA1: 57f1824f0713d2e3d494e1f898097c8a6967fa49
+SHA256: 3bb57a60a4ca32faa9ffda6575d426dd9aed1248447cd00620358cad5271f30b
+SHA512: b866caf2aded43ccdfbd979df2d7c43ce7cab7e916effd121a43fed1ab7caa8e1d0396a3393eba34f8192d6b00ad042252c71ff950f3a647078a8c130cc94b6b
 Description: SIM切换和5G/4G切换，需要安装补丁。
 Name: 数据速率切换
 Author: 一个人的冬季
