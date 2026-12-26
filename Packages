@@ -6829,12 +6829,12 @@ Section: Packaging
 Maintainer: wwg151 <wwg151@users.noreply.github.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Filename: debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64e.deb
-Size: 5934166
-MD5sum: 830ea46825d9938440a9df4bbcaf0352
-SHA1: 43ccf95442dacb688bb893bab56e321676c261d9
-SHA256: 319ec3bf49dd67611d6708c93440fdc2dcbcb7f939d5138ef7dd891b84f13811
-SHA512: 5c871b9afa86f34287b7fc7e8aed1c6b83baf5ca010ab5de6fd28c4b57e6b2aed03158950cc9459ab8b1a1ddd0b988dcaab9d8ea609d9e2dc7a01cd59443fdce
-Description: 现代APT包管理器前端
+Size: 3339552
+MD5sum: 195981d01b1d22755172682971524589
+SHA1: 81e89b5e602579b276fc0e73c1f632bfc684f3f5
+SHA256: b1bace6b476fa013b17d533f4baf8686784fe11f9d5ed0cfbf3aef36ec04e8b9
+SHA512: c3a126c1afb35c11c6a9080a0b4aa7a896db92afe79516c15e3f68186f3a805bcb175a42c778bfb0f63b41eaf0f8e4f5119f42e24d01a8bae05f508993bf48c1
+Description: 现代APT软件包管理器前端
 Name: Sileo
 Author: wwg151 <wwg151@users.noreply.github.com>
 Icon: https://getsileo.app/img/icon.png
