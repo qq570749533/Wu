@@ -6423,21 +6423,21 @@ Icon: https://ellekit.space/logos/logo.png
 
 Package: fanqiefn.roothide
 Architecture: iphoneos-arm64e
-Version: 3.5.3
+Version: 3.6.0
 Section: Tweaks
 Maintainer: junhong
-Installed-Size: 5656
+Installed-Size: 4872
 Provides: fanqiefn
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: fanqiefn
 Replaces: fanqiefn
 Filename: debs/fanqiefn.roothide_3.5.3_iphoneos-arm64e.deb
-Size: 2463336
-MD5sum: f4942545ea2f090a178dfea29802c2c1
-SHA1: 12bb3a8cbcae288b5b409346ebde5e307c5d031f
-SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
-SHA512: 951571042fd5ee172d1464b90344ff4f7eeda40fd346ad9a0f3d67ba3eaa49e87282387de9df7340f429958fe4eb15732ee0aa08bf7dd4d362b8fef327086b93
-Homepage: https://fanqie.goforit.si
+Size: 2119756
+MD5sum: 58d86a5a21631975e511430cd9481557
+SHA1: 17be9c2f4dbfe14e83b5629e582b0703e8ea62b2
+SHA256: a02f6fcb53e6c679c4bc9da1b3cfece0277e3cd740c8df2a6b00f6f30ff9d106
+SHA512: 88c9715ffc12cbaf853138ee9b181497dc928d6a3f812526e8a9b386147b8d13fd93ff9d1f4eb492b8f0e7af6ba6b0ac4215c86bffb15026a4229e1bc1585dc6
+Homepage: https://fanqie.weiaifadian.com
 Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
 Name: 番茄净化 (Roothide)
 Author: junhong
