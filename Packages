@@ -2768,11 +2768,11 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.poq.sneakycam
 Replaces: com.poq.sneakycam
 Filename: debs/com.huayuarc.sneakycam_2.2.5-1_iphoneos-arm64e.deb
-Size: 150420
-MD5sum: 3df17aee439f40f0a96e8b155181785c
-SHA1: 88e1cd9f934a76a9fbfcefdf615c99ba6146ccc5
-SHA256: 9ccc41cff7744f8e3494267be5beb32ad85b827b56212a1cba0a0e8ab07e0c7a
-SHA512: 943477cc5344eeea929763b6f15f381ad5623500a75c188928e8a1e319837a66b4cd48e6c6c748729ff95bd3af4dd08ea8318e6eabe3c3f232360eea7f89c227
+Size: 150592
+MD5sum: 96a7416c19a8314b7ffc07db84ef7869
+SHA1: 92d83ea28ca0e9012c37571057912eeae0f6bea5
+SHA256: 8d2d36233e500e91d0798bc7c76686af1a7a487d1dbf9f35713927c076dbf586
+SHA512: eed381861263c1ae9d0ff67029401fcde79dcc7b7ff23ccb52848eab9d30db6529e1d54b94f0d556ef65a9c92b713048d0b789649fbdd055403309607413555a
 Description: 一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心增加一键启用/关闭模块。视频或者照片默认保存路径：var/mobile/Media/Camera。
 Name: SneakyCam 隐私相机
 Author: Huayuarc,Spark
