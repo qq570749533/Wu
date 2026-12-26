@@ -234,6 +234,28 @@ Author: wkk
 Name: 录屏写轮眼
 Icon: https://s1.imagehub.cc/images/2025/12/30/d4c66f162988cbda1fe9e73e896929f4.jpeg
 
+Package: ai.akemi.appsyncunified
+Architecture: iphoneos-arm64e
+Version: 116.0
+Section: Tweaks
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 700
+Provides: appsync, net.angelxwind.appsyncunified
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64e.deb
+Size: 99358
+MD5sum: 1bde76b90b4fd5de23eb837694eb48b3
+SHA1: 58dd96dc9e6449a8e462b43fe52cf048697cfa0f
+SHA256: d3e00089d39742fab6870e8a3cea80ce03e7a596986a7d46d8f1b80a085edea1
+SHA512: 636b17b56a4321c925b0082a72bf96551a71e6821e296623833f851d84c94d992a25408d121e3c25ac9875eae5aa6f2d73980e10bfd8acb2c9cc366ecc16947c
+Homepage: https://cydia.akemi.ai/
+Description: 允许安装未签名/伪造的iOS应用程序。
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+
 Package: awej
 Architecture: iphoneos-arm64e
 Version: 1.2.0
