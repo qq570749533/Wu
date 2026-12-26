@@ -15,6 +15,23 @@ Tag: supports::roothide
 Name: 音质增强
 Author: crctdd
 
+Package: com.evgeniy558.controlcenter18
+Architecture: iphoneos-arm64e
+Version: 3.1-1
+Section: Tweaks
+Maintainer: evgeniy558
+Installed-Size: 2380
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/ControlCenter18_汉化版(3).deb
+Size: 364372
+MD5sum: de97088fb9c086a3f0a65eed96af1aa0
+SHA1: b0474e1fd06b772fb47b7bb094792d0315e69b0f
+SHA256: ce811bda832519a7b87bb72a0ff732d8e2d4f54fd4bab751ffc0441e22b08b44
+SHA512: 93cc413a16bb5cfde602721c16d4e9e130f093ff16a5f428fccb0e97a2849bf41eccc6ff600a6cf7fb6627872761fe80a6ee6ea87e1189535a5d6c422f40f033
+Description: 将iOS18风格的完整控制中心带到iOS16和17。
+Name: ControlCenter18
+Author: evgeniy558
+
 Package: com.nan.disablesblockaftercrash
 Architecture: iphoneos-arm64e
 Version: 0.1.0
