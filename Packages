@@ -2234,6 +2234,23 @@ Description: TG助手Telegram、Swiftgram和Turrit
 Name: TG助手
 Author: DengBai
 
+Package: com.developlab.animationspeed
+Architecture: iphoneos-arm64e
+Version: 1.0.1-4
+Section: Tweaks
+Maintainer: qq570749533
+Installed-Size: 4
+Depends: firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.developlab.animationspeed_1.0.1-4_iphoneos-arm64e.deb
+Size: 2234
+MD5sum: 9c5e7df92c0df2e24681240d413c71c8
+SHA1: b114f1edc00bd6c5325797937f6d89ab324136c6
+SHA256: fcd60ab5edc1f9ca6f9d884bca3e857a809bdd000b77a374409d64ccc2b1ca27
+SHA512: 2be2a1b77b835f69b89b421296d317ef7221894f666d374f4668f528d4bd05e82178f4819e8477e451c4402e89acade7dbaf7595b789d0cf6942bc5593ed2598
+Description: 将 UI 动画速度固化为 0.58；卸载时自动恢复系统默认 1.0。
+Name: Animation Speed
+Author: developlab
+
 Package: com.developlab.appbadges
 Architecture: iphoneos-arm64e
 Version: 1.0
