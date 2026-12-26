@@ -6380,6 +6380,23 @@ Description: 将设置移至桌面AppStore长按快捷菜单
 Name: appstoretroller
 Author: Mineek
 
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.13
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 16239
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
+Size: 5917856
+MD5sum: 76976a22f3f02547b30bbff8ecff5b2e
+SHA1: 15b1d0f40b158d73c86d83681c8927a92e7d34a8
+SHA256: 5ff9b28efd59846e1d83e8923bd1883299a1efd60909d60ec2b36e15d8e0245c
+SHA512: af9ff4d09e7dee5a463be51961a4f95286e303bd96b6cdd774d16afa5383352113a3ec1a5e0497cb0756165d020a583ef78468f27fd36c88ad991801d5a263ce
+Description: 在iOS16上运行需要iOS17或18的App Store应用程序。像往常一样从app Store获取应用程序。Encore Lite允许iOS16安装它，然后在手机上调整它，使其打开。这需要一点时间安装或更新，并在此之前打开应用程序。并非所有应用程序作品。
+Name: Encore Lite
+Author: px86
+
 Package: dev.theos.orion14
 Architecture: iphoneos-arm64e
 Version: 1.0.1-3+debug
