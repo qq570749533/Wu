@@ -1008,6 +1008,27 @@ Name: Sileo 架构指示器
 Author: Abyss
 Icon: file:///var/jb/usr/share/sileoarchbadge/icon.png
 
+Package: com.adlayer.roothide
+Architecture: iphoneos-arm64e
+Version: 0.1.123
+Section: Tweaks
+Maintainer: Flex 4 Beta Contributors
+Installed-Size: 3624
+Provides: com.adlayer
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
+Conflicts: com.adlayer.rootless
+Replaces: com.adlayer
+Filename: debs/com.adlayer.roothide_0.1.123_iphoneos-arm64e.deb
+Size: 2050080
+MD5sum: 15461c7c4dd91d24ef8708c3b96c3af6
+SHA1: 869cbac0dce455ee7baf98fc1d8afab822b90928
+SHA256: ffaf806f92bd2e2e798c96b5534a588408fe89531a5f3de78a9ce5cb83495706
+SHA512: 2b24fd1e84a984a01c59bd96cfc56ba719f21ad2c9d3980a2019a2eefe1896d978a3948e2ecd1f4801b6846474cc3cc1ee190562c50b26330fc163f440fb4529
+Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
+Tag: role::enduser
+Name: Flex 4 Beta
+Author: ColorBlack
+
 Package: com.aptzh
 Architecture: iphoneos-arm64e
 Version: 1.3-3+debug
