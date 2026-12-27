@@ -3887,6 +3887,24 @@ SHA512: 43eafd58757a44fd068f91e526c4501f1c84e8cc6a554b768387b62de0e973726897ad68
 Description: 长按应用图标，本次启动不加载任何插件。
 Name: 长按无插件启动
 
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.4
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1124
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.scrollshotcc_1.1.4_iphoneos-arm64e.deb
+Size: 391922
+MD5sum: 9486de3faba53b79943cbc6b6e304674
+SHA1: 2bf68879afb89bdb2f82b00f951d12ad24841194
+SHA256: 7903ac3f0d800b9e9b44cebacf2ebdaf3694322daee2ebffaa6a42af39a012ad
+SHA512: 982bd2185fff2ddf614a0e02801f38bb08ce3b071408609deba97d4f8d781215853c04b71e69babfe33f564b3a9d0990f461376a7bb0a3ad0b4c9e9734a45cfc
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64e
 Version: 2.0
