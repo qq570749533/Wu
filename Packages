@@ -5133,21 +5133,21 @@ Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
 
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
-Version: 5.0.1-6
-Section: Utilities
+Version: 5.0.1-8
+Section: Tweaks
 Maintainer: TIGI Software
-Installed-Size: 32472
-Depends: firmware (>= 15.0)
+Installed-Size: 32536
+Depends: firmware (>= 15.0), com.mlgm.filzapatch
 Recommends: zip, tar
 Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
 Filename: debs/com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64e.deb
-Size: 17931912
-MD5sum: 73ef498f9ce0d44fc28372aabdb9d12d
-SHA1: fb2785d949628e6d26c0c495338156641fc33c73
-SHA256: 837115ddbbdb7d75d4e83ad2ff551369e723e0454752d4c168e7c2de3bec0c7f
-SHA512: f73987645b8fcbc3cd6b07cfbf5a3195099f30744884477688ed1d3f8c06f62831a22a568fb4893348a643bf07b33b7a69ab5ade6f7b8b58e5cc3bade09c3b1d
-Description: iPhone、iPad、iPod Touch的文件管理器。支持iOS 15+。此版本仅支持64位设备
-Name: Filza File Manager 64-bit
+Size: 12458792
+MD5sum: 8b1a7791d24d357ee901bb01a4a9aac5
+SHA1: 602a7a58ff8cfb4bc91e2f0c47c0de3b0911a13d
+SHA256: ab9b569b0c29a8ee59835d2319e9f569d06a8eba54bb2b1ee6a4fa6c34f7b93b
+SHA512: 80c676d11794d22caa1d6f3371466ba767431fba0796d7d75596b0a222a528a04a1a0c3f41b78e3931c3386c1a714c711d966bd5559707285910a384d93b7c7d
+Description: 适用于iPhone、iPad、iPod Touch的文件管理器。支持iOS15+。此版本仅支持64位设备
+Name: Filza文件管理器-Roothide
 Author: TIGI Software
 
 Package: com.tomaszpoliszuk.lockscreenbatterymagsafe
