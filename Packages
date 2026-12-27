@@ -640,26 +640,6 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hellospeed
 
 Package: cn.zqbb.holdcpu
 Architecture: iphoneos-arm64e
-Version: 2.3.5-5.mg1
-Section: zqbb Tweaks
-Maintainer: zqbb
-Installed-Size: 3672
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
-Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
-Filename: debs/cn.zqbb.holdcpu_2.3.5-5.mg1_iphoneos-arm64e.deb
-Size: 1304438
-MD5sum: a46a3eeb1cd5ceb851525e740fddf1bf
-SHA1: ec63c40312f2dcac43a6b3461c0ff868bbcb1a73
-SHA256: 668cdd1e686feed82c9e871fb72c4431bc0ca502a07f7e0d1f7743acb00f654f
-SHA512: 4a8401191da4eb738aa50f422a45652e1034ffbabe17dc1b948bc0ed896de7e2c27200c4cdba165075e0cf7b663c9105eea750c8bb4056f3e958d8ff410b159c
-Description: (解除温控) (锁定低电量CPU频率)
-Name: Hello CPU（免授权）
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
-
-Package: cn.zqbb.holdcpu
-Architecture: iphoneos-arm64e
 Version: 2.3.5-5
 Section: zqbb Tweaks
 Maintainer: zqbb
