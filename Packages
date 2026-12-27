@@ -3284,11 +3284,11 @@ Maintainer: 季伯腾
 Installed-Size: 692
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Filename: debs/com.jiboteng.bordermarquee_0.4.16-test_iphoneos-arm64e.deb
-Size: 162160
-MD5sum: 922f5ceb6cf8825252d476c0aa34e624
-SHA1: aebf3fcc70b5febd2e4310d36f9a42ccbf7238f0
-SHA256: 4343811509d088bda07b861d23f6ee28f2644da0ce358b0c5985a97196f47c84
-SHA512: dd6fa63a301f30575dcc8f18f2b4ca33de506e470f4bde5ec29f471f2b2acf628b1f2cea4afebe8db98f7d99ed32832a9094272e3beae64292ee7c9a8a2b38a0
+Size: 262152
+MD5sum: 5525976e63db47c4902c5c50978bbb8a
+SHA1: 03c0ad8b28c907a7de4ceaaed588d3bedf8fbe3b
+SHA256: ebe059c62dba5c288888bddee3848e77bf639acaf934caa25cd5f7348d906c06
+SHA512: b959789aad695003a2eaf1a97ed86b572b4f4140f00952a9d1ffe644920b2927855aefa095d737ca2672f51e1983c40a6a556642d2b560e26c002cb7950d9bb0
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
