@@ -640,18 +640,18 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hellospeed
 
 Package: cn.zqbb.holdcpu
 Architecture: iphoneos-arm64e
-Version: 2.3.5-5
+Version: 2.6.2-5
 Section: zqbb Tweaks
 Maintainer: zqbb
-Installed-Size: 3672
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
+Installed-Size: 12800
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport, com.opa334.libsandy
 Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
 Filename: debs/cn.zqbb.holdcpu_2.3.5-5_iphoneos-arm64e.deb
-Size: 2034840
-MD5sum: 3ef1d76aead9fa9c78f521b64b7f9922
-SHA1: e929a66df2757c14dffcffc1e3679656d13db53c
-SHA256: 056110091ead79353de313146bb7fb6be5e19db6df93bedd4f3a78f0e9a69a01
-SHA512: b3672bb2ae0b0393777058189b3dc1a48bd240cc59ad2c6cf8ee16410926b32741c4892cfb3432fdd66116268ca55701ddbb59399d973a4986bed27737b25fcb
+Size: 6628320
+MD5sum: 900c87ad7db33c31c871bf038bc6d2ef
+SHA1: 0981f9fdd950eb9ef44fa3754303e370ce9437c1
+SHA256: 8af2de7f06d73c54ebd64234b22e47ab9e3e759baac32761cd4f8946bcab53c1
+SHA512: 3ff4910c3e3ad5a1cf65e03ea948020369b423a5e1922ed113c39dbc1cab130f59d7414c3d30ea1f87ef1a9059e8798a0be1637da3d6c3d025df5890680f0488
 Description: (解除温控) (锁定低电量CPU频率)
 Name: Hello CPU
 Author: zqbb
