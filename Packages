@@ -6538,6 +6538,22 @@ Depiction:
 SileoDepiction:
 Icon: https://apprecs.org/ios/images/app-icons/256/3a/1161431866.jpg
 
+Package: im.mjh.chatgptencorefix
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 172
+Filename: debs/im.mjh.chatgptencorefix_1.0.0_iphoneos-arm64e.deb
+Size: 6414
+MD5sum: 114c076c5b23014a208618f336c4dc6a
+SHA1: 1c5126354348af40a666a878cf708f2e288214aa
+SHA256: 19531b4ffb350123eae76b9de552fa5486d9aca9bdebacab521fdf80c7f9c67b
+SHA512: 031f9183a31402065bb8b647793c5a6e2b1dc1b9cecda57eeca8c06f584da889d41897a900f0416c6b30f7551b95fb26c9a5a8816bbdcef2ebbd706a9dba8ef0
+Description: 修复 iOS 16 上通过 Encore-Lite 运行 ChatGPT 时，输入框高度错位、底部按钮被裁切的问题。
+Name: ChatGPT 输入框修复
+Author: Junhong
+
 Package: im.mjh.tgm.roothide
 Architecture: iphoneos-arm64e
 Version: 1.1.0
