@@ -5025,6 +5025,23 @@ Author: SquidForce
 icon: https://TrollStoreX.Github.io/sileodepiction/HideNotificationBadge/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/HideNotificationBadge/js.json
 
+Package: com.stobhk.keyboardprewarm
+Architecture: iphoneos-arm64e
+Version: 1.0.15
+Section: Tweaks
+Maintainer: shm
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.stobhk.keyboardprewarm_1.0.15_iphoneos-arm64e.deb
+Size: 39240
+MD5sum: 891992295a2c151112e33302c473d113
+SHA1: 8fe5606c9d6b132d72cd3bbc9b26d7813379faf7
+SHA256: 456e38a91b229d806b19d4ffadf018e32bc7b8e62e85cd0c9ef2107a35becd54
+SHA512: d13e4e7ab5abad729a022673ba720e4fa28a6a5f35e9fb07b39285da9b7ce632ac420829b89677152018ab0e232368840e7cf4b2a303c09f4248ce66129071c6
+Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法（iOS 15+，rootless / roothide 双包）
+Name: KeyboardPrewarm
+Author: shm
+
 Package: com.storeswitcher.appstore
 Architecture: iphoneos-arm64e
 Version: 1.0.6
