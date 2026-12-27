@@ -6730,6 +6730,26 @@ SHA512: 781d19f9a8a61e9e995c275a881d334e706963b7d824ea1d9122755cccc5700df166a59b
 Description: Siri边缘运行发光，保留原生球体
 Name: LiquidSiri
 
+Package: libflex
+Architecture: iphoneos-arm64e
+Version: 5.22.10
+Section: Tweaks
+Maintainer: Tanner Bennett <tannerbennett@me.com>
+Installed-Size: 2916
+Pre-Depends: firmware (>= 9.0)
+Depends:
+Filename: debs/libflex_5.22.10_iphoneos-arm64e.deb
+Size: 1429240
+MD5sum: b506cf124514cda09949a7326729447b
+SHA1: ad55bb14c495261f416fe8ca25409ce6bb6ea096
+SHA256: 968a6779c835e9a9e999a1efde5866f99ed789169a01a426f67e146b5af11fd6
+SHA512: 51d15fd9d3a761461cfd9b50c1156c870ac38b400846d0ce75dc19b25e56c240227ff7d91fb81bece91935bd14a59dc557659cb62afe6be4ee569ae811f8a12f
+Description: Flipboard资源管理器的库。
+Name: libFLEX
+Author: Tanner Bennett <tannerbennett@me.com>
+Depiction: https://nscake.github.io/package.html?package=libflex
+SileoDepiction: https://nscake.github.io/depictions/libflex.sileo.json
+
 Package: org.coolstar.libhooker-configurator
 Architecture: iphoneos-arm64e
 Version: 1.6.0
