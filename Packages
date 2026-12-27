@@ -437,17 +437,17 @@ Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
 
 Package: cn.qwq.pczhexecutor
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Version: 0.6.0
 Section: Tweaks
 Maintainer: moss <moss@local>
 Installed-Size: 104
 Filename: debs/cn.qwq.pczhexecutor_0.6.0_iphoneos-arm64.deb
-Size: 16812
-MD5sum: 422e41e25b1759b4553197dadec41ee3
-SHA1: 5aa7f9200aeb2c721f5c8005b21d85b5ece793ba
-SHA256: 55b856eb4bd27bae4fa25c8f9274f0c227986619f86ed18f2733cc79c132a429
-SHA512: 175b0f412e17650890cff850cf98179e26c6bc19d82f83321dd80cdb6df97e076a924688b7f7e19a3f3bd41df5eb5a7af9a8dddcdde91c370d3c54226498851e
+Size: 13800
+MD5sum: 6bc863a1b2d7a63f01ec7787136623a2
+SHA1: 8c4300a0dfefc8f6274333d70b690a8ce245e13c
+SHA256: b2af681a1f79e9a4e40ea73851d5a0d780e35239cf62ba0de01d8db9c7c7c9fe
+SHA512: 55d8ea5d922d86f4b04b1608dbdd47e63fed446d278842bc11185f64e99c569576a25c361e9f324dd5b6b553ab752b4bbcb105a12cfd4405f8f39c0c0e194c73
 Description: 扩展原生「快捷指令」实现深度自动化；界面与动作描述已汉化；
  ☑ 修复「关闭 Siri」动作在 iOS 16+ 崩溃进安全模式的问题
 Name: Powercuts 汉化补丁
