@@ -508,24 +508,6 @@ Author: zqbb
 
 Package: cn.zqbb.fix120hz
 Architecture: iphoneos-arm64e
-Version: 3.3.3-3
-Section: Tweaks
-Maintainer: zqbb
-Installed-Size: 240
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist
-Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
-Filename: debs/cn.zqbb.fix120hz_3.3.3-3_iphoneos-arm64e.deb
-Size: 69176
-MD5sum: f1ab5559ed38791aa06d20dcbba0ce20
-SHA1: c190a6ee4b79b050b42d61e7c139d64af10b9726
-SHA256: 7e1c6a0e9300898ea20940ecc233f935fe560a9c5a3a5b4e5550dea881377e3f
-SHA512: 5adcaa5a5de7fdf9d8209c09dea3fc7be9104a682213699af87ed06eaff547260697ec149f91e5d2a0f5b19ef07e1a9b86a503c70e3dcbfac541026f5b8c9b11
-Description: 解锁80Hz至120Hz的动态刷新率。
-Name: Hello 120Hz（免授权）
-Author: zqbb
-
-Package: cn.zqbb.fix120hz
-Architecture: iphoneos-arm64e
 Version: 3.3.3-6
 Section: zqbb Tweaks
 Maintainer: zqbb
