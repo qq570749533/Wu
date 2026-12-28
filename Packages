@@ -7298,6 +7298,33 @@ Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 Author: 季伯腾
 
+Package: com.erik.edgering
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 1452
+Provides: com.edgering.tweak
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.edgering.tweak
+Replaces: com.edgering.tweak
+Filename: debs/来电流光_1.2 5.3_破解版？.deb
+Size: 326988
+MD5sum: c0b5671cab1aa215401bd9873eff54cd
+SHA1: 69844cb5e8da8bdb447ef3c93241f95108d9c0d2
+SHA256: f15fdf83a9d7cf1c0d937ff8fbf5b7f020eea4e6f0cc819786251a3cc1a7f28c
+SHA512: b994662a1360b2bee21edf9ea27fac9516586c61b6ad39ef407d00ee391c876559eb8635ee1d9529e58297b0c671577ad39b8d9d10c4909045896d4e71666a00
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Description: 自定义来电边缘灯效，支持主题、渐变配色和智能渐强。内置八套动态主题与五种动画，支持 2–6 色渐变、联系人专属效果、三段智能渐强、重复来电增强及实时预览。
+Tag: purpose::extension
+Author: Erik <angelwenky@gmail.com>
+Name: 来电流光
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: angelerik
+Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
+
 Package: com.clean.app
 Architecture: iphoneos-arm64e
 Version: 1.0
