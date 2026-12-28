@@ -6536,7 +6536,7 @@ Author: Mineek
 
 Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
-Version: 0.5.6
+Version: 0.5.7
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Installed-Size: 44034
@@ -6544,13 +6544,13 @@ Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cyp
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
 Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
-Size: 5260324
-MD5sum: 2c2e01187677f830cba845a27be74010
-SHA1: f115f6e619699789a63f2724633903c280d2eba6
-SHA256: 8e3228f529fe761d967efacf56a09fd8de95b1692d39e387d6863f6a7b10c247
-SHA512: cd2bb8b6d83c2f7d97411b3f7e37372c0f85bc365bc83f8a40eaec2938345e3c205187822e9ee0303c84b858db39c0ef8e33e8d9c3e015ce4524bbc8c45d2a8b
-Description: 运行需要较新iOS版本的App Store应用，最高支持iOS 18。像往常一样从App Store获取应用。Encore Lite可让iPhone安装该应用，然后在手机上对其进行适配，使其能够打开。每次安装或更新后都需要一点时间，在此之前打开应用会显示相应提示。并非所有应用都能正常运行。
-Name: Encore Lite-Roothide
+Size: 17088970
+MD5sum: 1ade97902702d86bde6102277035438d
+SHA1: 9bb4f2402882d186b7370d901e762d7e692afea6
+SHA256: 3276ddf5eaa1851cbb0c6305301fbdd5c0a8e93b9b8237d6bcd362ca029776e3
+SHA512: 5f65708b1db03f8357e8852154ad692f11521ac4cb96a8c31e1cb2bfcff931b6322ef15c9b4001c22888a92df4e76affd817da42ffb86042e122b1c3a65f15ef
+Description: 运行需要更新iOS（最高iOS18）的AppStore应用程序。像往常一样从appStore获取应用程序。EncoreLite允许您的iPhone安装它，然后在手机上调整它，使其打开。这需要一点时间安装或更新，并在此之前打开应用程序。并非所有应用程序作品。
+Name: Encore Lite
 Author: px86
 
 Package: dev.theos.orion14
