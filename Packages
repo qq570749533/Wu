@@ -3259,17 +3259,17 @@ Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
 Package: com.jiboteng.islandpika
 Architecture: iphoneos-arm64e
-Version: 1.7.0
+Version: 1.7.1
 Section: Tweaks
 Maintainer: 季伯腾
 Installed-Size: 920
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Filename: debs/com.jiboteng.islandpika_1.3.0_iphoneos-arm64e.deb
-Size: 230060
-MD5sum: 62d52baa00d2f767dd149d053feb2006
-SHA1: 50da834936136798c34527b82ae959263f7dfadc
-SHA256: bc2d368b43be7fc5b89371498df451a67de881e4b88cbab6ab13e5b7d3ed712e
-SHA512: 2b051819f2cc2b0adb3db431f06c17f27f14d11ebeb4a4691385550f38e2d202615506444ec263f599aa0a98bcda846dead2bf5f403ef53e8f8f7ac450a1e0a7
+Size: 233408
+MD5sum: 7d782d46de9e45998484809a9379c82e
+SHA1: 2c57e7b666b1eb2bc4d738124aec83558927b3a8
+SHA256: 2a7008e6d30b26bc7bfac08ecd13e3576837a3adde64c8220509a6bead9f3fec
+SHA512: 01c20c4ea29b098d6133d0e972df79c486bd6349976bfa1c3cc2629fef008b6dda02110ad707c8a5b4c62eda49fdc5e8a99dc57284b4697a689335c4ab9cd083
 Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
  岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
  .
