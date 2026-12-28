@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # make-dates.py 需要完整 git 历史生成 dates.json
+          fetch-depth: 0
       - name: Install tools
         run: sudo apt-get update && sudo apt-get install -y apt-utils dpkg-dev
       - name: Build index
@@ -26,11 +29,26 @@ jobs:
         run: |
           set -e
           bash scripts/make-index.sh || { echo "::error::make-index.sh 失败"; exit 1; }
-          echo "---- 生成的 Packages ----"; cat Packages
+          echo "索引包数: $(grep -c '^Package:' Packages)"
       - name: Commit and push
         run: |
+          set -e
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B main
-          git add -A
-          if git diff --cached --quiet; then echo "索引无变化，跳过"; else git commit -m "chore: rebuild repo index" && git push -f origin main; fi
+          # 只提交索引产物，不用 git add -A，避免夹带杂文件
+          git add Packages Packages.gz Release
+          if [ -f dates.json ]; then git add dates.json; fi
+          if git diff --cached --quiet; then echo "索引无变化，跳过"; exit 0; fi
+          git commit -m "chore: rebuild repo index"
+          # 普通 push；期间有人推了新提交则 rebase 后重试，绝不强推覆盖
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "push 被拒（第 $attempt 次），拉取最新 main 后 rebase 重试"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "::error::rebase 冲突，已中止；下次 push 会重新生成索引"
+              exit 1
+            fi
+          done
+          git push origin HEAD:main
