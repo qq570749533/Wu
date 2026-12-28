@@ -2466,6 +2466,23 @@ Name: SafeSIM
 Author: 半生年华
 icon: https://huayuarc.github.io/icon/safesim.png
 
+Package: com.example.wxnointerrupt
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: me
+Installed-Size: 260
+Depends: mobilesubstrate
+Filename: debs/com.example.wxnointerrupt_1.1_iphoneos-arm64e.deb
+Size: 11224
+MD5sum: c23590948230f8aa5c28827acd7b8320
+SHA1: 5901caa73554e10cd67e393f9d9cccbb9b431eaf
+SHA256: a6060a3607b73c45087caa021bc27210286231c60f45ac5a48fad2bcbd90e2e3
+SHA512: b51f199a9330907c8262d615654fb60c89bc0d08da4dd97fb7a50167d2c438d7edf4b8c217c2cc1ad9894bec7261407f1a5f0b03be85e73fe89fa96b4081e9a4
+Description: 微信通话与系统电话互不打断
+Name: WXNoInterrupt
+Author: me
+
 Package: com.facedowntolock
 Architecture: iphoneos-arm64e
 Version: 1.1.3
