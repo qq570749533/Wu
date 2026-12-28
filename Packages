@@ -5100,16 +5100,16 @@ Icon: https://repo.susubaby.cn/icons/AppData.png
 
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64e
-Version: 3.1.0
+Version: 3.1.1
 Section: Tweaks
 Maintainer: admin@25mao.com
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.tencent.themebox_3.0.8_iphoneos-arm64e.deb
-Size: 11238336
-MD5sum: b69eafa2f06d7f74effcf8297e7adfbb
-SHA1: 33fc678f1bbc0c468ca5d2d93ca5b8caf4c8325b
-SHA256: 10233b9d3ae0678d778f0e5f0aaa609ac9dbbabc804fba4642b3f6a55a406da4
-SHA512: fc1c9a4344e548e70f968119f95f247b9c09fffcc4ec84433989048270fe1a5e3cd7de4854f6e559973002b78527a9772f9a19e0de5607a11667795245b7e5d7
+Size: 11270492
+MD5sum: 9df65b7bcfde62bcd858db923a251897
+SHA1: 06c5b357939e3f3f0a3cf164383298a509fa7f61
+SHA256: f97cf2b2bc354023144bbfa2e131445b39b174c63906345b672c82564b6e4208
+SHA512: 64b0e6339834d317a203568ae30ab20e20b98f82a065a18abfd72094a678b7dc926102ff32f46ae01468ede5f556aa764623f14b228a88d078e87595942b791f
 Description: 微信主题盒子
 Name: 主题盒子
 Author: Mao
