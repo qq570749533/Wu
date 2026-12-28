@@ -3013,6 +3013,23 @@ Description: iOS 27.3.1 MobileBackup SQLite处理修复的后门
 Name: MobileBackupFix
 Author: iCraze
 
+Package: com.icraze.nosettingsads
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.nosettingsads_1.0_iphoneos-arm64e.deb
+Size: 8364
+MD5sum: 747845e35ecd63c71afa0aa2fbe317d6
+SHA1: ac36bc7b9c57b55a2b284b429dcefc806338ba5a
+SHA256: 814467259e9aa53d09e3a43e387861f7874545d3876d523559fa7b0d0c457855
+SHA512: 424a14ebfac2249309a0340cab4d9030e4aa4ffdb27f984b2490a67c3a70f56588f08a78b7477995c4110cd500e9b6ceab56d25ffccff5ecba7fa82608a658ad
+Description: 从“设置”应用中删除iCloud广告
+Name: NoSettingsAds
+Author: iCraze
+
 Package: com.icraze.notitapdelay
 Architecture: iphoneos-arm64e
 Version: 1.2
