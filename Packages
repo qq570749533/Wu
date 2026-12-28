@@ -846,17 +846,17 @@ Author: 7abib0
 
 Package: com.HBWechatHelper.ailun
 Architecture: iphoneos-arm64e
-Version: 2.2.1
+Version: 2.2.2
 Section: Tweaks
 Maintainer: HuangBai <QQ:1343309363@qq.com>
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 7.0), mobilesubstrate
 Filename: debs/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm64e.deb
-Size: 11329508
-MD5sum: 457e86166a5a6d6c9bad480927b4f895
-SHA1: 505c608108c4d5fcce2f2dfe166bbfff6ec006c8
-SHA256: 0eeb9569c8d7c5ec8b076efe57dabe93c7842caed376a04394346590eecb0003
-SHA512: 4cd8f1ff1fdb95a054078f2df4e5b35f89ae4aa8511d1cfbd1e4c14bc809bb2ab1f1b65289ba803792769c02508ed3eb898e96da57304e0dc8dbdb0dfa4c8fca
+Size: 11939222
+MD5sum: 04167620f3fba764dce8a9d8a3e84508
+SHA1: 2467fc4070ba3344229ff433a7cfc8ff2ecb904e
+SHA256: ba41629d62430f37fb488c9b9a39e9f424f7fa7fe12c8fa4cb4a96fdd9905bcf
+SHA512: 2d2d1ead1010f79183b998ba1499de87144f3c247f7846b0ad03a61f8db6907b48f595936c234b4147f1e8a91296080e30daf54ac9f96e6ea449b8bbd0c26aeb
 Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
 Author: HuangBai <QQ:1343309363@qq.com>
 dev: HuangBai
