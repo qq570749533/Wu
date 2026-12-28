@@ -3258,18 +3258,37 @@ Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
 Package: com.jiboteng.islandpika
 Architecture: iphoneos-arm64e
-Version: 1.3.0
+Version: 1.6.1
 Section: Tweaks
 Maintainer: 季伯腾
-Installed-Size: 556
+Installed-Size: 816
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Filename: debs/com.jiboteng.islandpika_1.3.0_iphoneos-arm64e.deb
-Size: 131124
-MD5sum: 9230adbd9f23b08c5bef1275fb37c92b
-SHA1: 95999260160b02d8b19186f03dcdbc1e84c57594
-SHA256: 674d416498745246f4e4fea94c8ebd92224d5d3767eec3dc7dec45d387beeab9
-SHA512: 60398fbe71c8daac50a5aeac38926b2217f6606791c73628281846af34648ab29ad2180cd9fc2c0d6d6c393aa43825e256751a2fc3a364a12bd82df2796981b2
-Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
+Size: 203828
+MD5sum: d57033f4b703a58964f2065a9703934b
+SHA1: 44e3d6d3ef61a296723aa34ba46e3c9899181cb8
+SHA256: 3ad66f689d6cd5aac2253111c741a63b576b9c2164e95bb2c26c3242e21ed476
+SHA512: b4f4c01e92ea14abe32f5fc1342a15590a54721e92359f3bbb67054967411ed770d559c911ca7864e77b9be3cff9bd8e6b396cb8f2b5272a382ddf45e4c47ffc
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片四只独立开关，可以同时出现，也能只留一只。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
 Name: 灵动岛宠物
 Author: 季伯腾
 
