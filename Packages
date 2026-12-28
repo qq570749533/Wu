@@ -1688,6 +1688,23 @@ Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Name: 系统相册视频进度条
 Author: crctdd
 
+Package: com.crctdd.nctapclear
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64e.deb
+Size: 15938
+MD5sum: 142bcdcd2455df822aedc7b1625f1d46
+SHA1: 802ced8741564ab9bb0e4c71753a3318ebe8293d
+SHA256: 32c7fc9ba8519de638404983e94b05d50f0423d45fb7ba34a998ddc1358db211
+SHA512: 44deeb0fbc8dd8cae3a0a55c143846d3a8c5ad4ce49470834d4b9c29439a838c22841ddb3d251d2caae2f789b08d01946b31570190b1e7355c4ff0815f325b71
+Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Name: NCTapClear
+Author: crctdd
+
 Package: com.crctdd.pyvideo
 Architecture: iphoneos-arm64e
 Version: 0.0.3
