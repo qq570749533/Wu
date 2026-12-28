@@ -2905,23 +2905,25 @@ Description: 在时钟应用程序闹钟列表中添加搜索栏
 Name: AlarmSearch
 Author: iCraze
 
-Package: com.icraze.appenumfix
+Package: cz.kolbi.appenumguard
 Architecture: iphoneos-arm64e
-Version: 1.0
+Version: 1.2
 Section: Tweaks
-Maintainer: iCraze
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
+Maintainer: Kolbicz
+Installed-Size: 72
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
 Filename: debs/com.icraze.appenumfix_1.0_iphoneos-arm64e.deb
-Size: 3796
-MD5sum: 108c9499e49b2fe6e136dfe414b637f1
-SHA1: 35d5854f4829a2172e8d8a0cb29e3db57462bbaa
-SHA256: 765f88765c16d280ea4f82a72d52b7bc029dbe80fcd3544a16a8f94aabf83416
-SHA512: ce5e86e6757665b336712698c85458332eee5aac00fee2887ff56557e591d10dfecbfa976cc515a9c28e5db573939bdb603f5f3e70e5d210483d544d5b013332
-Description: 越狱调整以修补CVE-2025-31207，该漏洞允许沙盒应用程序枚举用户已安装的应用程序
-Name: AppEnumFix
-Author: iCraze
+Size: 4954
+MD5sum: 44b592b26e8e071d9ea6de77e570bb89
+SHA1: c850c89b2f8688fb8a5691f861d81525e9beb3c4
+SHA256: f8f0d62c8169bbc46c30139afcc6678829d8373a7afa781262d303bc2d56bbcc
+SHA512: 4a0aca6fb5c145b2127fc7156b7c5173978a20075be7bac61715df5b96404cb45bc08d7715ebc9f6558114b286b92b71819caddedc22c59b744846c670ef6909
+Description: 针对无根和rootHide越狱的CVE-2025-31207的SpringBoard侧缓解。
+Name: AppEnumGuard
+Author: Kolbicz
 
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64e
