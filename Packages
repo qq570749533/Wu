@@ -5120,20 +5120,19 @@ Icon: https://repo.susubaby.cn/icons/AppData.png
 
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64e
-Version: 3.0.8
-Section: 微信插件
+Version: 3.1.0
+Section: Tweaks
 Maintainer: admin@25mao.com
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.tencent.themebox_3.0.8_iphoneos-arm64e.deb
-Size: 9758364
-MD5sum: 38d160394dbde49f1c39bf23ce452e43
-SHA1: be9a47d32e814559b59b38bdf3f62827b80164a7
-SHA256: e6e4ed0a2d10567c56c4d9314c08bfaf0d4465ff1e9f8999e6d0c80844b0f54c
-SHA512: d39cd9890e28d029cd3e0056c55029002e345480fcacd92f06d1b4f85d8b7ac4253152712813744d2be238f6124c7fe5bab98e57aee4e8566fefe5279ccde71d
-Description: 微信主题盒子。
-Name: 主题盒子-Roothide
+Size: 11238336
+MD5sum: b69eafa2f06d7f74effcf8297e7adfbb
+SHA1: 33fc678f1bbc0c468ca5d2d93ca5b8caf4c8325b
+SHA256: 10233b9d3ae0678d778f0e5f0aaa609ac9dbbabc804fba4642b3f6a55a406da4
+SHA512: fc1c9a4344e548e70f968119f95f247b9c09fffcc4ec84433989048270fe1a5e3cd7de4854f6e559973002b78527a9772f9a19e0de5607a11667795245b7e5d7
+Description: 微信主题盒子
+Name: 主题盒子
 Author: Mao
-Sponsor: admin@25mao.com
 
 Package: com.test.appusagestats
 Architecture: iphoneos-arm64e
