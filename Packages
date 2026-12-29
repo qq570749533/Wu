@@ -3908,6 +3908,25 @@ Name: Swiftgram Crack
 Author: Netskao
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.ning.ios27controlcenter
+Architecture: iphoneos-arm64e
+Version: 2.4.0
+Section: Tweaks
+Maintainer: Ning
+Installed-Size: 2267
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
+Conflicts: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
+Replaces: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
+Filename: debs/com.ning.ios27controlcenter_2.0.23_iphoneos-arm64e.deb
+Size: 551008
+MD5sum: b1831b4790c8aba802d6aacb0f50b5cb
+SHA1: 8d3b14131846bf0e8cdb739b34799fcdab40fb52
+SHA256: 93320ad6c6a6e9fabec81fee6bbc5bce375eba8d4081d9a33221c31453d4df24
+SHA512: 19e1dcd541de1f2eb3124c95ad4a4ae63d0400a52abc2e5e992bda3f3e035644a707640767533ce96a4d7cbe70075933eb26ac570980bafd21adb790156cf3aa
+Description: 将iOS18旧风格的完整控制中心带到iOS16和17。
+Name: iOS27控制中心
+Author: Ning
+
 Package: com.ning.qqencryption
 Architecture: iphoneos-arm64e
 Version: 1.0.2
