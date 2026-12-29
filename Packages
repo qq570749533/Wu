@@ -5526,7 +5526,7 @@ Author: w3ltyyy
 
 Package: com.wacljcr.suanji
 Architecture: iphoneos-arm64e
-Version: 1.1.0-8
+Version: 1.1.0-10
 Section: Tweaks
 Maintainer: SuanJi
 Pre-Depends: rootless-compat(>= 0.9)
@@ -5534,12 +5534,12 @@ Depends: firmware (>= 16.0), ellekit | mobilesubstrate
 Conflicts: local.suanji.calculator
 Replaces: local.suanji.calculator
 Filename: debs/com.wacljcr.suanji_1.1.0-8_iphoneos-arm64e.deb
-Size: 996894
-MD5sum: 332797d37b72792ac140c39e18819ecd
-SHA1: 4cc7a4849ad8635e9f424182f843931f4589c62e
-SHA256: 5b019963fb44aa2ce0f1af83025712d1f3e35254101b4e1fcc508f7f4dedde69
-SHA512: 46e49b705c5fe62b3ca2084f9125d10a88862b23b8157396fb962b4ebca1662a987ca21b050e0033acacd459c2ec67374578f4bc917cbfd4acdbd88eb7db51a9
-Description: 新增手绘轮廓、逐边校正与平面图照片标定描边；科学计算、图形面积体积计算与历史记录，支持连续运算、三角函数、矩形、L 形、自定义异形、圆形、三角形、梯形和正多边形。
+Size: 1056838
+MD5sum: 1d88776612f65b603efb16b1eeb493c3
+SHA1: a6422cf98074ebc7d1f41469ecb930ab746e2b26
+SHA256: f772d36f2d6ae323d08da412be6a605bf6cccfe317143c5edca33940bdce8bde
+SHA512: a4179e9689ebb0113134331693a18e1c265e7fcc5180b7bd7681553276a670854ab8e8fa12049a4c17e05094056aaf367f8f7642038938047cee0ff3522eaa48
+Description: 新增全屏画图、横竖屏自适应工具栏、专注模式与长按填写边长；科学计算、图形面积体积计算与历史记录，支持连续运算、三角函数、矩形、L 形、自定义异形、圆形、三角形、梯形和正多边形.
 Name: 算迹计算器
 Author: SuanJi
 
