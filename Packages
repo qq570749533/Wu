@@ -6595,7 +6595,7 @@ Author: Mineek
 
 Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
-Version: 0.5.7
+Version: 1.0.0
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Installed-Size: 44034
@@ -6603,11 +6603,11 @@ Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cyp
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
 Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
-Size: 17088970
-MD5sum: 1ade97902702d86bde6102277035438d
-SHA1: 9bb4f2402882d186b7370d901e762d7e692afea6
-SHA256: 3276ddf5eaa1851cbb0c6305301fbdd5c0a8e93b9b8237d6bcd362ca029776e3
-SHA512: 5f65708b1db03f8357e8852154ad692f11521ac4cb96a8c31e1cb2bfcff931b6322ef15c9b4001c22888a92df4e76affd817da42ffb86042e122b1c3a65f15ef
+Size: 5739428
+MD5sum: 81988e256a498a568bcbbc79c5cc6e8e
+SHA1: 20813111575c5973a3aae39ebdd2b57047d21124
+SHA256: 4f6c0e5a19c1be5c20968ec7d99d406a4a51a3005cf9acf4014d9e498b06f708
+SHA512: 579f71b761b7fba2ee64909935a51384a2b6c9698c23d7a8d70a9476f6a537347eabee0ed77a0b89a7a90f441ca137431a66389087f261ba101b45278433190e
 Description: 运行需要更新iOS（最高iOS18）的AppStore应用程序。像往常一样从appStore获取应用程序。EncoreLite允许您的iPhone安装它，然后在手机上调整它，使其打开。这需要一点时间安装或更新，并在此之前打开应用程序。并非所有应用程序作品。
 Name: Encore Lite
 Author: px86
