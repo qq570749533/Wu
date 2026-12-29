@@ -6295,25 +6295,6 @@ Author: xybp888
 Depiction: https://apt.htv123.com/view/999
 SileoDepiction: https://apt.htv123.com/sileo/999
 
-Package: com.yan.ring
-Architecture: iphoneos-arm64e
-Version: 1.0.2-3
-Section: Tweaks
-Maintainer: yan
-Installed-Size: 390
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.yan.ring_1.0.2-3_iphoneos-arm64e.deb
-Size: 37688
-MD5sum: 6567e7443f848afa3c79343d25ad3eeb
-SHA1: 2ae4eb4691e154a47fdc3870104e3156f5c5ee2c
-SHA256: 3770b8d2ad5be40437468bf18e11bc9ef49cdcbfe2fbcc3131f5f16245a2af5f
-SHA512: 14a255639478516cd3f7f5f34bbd23d558b0a39c9a41dd3b9974b2102d4193b1d3261115b26a68e4123b2181649d856624518e92662dc9ff596891b6aa0693e0
-Description: 轻松管理您的铃声音量！
-Name: Ring
-Author: yan
-Icon: https://yandevelop.github.io/assets/icons/ring/icon.png
-
 Package: com.yaowell.alarmvibrate
 Architecture: iphoneos-arm64e
 Version: 1.0
