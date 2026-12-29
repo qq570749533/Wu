@@ -7093,22 +7093,22 @@ SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
 
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
-Version: 1.6.9-36
+Version: 1.6.9-38
 Priority: optional
 Section: Tweak Injection
 Maintainer: Doimty
-Installed-Size: 648
+Installed-Size: 756
 Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
 Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
 Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
 Filename: debs/org.coolstar.libhooker_1.6.9-36_iphoneos-arm64e.deb
-Size: 131638
-MD5sum: dd1e0a5c8c7b6514628ecb9073d91be4
-SHA1: 73466fd3e1fbb4767f147e0bd785c7b3ed002afb
-SHA256: c3e64399b5dd595f38a5b866c3b7a2ed38e83b7d6d23db289e59133b555142c0
-SHA512: ae725767c92bc8cfb09f4e8c2944b497827e3e29519c1e135849a9f7ff4dc1d1cf476f01c9e4153d124f42384d9e709ca7616dc72357d94d3fa579ed70c3b031
-Description: libhooker引擎、微调加载程序和iOS 15+roothide的安全模式
+Size: 53424
+MD5sum: e7274d09cb942a8fffdc0b7a529a596f
+SHA1: eb1990a3c7459e889dda5e5bfe4bbd0fb2c5383a
+SHA256: 59e67240a4614b64bd76a2d705e05317fb0a594c75f61797a38926ebac12b318
+SHA512: 30074a40b8df15220fb7e3cb33c90462a1101de23c763a34882e631e270f380c1aa53ac36411b2149d607fa5ef76aa77dd6d0ff359f3c7be916b0d199cf6947f
+Description: libhooker 引擎、插件加载器与安全模式，适用于 iOS 15+ roothide
 Name: libhooker
 Author: CoolStar (libhooker), Doimty (roothide port)
 Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
