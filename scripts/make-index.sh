@@ -11,6 +11,23 @@ else
   apt-ftparchive packages "$SCAN" | sed "s#^Filename: .*/#Filename: debs/#" > Packages
 fi
 [ -f overrides.json ] && command -v python3 >/dev/null 2>&1 && python3 scripts/apply-overrides.py
+# dates.json: 前端「按最新」排序依赖它，取每个 deb 最后一次提交时间
+python3 - <<'PYEOF'
+import subprocess, json, os
+dates = {}
+if os.path.isdir('.git'):
+    out = subprocess.check_output(['git','-c','core.quotepath=false','log','--format=@%cI','--name-only','--','debs/'], text=True)
+    cur = ''
+    for line in out.splitlines():
+        if line.startswith('@'): cur = line[1:]
+        elif line.startswith('debs/') and line not in dates: dates[line] = cur
+for name in os.listdir('debs'):
+    path = 'debs/' + name
+    if name.endswith('.deb') and path not in dates:
+        dates[path] = subprocess.check_output(['date','-u','+%Y-%m-%dT%H:%M:%SZ'], text=True).strip()
+json.dump(dates, open('dates.json','w'), ensure_ascii=False, sort_keys=True)
+print('dates.json:', len(dates), 'entries')
+PYEOF
 gzip -9 -kf Packages
 gen_hashes(){ local alg="$1"; shift; local f; for f in "$@"; do [ -f "$f" ] || continue;
   local size; size=$(wc -c < "$f" | tr -d ' '); local h;
