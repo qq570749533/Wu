@@ -3565,6 +3565,22 @@ Description: 闪连重置插件
 Name: 闪连重置插件
 Author: original
 
+Package: com.llld.bfb
+Architecture: iphoneos-arm64e
+Version: 0.1-1
+Section: Tweaks
+Maintainer: 来了老弟
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.llld.bfb_0.1-1_iphoneos-arm64e.deb
+Size: 8302
+MD5sum: 8c8349bbe7986802d3db3dbc812cfe2a
+SHA1: 8ce8ab3b9b80aa106c9600d48c65d0e63c5573c9
+SHA256: 7569f5ef5c6e8095b463292a0e346c7cac6acdb7f0c0e6380800c6eabcde360c
+SHA512: 5a6d3dc05ddc7dbcdb0fd6d4b2aa8e9b93425907c0a5a752319e2c47d0692aa37db63c0c2064d92f00526d6126461e1e205140e6d1028f70cc50e67bffed884a
+Description: 音量亮度增加百分比
+Name: 音量亮度增加百分比
+Author: 来了老弟
+
 Package: com.local.ios27statusbar
 Architecture: iphoneos-arm64e
 Version: 1.4.0~ios16native2
