@@ -1178,18 +1178,18 @@ Author: 一个人的冬季
 
 Package: com.ccdatarate
 Architecture: iphoneos-arm64e
-Version: 1.0
+Version: 1.0.1
 Section: Tweaks
 Maintainer: 一个人的冬季
 Installed-Size: 96
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.ccdatarate_1.0_iphoneos-arm64e-xz.deb
-Size: 8244
-MD5sum: e134f7ec6d0401d379941581099f9462
-SHA1: f4d4f7050a40e6e579089f7b86e54ef569921656
-SHA256: 1fb98255381b1d1268ee9982ad55e1b022c843761663413e3468e895dedfc635
-SHA512: 426ee3f64bd412841dfda638e30ee202f8099a4774f3231ad5289d5eb9b7f9a7e3f592428e7da475a6b5e1845ac5983e0d0091a6c4751093bceb9df28d689961
+Size: 8912
+MD5sum: c9976fdf43cf41acfa6ce18f0bda42f8
+SHA1: 73a202dd981cdf629b594e858238d7219583c8ed
+SHA256: fb3d08bb84b8ffed51aa9fe640710cc453b77535ec6c9895f81e9ea42d92dea6
+SHA512: 4cb442b7b363037ba55a8186ea5f16bc682baca4025770090467740ff7854a0df050a5fcac77f7e0a383cf14bfee001719b74742f89fe7ccf88163fe330dd8d6
 Description: 数据切换补丁
 Name: 数据切换补丁
 Author: 一个人的冬季
@@ -3227,17 +3227,17 @@ Author: iosdump
 
 Package: com.iosdump.zone.longpress
 Architecture: iphoneos-arm64e
-Version: 1.2.0
+Version: 1.2.1
 Section: Tweaks
 Maintainer: iosdump
 Installed-Size: 96
 Depends: firmware (>= 15.0)
 Filename: debs/com.iosdump.zone.longpress_1.0.1_iphoneos-arm64e.deb
-Size: 7724
-MD5sum: 62c7df88355e8eb6731c718d4aa93186
-SHA1: a40329de1b8540e3a369512516869c420e26405c
-SHA256: 98efb4faf937867abe72fb8aeb76e1079414c0823cbfb28810fadb251671ffc3
-SHA512: ed3e4c04265c0eec41c229af04259d1891c1c5116b4f76dda8fa01ad1270f29a344748c6fbe324dffd2f7a98c9035ac8f5833c8a8408189ffb8d8bfda11a6b8f
+Size: 8368
+MD5sum: 27f25b203b9dd0e00157ceb91d3a3e1b
+SHA1: 0823db02b82eec2e1740c005cc607eb8f7943c85
+SHA256: ef6462df32c2e2203492154a90ae9c773bcfbfdb5300707dd30df40a5ec51824
+SHA512: f70208cdf90ef6300490b5433c4772cda747ff69a8e3ef0b067a43008f2306fc810db1e9b0317e28f5e975b6f464f8facfc10c3e71dc4c378c73e90f2f123f99
 Description: 交互壁纸补丁：长按（静态/视频态）切换壁纸包，短按在静态/视频/关闭三态间循环。
 Name: 交互壁纸补丁
 Author: iosdump
