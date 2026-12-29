@@ -3913,19 +3913,19 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
 Package: com.ning.ios27controlcenter
 Architecture: iphoneos-arm64e
-Version: 2.4.0
+Version: 2.4.1
 Section: Tweaks
 Maintainer: Ning
-Installed-Size: 2267
+Installed-Size: 2284
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
 Conflicts: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
 Replaces: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
 Filename: debs/com.ning.ios27controlcenter_2.0.23_iphoneos-arm64e.deb
-Size: 551008
-MD5sum: b1831b4790c8aba802d6aacb0f50b5cb
-SHA1: 8d3b14131846bf0e8cdb739b34799fcdab40fb52
-SHA256: 93320ad6c6a6e9fabec81fee6bbc5bce375eba8d4081d9a33221c31453d4df24
-SHA512: 19e1dcd541de1f2eb3124c95ad4a4ae63d0400a52abc2e5e992bda3f3e035644a707640767533ce96a4d7cbe70075933eb26ac570980bafd21adb790156cf3aa
+Size: 549776
+MD5sum: 9cc50f00f9ee94b892c5eb360ace0dd5
+SHA1: a81f5bc0e2b6bf5cc0b1d4343fb1e2ae724d8159
+SHA256: 1de1d70b290d6fbade7fae5a9e5a18c715cf7e9f998dcc1594dd9ea0a8f1baee
+SHA512: 7afff235f0717a1540e1ccb75fe69e79d2eb3586d795df695a78717234dad956b5f6a1dff1b1c32ad4b5c974bf1496752ed389add4d6dbb55c2081364cea9d90
 Description: 将iOS18旧风格的完整控制中心带到iOS16和17。
 Name: iOS27控制中心
 Author: Ning
