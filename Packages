@@ -2839,19 +2839,19 @@ Icon: https://huayuarc.github.io/icon/ccsim.jpg
 
 Package: com.huayuarc.sneakycam
 Architecture: iphoneos-arm64e
-Version: 3.0.2
+Version: 3.0.3
 Section: Tweaks
 Maintainer: Huayuarc
-Installed-Size: 668
+Installed-Size: 684
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.poq.sneakycam
 Replaces: com.poq.sneakycam
 Filename: debs/com.huayuarc.sneakycam_2.2.5-1_iphoneos-arm64e.deb
-Size: 152032
-MD5sum: da032ea22357b09cfb6d95ffb335c4b4
-SHA1: 80e1dd5f8d506fa142747005a83da48391ca601a
-SHA256: c506c12a4d7534dc3ccd4070120413d7173490830c3a3d8ebf4c8144bdea1451
-SHA512: 9cbdeda1d877368284314c18ad0bfe9c48693c975e8790ecb9ff4b278724e22c170526a72cb75beda0feae5fc5b30389e4fd4911a3a5fac1ce37ab583708c69b
+Size: 154600
+MD5sum: 02579057b39eccf8d0706f9d409fb2b8
+SHA1: 7a46322961379fe9e3bab231bf3b54648ef3acb0
+SHA256: f8d861e6e85fc974336779d919cd4a2399b28ead7f8fa5955d9720e78f437adf
+SHA512: 3d390c3d129e8baf45f8b49da75f0502239269332e2c6dcf27af424eb6b0670e0ff95f4dbeb6661888725b768edc5515c2b1cd516bc253e9e93cde66a33814ba
 Description: 一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心增加一键启用/关闭模块。视频或者照片默认保存路径：var/mobile/Media/Camera。
 Name: SneakyCam 隐私相机
 Author: Huayuarc,Spark
