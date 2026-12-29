@@ -1270,17 +1270,17 @@ Icon: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/icon.png
 
 Package: com.tk.fiveglogo
 Architecture: iphoneos-arm64e
-Version: 1.0
+Version: 1.0.1
 Section: Tweaks
 Maintainer: 一个人的冬季
-Installed-Size: 76
+Installed-Size: 96
 Depends: mobilesubstrate
 Filename: debs/com.colby.fivegahelper_1.0.0_iphoneos-arm64e.deb
-Size: 3400
-MD5sum: 03fe54050a44f4b5911945cc3b962623
-SHA1: 42ce3dde1dedecaea9fd354d8c12a6245f5410c2
-SHA256: 8dc8d8d17554da418c4643c8c6463b69d9efb7e703fefe90f79d23d2c5df6093
-SHA512: e96077e58d5d31cb774b298862c76bae790deea8ee282527cde34590bb0b06b222fc93dfbe2bec867e7d5932a3a93c67b73f641a8cb8b9db7a9b46ed39b14716
+Size: 3492
+MD5sum: 02805433e1055e87a2b1bb5dff260b13
+SHA1: a80af0a812d42e29d09a47e99a6ba925fcaeff86
+SHA256: c8f6f4a95ccf4e74c7ef6edb4e6dcda1150ec8e19f37df7735776714bcafd9bd
+SHA512: b31ab318d7c3a24a964d39ef5c778b0f56f09a5c1eda3a357eccee0242f75d5efcf8f0264c8d28fb8f170d304af3f78c6dc0be9e0fdea532980bf22d36f5bce2
 Description: 状态栏蜂窝数据网络标识 5G 替换为 5Gᴀ
 Name: 5Gᴀ标识
 Author: 一个人的冬季
