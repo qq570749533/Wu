@@ -3887,25 +3887,6 @@ Author: Netskao
 Markdowndescription: Add a quick toggle for Quantumult X VPN status in Control Center<br><br>• v1.1-3: Fixed potential icon status synchronization issues
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
-Package: com.netskao.ccswitchdata
-Architecture: iphoneos-arm64e
-Version: 1.1-4
-Section: Tweaks
-Maintainer: Netskao
-Installed-Size: 132
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Filename: debs/com.netskao.ccswitchdata_1.1-4_iphoneos-arm64e.deb
-Size: 20724
-MD5sum: 2ff718d33a01a61ac7d172c57e984bf2
-SHA1: 39eac44d83fc95e8bf59138f49f6560f2d37f25b
-SHA256: e2686e81ddafbca964dc6c285d06bee7af0bb2a6ec8a03fa395a9d593d09c254
-SHA512: dffbeadf66eadcf3314cd431ad1c3173d0951af1c34cb25ea64f082f57da235859febb9ec2e184b1d9f58bfb627437524b7f3caa2c370f995a7197582f9a1f53
-Description: 控制中心切换双卡流量
-Name: CCswitchdata
-Author: Netskao
-Icon: https://huayuarc.github.io/icon/ccsim.jpg
-
 Package: com.netskao.swiftgramcrack
 Architecture: iphoneos-arm64e
 Version: 1.1-7
@@ -6992,25 +6973,6 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
-
-Package: netskao.cccellularrate
-Architecture: iphoneos-arm64e
-Version: 1.1-1
-Section: Tweaks
-Maintainer: Nets
-Installed-Size: 287
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Filename: debs/netskao.cccellularrate_1.1-1_iphoneos-arm64e.deb
-Size: 70224
-MD5sum: cc23912fc437723fd39d6abc01da59f7
-SHA1: 80acee6d71101dc10fd044802f03e33f93f21ff3
-SHA256: d24c98b2c23228b941fb4845d910fd6bdc708d589751dd47240bc511f4c92a28
-SHA512: 6edbd9f1f347533b2bde997a41f33e83fc7b5bdeea98d4013a8a2d70472e3918fd56187df9bf762095827fd6e166b5196279e383c554ec0e36448b1b7d3a969b
-Description: 通过控制中心快速切换当前使用的2/3/4/5G蜂窝数据类型，仅显示当前设备设置中支持的类型
-Name: CCCellularRate
-Author: Netskao
-icon: https://huayuarc.github.io/icon/cccellularrate.png
 
 Package: netskao.quantumultxlauncher
 Architecture: iphoneos-arm64e
