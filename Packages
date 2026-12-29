@@ -187,17 +187,17 @@ Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
 
 Package: com.tk.sileodesccn
 Architecture: iphoneos-arm64e
-Version: 1.1-1
+Version: 1.1-3
 Section: Tweaks
 Maintainer: 一个人的冬季
-Installed-Size: 76
+Installed-Size: 96
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/Sileo描述汉化_1.1-1_arm64e_roothide.deb
-Size: 8800
-MD5sum: a5375895def9bff00bd96b010cda316f
-SHA1: cf6d0b5790d56b1f893924096ac3298a8c742dae
-SHA256: a454bfca99683289aab7686239d67b54de3895cf31788c52bbc4344bbb5367f1
-SHA512: 424145cedb89dfdc6268d8138a3acb2a21beb767b92ab2cfff0c4fdad119674e009540b832a6cf19598fd63f9188d1284a46dfab5c12e3a082461740f31fb8be
+Size: 8552
+MD5sum: 32aa28f0c444e1831db59e5d8ed3fabc
+SHA1: 8ab8c371e73a6b8c4126f45e0107cc9863f96fe5
+SHA256: 503c3b928a49c1c56e910d1d5d605bdb99bf60e839b728c31b3c62281dc1834e
+SHA512: a1aa0132340906dd963defe366623af0ce2a99ff5ccd57b8c24a8ddb0577fa046cc2fb81f1da1432d8c854fcaccb5c2eb99dfdc87b2c66d45ecb5cb6266d8a18
 Description: 在 Sileo 列表页直接把英文描述翻译为中文，无需进入详情页
 Name: Sileo描述汉化
 Author: 一个人的冬季
