@@ -2541,16 +2541,16 @@ Author: qq570749533
 
 Package: com.fan.ring
 Architecture: iphoneos-arm64e
-Version: 1.4
+Version: 1.8
 Section: Tweaks
 Maintainer: qq570749533
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.fan.ring_1.4.2_iphoneos-arm64e.deb
-Size: 21204
-MD5sum: c341f383b0b0957744b9182f42330683
-SHA1: 3d90e9ee28c6ce1c8acd01a480671ef365f7e860
-SHA256: c4c77574a6ea149e2ed6b131937c53bb02d2e11be48925c093852e0dc9e4a255
-SHA512: e7d775b98e5156edae4a51133cc36d888af9540dded963042aee52e147c5aef24f595f0a32274eb7fe80b96635d92cfefc5b7e90c1d6bfb50c87de69c8418be3
+Size: 24538
+MD5sum: e13b2b9c27ab4f4a23b33b3a9d67fdca
+SHA1: 3f698f66a79d1f99bc97777e1975e5ae78f122eb
+SHA256: a2294140affe7859fad4e2ac3ba2c8d8eb0f6d551fab40f801a89fc1062a0dc8
+SHA512: 2d69c5e76cf284a2ce93588a33978e312120fa29452aa1579e4a8e66598555d1f55cdbd5b607588051d0057ad4b382578c1d1a8ac1ca82317d0af55cb905be8d
 Description: 控制中心音量长按增加铃声模块、参数百分比、震动
 Name: 铃声音量
 Author: qq570749533
