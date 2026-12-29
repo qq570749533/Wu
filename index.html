@@ -769,6 +769,7 @@
         let currentDetailPkg = null;
         let currentVersionPkg = null;
         let downloadCounts = {};
+        let countObserver = null;
         let currentSort = 'name';
         let pkgDates = {};
         let toastTimer = null;
@@ -943,7 +944,6 @@
                 $('#pkgCount').textContent = `共 ${allPackages.length} 个包`;
                 populateFilters();
                 applyFilters();
-                loadDownloadCounts();
 
                 const deepPackage = new URLSearchParams(location.search).get('pkg');
                 if (deepPackage && allPackages.some(pkg => pkg.name === deepPackage)) {
@@ -1018,6 +1018,7 @@
 
         function renderPackageList(packages) {
             const list = $('#pkgList');
+            if (countObserver) countObserver.disconnect();
             if (!packages.length) {
                 list.innerHTML = `<div class="empty-state">${allPackages.length ? '没有匹配的插件包' : '暂无可显示的插件包'}</div>`;
                 return;
@@ -1027,13 +1028,12 @@
                 const versionCount = pkg.versions.length;
                 const buttonText = versionCount > 1 ? `下载 (${versionCount})` : '下载';
                 const size = latest.downloadSize ? formatSize(latest.downloadSize) : '';
-                const count = downloadCounts[pkg.name] || 0;
+                const count = downloadCounts[pkg.name];
                 const meta = [
                     `v${latest.version || '?'}`,
                     pkg.section,
                     latest.arch || '',
-                    size,
-                    count > 0 ? `↓${count}` : ''
+                    size
                 ].filter(Boolean);
                 return `
                     <article class="pkg-card" data-package="${escapeHtml(pkg.name)}">
@@ -1041,24 +1041,109 @@
                         <button class="pkg-info" type="button" data-action="detail" aria-label="查看 ${escapeHtml(pkg.displayName)} 详情">
                             <span class="pkg-name">${escapeHtml(pkg.displayName)}</span>
                             ${pkg.desc ? `<span class="pkg-desc">${escapeHtml(pkg.desc)}</span>` : ''}
-                            <span class="pkg-meta">${meta.map(item => `<span>${escapeHtml(item)}</span>`).join('')}</span>
+                            <span class="pkg-meta">${meta.map(item => `<span>${escapeHtml(item)}</span>`).join('')}<span data-count-for="${escapeHtml(pkg.name)}">${count > 0 ? `↓${count}` : ''}</span></span>
                         </button>
                         <button class="pkg-download-btn" type="button" data-action="download">${svgIcon('download')}${escapeHtml(buttonText)}</button>
                     </article>`;
             }).join('');
+            observeCountCards(list);
         }
 
-        async function loadDownloadCounts() {
-            const packages = [...allPackages];
-            for (const pkg of packages) {
-                try {
-                    const response = await fetch(`https://api.counterapi.dev/v1/qq570749533repo/${encodeURIComponent(pkg.name)}/`, { mode: 'cors' });
-                    if (!response.ok) continue;
-                    const data = await response.json();
-                    downloadCounts[pkg.name] = data.count || 0;
-                    applyFilters();
-                } catch (e) {}
+        // 下载量按需加载：卡片进入视口才查 counterapi（不再串行查全部包），
+        // 并发上限 6，结果缓存 sessionStorage 30 分钟，只更新对应卡片的数字节点，
+        // 不再每回来一个就全量重渲染。
+        const COUNT_CONCURRENCY = 6;
+        const COUNT_CACHE_TTL_MS = 30 * 60 * 1000;
+        const countQueue = [];
+        const countPending = new Set();
+        let countInFlight = 0;
+
+        function readCachedCount(name) {
+            try {
+                const raw = sessionStorage.getItem('dl-count:' + name);
+                if (!raw) return null;
+                const parsed = JSON.parse(raw);
+                if (typeof parsed.count !== 'number' || Date.now() - parsed.at > COUNT_CACHE_TTL_MS) return null;
+                return parsed.count;
+            } catch (e) {
+                return null;
             }
+        }
+
+        function writeCachedCount(name, count) {
+            try {
+                sessionStorage.setItem('dl-count:' + name, JSON.stringify({ count, at: Date.now() }));
+            } catch (e) {}
+        }
+
+        function paintCount(name) {
+            const count = downloadCounts[name];
+            const selector = '[data-count-for="' + (window.CSS && CSS.escape ? CSS.escape(name) : name.replace(/["\\]/g, '\\$&')) + '"]';
+            document.querySelectorAll(selector).forEach(node => {
+                node.textContent = count > 0 ? `↓${count}` : '';
+            });
+        }
+
+        function queueDownloadCount(name) {
+            if (Object.prototype.hasOwnProperty.call(downloadCounts, name)) {
+                paintCount(name);
+                return;
+            }
+            const cached = readCachedCount(name);
+            if (cached !== null) {
+                downloadCounts[name] = cached;
+                paintCount(name);
+                return;
+            }
+            if (countPending.has(name)) return;
+            countPending.add(name);
+            countQueue.push(name);
+            pumpCountQueue();
+        }
+
+        function pumpCountQueue() {
+            while (countInFlight < COUNT_CONCURRENCY && countQueue.length) {
+                const name = countQueue.shift();
+                countInFlight++;
+                fetch(`https://api.counterapi.dev/v1/qq570749533repo/${encodeURIComponent(name)}/`, { mode: 'cors' })
+                    .then(response => response.ok ? response.json() : null)
+                    .then(data => {
+                        const count = data && typeof data.count === 'number' ? data.count : 0;
+                        downloadCounts[name] = count;
+                        if (data) writeCachedCount(name, count);
+                        paintCount(name);
+                    })
+                    .catch(() => {
+                        downloadCounts[name] = 0;
+                    })
+                    .finally(() => {
+                        countPending.delete(name);
+                        countInFlight--;
+                        pumpCountQueue();
+                    });
+            }
+        }
+
+        function observeCountCards(list) {
+            const cards = list.querySelectorAll('.pkg-card[data-package]');
+            if (!('IntersectionObserver' in window)) {
+                cards.forEach(card => queueDownloadCount(card.dataset.package));
+                return;
+            }
+            if (!countObserver) {
+                countObserver = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) return;
+                        countObserver.unobserve(entry.target);
+                        queueDownloadCount(entry.target.dataset.package);
+                    });
+                }, { rootMargin: '200px' });
+            }
+            cards.forEach(card => {
+                if (!Object.prototype.hasOwnProperty.call(downloadCounts, card.dataset.package)) {
+                    countObserver.observe(card);
+                }
+            });
         }
 
         function openModal(id) {
