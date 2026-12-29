@@ -2522,17 +2522,18 @@ Author: me
 
 Package: com.facedowntolock
 Architecture: iphoneos-arm64e
-Version: 1.1.3
+Version: 1.1.4
 Section: Tweaks
 Maintainer: qq570749533
+Installed-Size: 96
 Depends: mobilesubstrate, firmware (>= 15.0)
 Replaces: com.cydiageek.facedowntolock
 Filename: debs/com.facedowntolock_1.1.0_iphoneos-arm64e.deb
-Size: 4632
-MD5sum: cecb3b9d9651e501489e24daf4c5ef1e
-SHA1: e63ff1010426d4967dc9d2e3de6c7865317e53c7
-SHA256: 47930bcc4af87d08762cc44fcd673eec3aed140a4dad1567d70d79ce8ff92be6
-SHA512: 583cb1822dbd6272378aa448b92ff1bb50c244139b93988ad42d7dc859dd79038742e86075eb54bf2d0c9dd090d2394a4a4fbe480c1599aaedef4c9133109916
+Size: 4908
+MD5sum: ca8f7afa72981293657face09ad7e536
+SHA1: f827667305cea13e7753297285579effb3fec505
+SHA256: 972174d2d820fe13ea161b0357aa7610a914b1f7513cbec591a7f169507dc2db
+SHA512: 1b2d155e3d3f2fde56542b6b2d6dd7b2d85bf7fdeefff4f0a5359a624224d0d10351161c6635338c5cf85e7ae301472d0b1154074b196b7d858630329f8750bf
 Description: iPhone 屏幕朝下放置时自动锁定设备
 Name: 设备朝下锁屏
 Author: qq570749533
