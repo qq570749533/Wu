@@ -1,15 +1,16 @@
 Origin: 一个人的冬季
 Label: 一个人的冬季
 Suite: stable
-Version: 1.0
+Version: 1.1
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64e
 Components: main
-Description: qq570749533 的越狱软件源
+Date: Tue, 29 Dec 2026 05:33:42 UTC
+Description: qq570749533 的越狱软件源（iphoneos-arm64e）
 Support: https://qq570749533.github.io/Wu/
 MD5Sum:
  ce0162d1679489f6379681dfd6448c49  333932 Packages
- a141d77c7ac520693f06ce193193fa9c  134743 Packages.gz
+ b9b780ff48372ce069be71f95e8ce884  134734 Packages.gz
 SHA256:
  cdcec39ffd5c252a89419854faeda8a6047a694772a0918260c865a815821ad8  333932 Packages
- a1bac304fdb74175c3846ada05537c3d1b5fa167a1c89d45bb18bb746be8d36e  134743 Packages.gz
+ b86988bd26971ce9cddf8bc96c672ec6ca981af162a64c7c4adcb388a55660fb  134734 Packages.gz
