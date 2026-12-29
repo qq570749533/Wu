@@ -24,11 +24,11 @@ Maintainer: evgeniy558
 Installed-Size: 2380
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
 Filename: debs/ControlCenter18_汉化版(3).deb
-Size: 364372
-MD5sum: de97088fb9c086a3f0a65eed96af1aa0
-SHA1: b0474e1fd06b772fb47b7bb094792d0315e69b0f
-SHA256: ce811bda832519a7b87bb72a0ff732d8e2d4f54fd4bab751ffc0441e22b08b44
-SHA512: 93cc413a16bb5cfde602721c16d4e9e130f093ff16a5f428fccb0e97a2849bf41eccc6ff600a6cf7fb6627872761fe80a6ee6ea87e1189535a5d6c422f40f033
+Size: 368952
+MD5sum: 707fd013287fc50e1625368eb07c1827
+SHA1: 785403709dba0347a651c40b5c302066b927e0e0
+SHA256: 97028a114a6055ae6cd6eac7f19d87ff0fd4f261ac547b4a01e68632c09fd8a4
+SHA512: 6a966c95a4bd58428854d6409b9a51c0fd5f14ba637cb32e0efa5a47be6df89ea92cb6259f3bf81de4c1cd1515693389c969ec45596bd45b47c11823392e7198
 Description: 将iOS18风格的完整控制中心带到iOS16和17。
 Name: ControlCenter18
 Author: evgeniy558
