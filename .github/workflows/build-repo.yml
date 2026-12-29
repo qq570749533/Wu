@@ -36,7 +36,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # 只提交索引产物，不用 git add -A，避免夹带杂文件
-          git add Packages Packages.gz Release
+          git add Packages Packages.gz Release dates.json
           if git diff --cached --quiet; then echo "索引无变化，跳过"; exit 0; fi
           git commit -m "chore: rebuild repo index"
           # 普通 push；期间有人推了新提交则 rebase 后重试，绝不强推覆盖
