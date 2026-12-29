@@ -903,23 +903,28 @@
                     currentKey = key;
                 });
                 if (!pkg.Package) return;
+                // 字段名大小写不敏感：索引里 Icon/icon、SileoDepiction/Sileodepiction
+                // 混杂（小写 icon 42 条），只认大写会漏图标。统一按小写键取。
+                const field = {};
+                Object.keys(pkg).forEach(key => { field[key.toLowerCase()] = pkg[key]; });
                 const item = {
-                    name: pkg.Package,
-                    displayName: pkg.Name || pkg.Package,
-                    desc: pkg.Description || '',
-                    section: pkg.Section || '未分类',
-                    author: pkg.Author || '',
-                    icon: pkg.Icon || '',
-                    screenshots: pkg.Screenshots ? pkg.Screenshots.split('\n').map(value => value.trim()).filter(Boolean) : [],
+                    name: field.package,
+                    displayName: field.name || field.package,
+                    desc: field.description || '',
+                    section: field.section || '未分类',
+                    author: field.author || '',
+                    icon: field.icon || '',
+                    depiction: field.sileodepiction || field.depiction || '',
+                    screenshots: field.screenshots ? field.screenshots.split('\n').map(value => value.trim()).filter(Boolean) : [],
                     versions: []
                 };
                 const version = {};
-                if (pkg.Version) version.version = pkg.Version;
-                if (pkg.Architecture) version.arch = pkg.Architecture;
-                if (pkg.Filename) version.filename = pkg.Filename;
-                if (pkg.Depends) version.depends = pkg.Depends;
-                if (pkg.Size) version.downloadSize = pkg.Size;
-                if (pkg['Installed-Size']) version.installedSize = pkg['Installed-Size'];
+                if (field.version) version.version = field.version;
+                if (field.architecture) version.arch = field.architecture;
+                if (field.filename) version.filename = field.filename;
+                if (field.depends) version.depends = field.depends;
+                if (field.size) version.downloadSize = field.size;
+                if (field['installed-size']) version.installedSize = field['installed-size'];
                 item.versions.push(version);
                 packages.push(item);
             });
@@ -936,7 +941,13 @@
                     if (!packageMap.has(pkg.name)) {
                         packageMap.set(pkg.name, pkg);
                     } else {
-                        packageMap.get(pkg.name).versions.push(...pkg.versions);
+                        const existing = packageMap.get(pkg.name);
+                        existing.versions.push(...pkg.versions);
+                        // 首条 stanza 缺图标/描述时用后续版本补齐，避免有图不显示
+                        if (!existing.icon && pkg.icon) existing.icon = pkg.icon;
+                        if (!existing.desc && pkg.desc) existing.desc = pkg.desc;
+                        if (!existing.depiction && pkg.depiction) existing.depiction = pkg.depiction;
+                        if (!existing.screenshots.length && pkg.screenshots.length) existing.screenshots = pkg.screenshots;
                     }
                 });
                 allPackages = Array.from(packageMap.values());
@@ -1228,12 +1239,23 @@
             history.replaceState(null, '', '?pkg=' + encodeURIComponent(pkg.name));
         }
 
+        // 24 个 deb 文件名含中文/空格/括号：逐段 encodeURIComponent 再拼 URL
+        // （不改文件名，旧链接兼容；已编码的 %XX 先解码防双重编码）。
+        function downloadUrl(filename) {
+            const path = String(filename).replace(/^(\.\/|\/)+/, '');
+            return REPO_BASE + path.split('/').map(segment => {
+                let decoded = segment;
+                try { decoded = decodeURIComponent(segment); } catch (e) {}
+                return encodeURIComponent(decoded);
+            }).join('/');
+        }
+
         function downloadFile(filename, packageName) {
             if (!filename) {
                 showToast('下载地址未找到');
                 return;
             }
-            window.open(REPO_BASE + filename, '_blank', 'noopener');
+            window.open(downloadUrl(filename), '_blank', 'noopener');
             closeModal('versionModal', false);
             closeModal('detailModal', false);
             document.body.classList.remove('modal-open');
@@ -1251,7 +1273,7 @@
                 showToast('下载地址未找到');
                 return;
             }
-            copyText(REPO_BASE + latest.filename, '下载链接已复制');
+            copyText(downloadUrl(latest.filename), '下载链接已复制');
         });
         $('#searchInput').addEventListener('input', applyFilters);
         $('#sectionFilter').addEventListener('change', applyFilters);

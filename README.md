@@ -12,8 +12,8 @@
 <br />
 
 <!-- 源数据徽章 -->
-<img src="https://img.shields.io/badge/Packages-347-4FC3F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/arm64%20%C2%B7%20arm64e-30363D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Packages-4FC3F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/arm64e-30363D?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Rootless-58A6FF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Suite-stable-34C759?style=for-the-badge" />
 
@@ -64,7 +64,7 @@ https://qq570749533.github.io/Wu
 
 <h2 align="center">📱 兼容性说明</h2>
 
-- 本源为 **Rootless（无根）源、Roothide（隐根）源**，架构支持 **arm64 / arm64e**
+- 本源为 **Rootless（无根）源、Roothide（隐根）源**，包均为 **iphoneos-arm64e** 架构（arm64 机型加源后看不到包）
 - 适用于 **Dopamine、Relaxin（Roothide）** 等 iOS 15+ 无根 / 隐根越狱环境
 - 推荐使用 **Sileo** 或 **Irisin** 包管理器
 - 同时收录部分 **TrollStore 免越狱注入** 插件
