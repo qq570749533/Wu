@@ -3598,6 +3598,23 @@ Description: 唤起键盘时第三方输入法优先（密码/安全输入框跳
 Name: 第三方输入法优先
 Author: 一个人的冬季
 
+Package: com.love.betterccbrightness
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 应用插件
+Installed-Size: 304
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: debs/com.love.betterccbrightness_1.0.2_iphoneos-arm64e.deb
+Size: 90006
+MD5sum: 860b77577f6d8874514b7e5279581471
+SHA1: 757c15392bcb15091e90c048c67e1cfa2728c219
+SHA256: af31422a4ca08446207f50621f7c587568db3ea48338433f86286cba260c7696
+SHA512: 863286d75e274e7a2290681ea98a94050edd6ce112c3f5b63b7f25ccdc3cfac9db85b6608ada4b5aec92d13c8c31a93b3048f492cd264b08791b919c949bc199
+Description: 为控制中心亮度模块，拓展出很多功能，插件无设置项，安装注销即生效！长按控制中心亮度模块出来界面！
+Name: 亮度增强
+Author: level3tjg
+
 Package: com.meo.awemenoads
 Architecture: iphoneos-arm64e
 Version: 1.6-3
