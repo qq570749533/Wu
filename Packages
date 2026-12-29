@@ -5431,11 +5431,11 @@ Maintainer: Liv
 Installed-Size: 212
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.user.autovpncontrol_0.0.9_iphoneos-arm64e.deb
-Size: 40060
-MD5sum: 80524d59f6e2ae76ac97a8502e30bb6b
-SHA1: d266ab5c2549319a1fdb4efb4957e3429661da45
-SHA256: 021c1717b4db61625a9ae235962335806674c15d43228b737b781dddeaa790a7
-SHA512: 603f69d35d8d32a68c9f081ec81b73c595bbab5437716059d3bc3d5c91d9406e3373d7424174aa8b8552f9905e00d0897d7ad49c9338340b1d33da1491b61019
+Size: 39900
+MD5sum: fc781ad66f04483359d44cf1a814ab46
+SHA1: b687f05b6af4ae789c027e8fe0f1714852cb3cf9
+SHA256: 34b7a2b60ff00bb5428197a9048e1ea282d18c0bb5270969625f53a7bf94608c
+SHA512: 37ccac9c30ac42d0ce9d20d232e84404d22d8be89f570a24a5c74328e61efed04629521e48efcc06010bde7e94de1267fe24afa8b313fbdc833a088ab944c5d4
 Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
 Name: 自动连接
 Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
