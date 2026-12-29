@@ -1177,24 +1177,6 @@ Description: 系统计算器预览计算结果
 Name: 计算器预览
 Author: 一个人的冬季
 
-Package: com.ccdatarate
-Architecture: iphoneos-arm64e
-Version: 1.0.2
-Section: Tweaks
-Maintainer: 一个人的冬季
-Installed-Size: 96
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.ccdatarate_1.0_iphoneos-arm64e-xz.deb
-Size: 8972
-MD5sum: 980ddd52009a68325f3e98c0333db598
-SHA1: 456656661d27ad96f3967626fed7df35b0d56155
-SHA256: 0faba96d8126933e8edd90d563ca51de6fb5871114e7ae83ff659d1de7f0ccdf
-SHA512: c8364c01f00257761a217b1be9f20b35103fba4754970d01b56943c916ef3481bf6f44585fe7768f323d1371efc68115d3dc73e3aa6893e063e6f468ef3d9e26
-Description: 数据切换补丁
-Name: 数据切换补丁
-Author: 一个人的冬季
-
 Package: com.ccdnd
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -4466,23 +4448,6 @@ Author: SHTM
 Icon: https://orig.shtm.best/descriptions/com.shtm.neowave16/NeoWave16.png
 Depiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
 SileoDepiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
-
-Package: com.sim
-Architecture: iphoneos-arm64e
-Version: 1.1
-Section: Tweaks
-Maintainer: 一个人的冬季
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Filename: debs/com.sim_1.1_iphoneos-arm64e.deb
-Size: 175800
-MD5sum: 14706a861fa6af9112f6d80d59b1404d
-SHA1: 57f1824f0713d2e3d494e1f898097c8a6967fa49
-SHA256: 3bb57a60a4ca32faa9ffda6575d426dd9aed1248447cd00620358cad5271f30b
-SHA512: b866caf2aded43ccdfbd979df2d7c43ce7cab7e916effd121a43fed1ab7caa8e1d0396a3393eba34f8192d6b00ad042252c71ff950f3a647078a8c130cc94b6b
-Description: SIM切换和5G/4G切换，需要安装补丁。
-Name: 数据速率切换
-Author: 一个人的冬季
 
 Package: com.simon.ccmusic
 Architecture: iphoneos-arm64e
