@@ -829,23 +829,6 @@ dev: HuangBai
 Sponsor: Mao
 Name: 黄白助手(微信娱乐插件)
 
-Package: com.PowerSave
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-Section: CHG-Tweaks
-Maintainer: DeerSpotter <(null)>
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/com.PowerSave_0.0.1_iphoneos-arm64e.deb
-Size: 3824
-MD5sum: 260fb7fb0d26d5b44dbd1ef897095c50
-SHA1: 976d08976b4c9a666c33b995cee72cb96225b355
-SHA256: b2d80bafb665badddc27173b59aa520c728049811104d454a99bbcca9901991f
-SHA512: cf71dbd7ec9a9fd6b8f98e2a20fecb0f142b97977e88cff8907af0e5c93c5baa02241818f38d2d88b280ed5aa8981f008f39189bdd847ad787417f7595f4dc9d
-Description: 系统范围：禁用诊断和使用信息。应可提高电池使用时间并减少对网络的使用
-Name: PowerSave
-Author: DeerSpotter
-
 Package: com.SuperNetwork
 Architecture: iphoneos-arm64e
 Version: 0.0.1
