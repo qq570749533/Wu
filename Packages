@@ -3402,20 +3402,24 @@ Description: 调整以启用隐藏存储设置，并定向汉化 iPhone 储存�
 Name: 内部存储设置
 Author: 一个人的冬季
 
-Package: com.netskao.batterycycletime
+Package: com.ntonia.batterycycletime
 Architecture: iphoneos-arm64e
-Version: 5.01+roothide
+Version: 5.02
 Section: 系统增强
-Maintainer: Huayuarc
+Maintainer: Ntonia
 Installed-Size: 1460
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Filename: debs/com.netskao.batterycycletime_3.3_iphoneos-arm64e.deb
-Size: 303124
-MD5sum: 97c24f76f85ceabcd92bd817a1c8451f
-SHA1: 9325b06359854115a085a81c52ea13228803df48
-SHA256: 34dd4580aaff05cd06c9a2258a3c1a92ad3d2aa789f8ea9b875c54e66f53610f
-SHA512: 793117b03155a38313659b2132bf7365ba4197f9f64c5e70f874caa521816a18a83bcc13535a058a9a3f2aaf11f61cda2602512c1b98dc48f43d7bbc993bbf1b
+Size: 303564
+MD5sum: de04db0ee37dcbbdd9cd37367428cd8f
+SHA1: ae13d4740d763cb56f2a6b7ef64005109ec40ff8
+SHA256: 6c28152a24cb0df8535fc7652a6745f36cfe8a25a25de5ac781ddfaf3f1d9161
+SHA512: a936cf0caa9300481fd243e5a6a42750bb237d7099aa99dca2f53f265e06b20420d7470003230f08a56386ee5a9de6311919602ad9cb5295f6a93e58f75a20b8
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
 Name: 电池周期
 Author: Ntonia
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
