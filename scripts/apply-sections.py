@@ -19,6 +19,22 @@ DEPENDENCY_IDS = {
     'com.nan.realitytmp', 'com.nan.miic', 'com.huayuarc.zombiereaper',
 }
 
+
+# 自用插件：本人仓库的包（按标识），或作者/维护者是本人
+SELF_IDS = {
+    'com.ning.ios27controlcenter', 'com.huayuarc.sneakycam', 'com.fan.ring',
+    'com.opa334.choicy', 'org.coolstar.libhooker',
+    'org.coolstar.libhooker-configurator', 'com.senrizh.cn',
+    'com.sini.menusleepinject', 'com.facedowntolock', 'com.sini.qpbatteryglass',
+    'com.tk.fiveglogo', 'com.wkk.photohide', 'com.azzou.rounderls',
+    'com.tk.sileodesccn', 'com.dvntm.oledkeyboards', 'com.local.kbdefault',
+    'com.notweakonce', 'com.mlgm.pulloverx', 'com.safarix.zh-hans',
+    'daniel.batman', 'com.nathan.internalstoragesettings', 'com.ccdatarate',
+    'com.wkk.dndmyrecording', 'com.iosdump.zone.longpress',
+    'com.sini.vitreuxpopupopaque', 'com.developlab.animationspeed',
+    'com.switchdata', 'com.autolockschedule', 'com.fouadraheb.appdata',
+}
+
 # 个别包关键词会误判的，明确指定
 OVERRIDES = {
     'cn.zqbb.hello.mnt': '越狱依赖',
@@ -49,9 +65,13 @@ OVERRIDES = {
 def has(text, *words):
     return any(w in text for w in words)
 
-def classify(pkg, name, desc, section):
+def classify(pkg, name, desc, section, author='', maintainer=''):
     t = (name + ' ' + pkg + ' ' + desc).lower()
     n = name.lower()
+    if pkg in SELF_IDS or '一个人的冬季' in author or '一个人的冬季' in maintainer \
+            or 'qq570749533' in author or 'qq570749533' in maintainer:
+        return '自用插件'
+
     if pkg in OVERRIDES:
         return OVERRIDES[pkg]
     if pkg in DEPENDENCY_IDS:
@@ -162,7 +182,8 @@ def main():
             if ': ' in line and not line.startswith(' '):
                 k, v = line.split(': ', 1); fields.setdefault(k, v.strip())
         section = classify(fields.get('Package',''), fields.get('Name',''),
-                           fields.get('Description',''), fields.get('Section',''))
+                           fields.get('Description',''), fields.get('Section',''),
+                           fields.get('Author',''), fields.get('Maintainer',''))
         counts[section] += 1
         new_lines, done = [], False
         for line in lines:
