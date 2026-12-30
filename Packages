@@ -2806,11 +2806,11 @@ Maintainer: iosdump
 Installed-Size: 1160
 Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
 Filename: debs/com.iosdump.zone_2.1.0_图标分态修复.deb
-Size: 268242
-MD5sum: 7693b7ec44399214772bd41ee884f756
-SHA1: b676d1d980d09edf07ee07e6c60df640c394d9b4
-SHA256: 16c0d96f5a16f9f6b90ab20b3298d137b6466f5225e53cd38e7567967d7fb0e8
-SHA512: 19b50f2da097742d83455632faf66a83b3af669b8435e09a741494c5654ed3b400950cb55c9f21b6db184a5d7ad2d96d2621f31c4cc676e1340089cb9ca2fe12
+Size: 274660
+MD5sum: c02d470c0668dffb78f4549433071e76
+SHA1: f24a1e29a6e1b60b7a74f1a6fbc05f2238516d35
+SHA256: 024e9b4fdaa58065f8fd05eba434d54be83b509bcb679cb4f1040aee3bb25e1f
+SHA512: 29d9dfa453c0240921bfcfa52826b789eebe08360704e18149ea7a9d1b79ba5734aaa171ccc31c657e827bc4b02a3577e66518545866aa09b30de5b807470d80
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Name: Zone
 Author: iosdump
