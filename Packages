@@ -5442,6 +5442,25 @@ Name: 神奇的交互动画
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.5-8-23end
+Section: 系统增强
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/com.wkk.systembox_1.5-8-23end_iphoneos-arm64e.deb
+Size: 1307126
+MD5sum: 1641c21be95e6cad4753216271e1ea6b
+SHA1: c79880af9189b44fc0f7b13749f93b47bb9f17ef
+SHA256: 1806bd7d91efc9b8df5b2cda3833e817def2bd66aef05916363f99ee3b572808
+SHA512: 914822546e05a3dc026159103b406e0286787b3b3067770f45f6b91d704afb749ccc76083556fa58f430ba0bd86bd5fcc0eb16abc450637a47c42b110fac6122
+Description: 系统军刀不支持15系统。
+Name: SystemX
+Author: wkk
+icon: https://huayuarc.github.io/icon/systembox.png
+
 Package: com.wkk.wxkeyhook
 Architecture: iphoneos-arm64e
 Version: 1.0-1
