@@ -6025,6 +6025,22 @@ Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表�
 Name: ChatGPT Encore 修复 (Roothide)
 Author: Junhong
 
+Package: im.mjh.pressd.roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 系统增强
+Maintainer: pressd
+Installed-Size: 388
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/im.mjh.pressd.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 104578
+MD5sum: 8439b4bd3ab43154505b1a9120c2564f
+SHA1: bb39420ce5cc47d1392e288f255b0fc6ccffad4a
+SHA256: f12f06d1ec8af600a5889315084d7ba83af0a37e5d49d3c7b50e75759d40e0af
+SHA512: 25c28e2b52b3850ce6be383ccc2a417cb7fed719413ef1c35a6f969761868a033580a6420eadf003eb03745290bc369c264905a2a7d95d309fcde4fc51ac99c5
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / 使用预设大小估计和自定义设置手动压缩照片中的视频。
+Name: pressd (Roothide)
+
 Package: im.mjh.tgm.roothide
 Architecture: iphoneos-arm64e
 Version: 1.1.0
