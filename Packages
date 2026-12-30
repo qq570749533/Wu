@@ -1518,17 +1518,17 @@ Author: crctdd
 
 Package: com.crctdd.siripromax
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.0.3
 Section: 系统增强
 Maintainer: crctdd
-Installed-Size: 5956
+Installed-Size: 7336
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64e.deb
-Size: 2967034
-MD5sum: af15c80f2e793fc515df6195d2fcfd45
-SHA1: fd29fe0682dcf414d4437a19d4dd82e66f89a431
-SHA256: 33ced59808f4ca99670125113e9be2ebecef2e211405bee399ffabcaef143556
-SHA512: b3232b74d43cd4d44c5b8517884d32df5d19b50e3fc73c6bfa856014631844edca3f8a6463afdbfffaf7e91169514722a04af81e3e9d65cbe0f8bec7620f457e
+Size: 3517618
+MD5sum: e439c621f723b1e4128ea1025c45615f
+SHA1: b4b63630d19dfb9e1a68bf3356e3fa470bad7422
+SHA256: b59a262a16efd9b0b81dfd7b1b94f65c5c50aabb7c57b8bc0aa7de819546d149
+SHA512: 26cd0be788a9f76e3b6fdab79e29a5203eed16e89d15e4ed5dfcaae6efcf76940e64eb40c1d0fb4743ac3545b586290b8d882be2e49e71722683a6aa8f96e963
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
 Name: SiriProMax
