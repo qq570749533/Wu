@@ -6259,16 +6259,16 @@ Icon: https://paisseon.github.io/icons/Reverie.png
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64e
-Version: 9.3.78-2.0.1
+Version: 9.3.78-2.0.2
 Section: ★自用插件
 Maintainer: Hao
 Pre-Depends: rootless-compat(>= 0.9)
 Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64e.deb
-Size: 1893888
-MD5sum: f37b8df1e0d7bd95560b74b0591ee386
-SHA1: dc1e31b2b9a10bdea992ddb29fee388c011131be
-SHA256: 9040af7fa146c35926e7267f93b79509ddda0d9f436d58e323e7f6b3911a98e5
-SHA512: 72cab54fe12a560185a38f49bfa8039cc70373c164efcd056f77599b9e7cb8c3232f647ed77ed1eaa0bc43ebd59c9b31202e3a6bf4c71f99ded3df30cfcf285f
+Size: 1918434
+MD5sum: cf5160189b84a9144db6084b87bb7943
+SHA1: 9e9734cb09c3271fca204a2a2d0b6becacd437ef
+SHA256: af6f40fd8b610c98c6d7a96520554861f266d9cc0b63de6ec71f1bedffa78c17
+SHA512: b62f2f373dcde909ce11d93fdcd7fce4a472e0b0e26ca726b098d84b238606e840f68705f12c6c1453e31853ef45397db03a404ef017ecbe4575a60e96d344a7
 Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
  面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
  表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
@@ -6279,7 +6279,7 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
  拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
  .
- 2.0.1：键盘工具栏改版：剪贴板面板支持文字/图片历史与收藏、搜索；新增区域与全屏截图；工具栏按钮可自定义排序/禁用，背景颜色可自定义。
+ 2.0.2：键盘工具栏改版：新增「光标」「清空」「撤销」按钮；剪贴板面板支持文字/图片历史与收藏、搜索，图片支持长按预览、保存相册与共享；新增区域与全屏截图；工具栏按钮可自定义排序/禁用，可调高度、文字大小、间距与背景颜色，并带实时预览；修复收起剪贴板切回键盘偶发空白。
  1.99：文字转语音 Fish 音色新增 wclite 反代理（语音设置里开启，Token 填网关 Token）；部分 Fish 音色上游不可用，换音色即可。
  1.98：QQ 打卡（含晚安卡/收集卡/心事罐）；晚安卡 20 点后自动补打，待补打本地记录，重启后仍会补打并通知；每日任务页新增刷新结果。
  1.96：新增每日任务（会员福利签到 / 会员成长值 / QQ 日签卡），结果汇总成一条消息发到自己的聊天。
