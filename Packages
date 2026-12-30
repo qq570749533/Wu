@@ -4465,11 +4465,11 @@ Maintainer: SINI
 Installed-Size: 295
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
-Size: 86174
-MD5sum: a0fea87bd377fd489385ed2670b2caf0
-SHA1: c81fda3595ab99376551694b2212c74623681933
-SHA256: c797e65439f7fecf8d9b4fc981538545ed3c7c41a1e95bc3d0954208ce7c61ac
-SHA512: 23f249bc5a5eddaf577bfa79b0ebcdba5e8ee9618eae5f9f9b5c8dc8b11f91297e1e14b683defda86ff7312646158ab67f1f4415da7fc31b15c8493ef3d15c7d
+Size: 95402
+MD5sum: 2c29e6a9524cbd08a53bf32d575ed4aa
+SHA1: 15e1ab06fa5201ceb730a8b4c686302968620a8c
+SHA256: 303babe619aff13377f483979f5aab942a7403ba16c74d9502ac701bbd9c9f4f
+SHA512: a782eaf32f2cf6b1fac059e52f2513618104bb2f5d3b24340a4bcf0fc387d78808408bd10953a97764a5e42dadf2709848ff07bd90d63b25d8a0ad5a66255dac
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Name: 图标动画
 Author: SINI
