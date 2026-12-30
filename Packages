@@ -3873,25 +3873,6 @@ Name: qqEncryption
 Author: Ning
 Icon: https://ningios.github.io/debs/icons/qqencryption.png
 
-Package: com.ning.simcontrol
-Architecture: iphoneos-arm64e
-Version: 1.0.4
-Priority: optional
-Section: Tweaks
-Maintainer: Ning
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
-Filename: debs/com.ning.simcontrol_1.0.4_iphoneos-arm64e.deb
-Size: 133808
-MD5sum: 813a0089a3fcd7334c583ca21cc680d7
-SHA1: a7b85218d09626ac269cc8afa3173b3af7bf142e
-SHA256: cb85d8b4aa7ed927f51ca8740b29513b348428d5e13d9daaf8e8216a914d09a1
-SHA512: 8d72ec68e4f6bb348e206df6581a522ae385b4eac0a00e9adac442ac15ef330ee751eabb23e71de5f957097f2f92b6f68370f7b2d3473c22925a8bbac0972352
-Description: 系统控制中心的本机SIM交换机。
-Name: SIM卡切换
-Author: Ning
-Icon: file:///var/jb/usr/share/icons/com.ning.simcontrol.png
-
 Package: com.noads.tweka
 Architecture: iphoneos-arm64e
 Version: 1.3.6
