@@ -5190,6 +5190,26 @@ Name: AppData
 Author: Fouad Raheb & SuSuDear
 Icon: https://repo.susubaby.cn/icons/AppData.png
 
+Package: com.switchdata
+Architecture: iphoneos-arm64e
+Version: 1.2-11
+Section: Tweaks
+Maintainer: 一个人的冬季
+Installed-Size: 212
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: netskao.cccellularrate, com.netskao.ccswitchdata
+Replaces: netskao.cccellularrate, com.netskao.ccswitchdata
+Filename: debs/com.switchdata_1.2-7_iphoneos-arm64e.deb
+Size: 27492
+MD5sum: 69dd2db08e1b4afda137ff230c725c9b
+SHA1: b8ce670989eeeee7fc4bbece444e5d92be6ef12d
+SHA256: 7ddc5d168adea580513bfcf9930f2cf339d305a8a99dd5ba82d556d9cae61d65
+SHA512: e79322f06f53928bf2a402b1afb08299a13e355fe13b85de37c68b2fb76a33675d861ef032e495d4bea57662c173a9e65c923400e230f645ec43e4a6cb63dcd1
+Description: 控制中心切换双卡流量 + 5G/4G 合并模块（重写版）
+Name: Sim数据切换
+Author: 一个人的冬季
+
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64e
 Version: 3.1.1
