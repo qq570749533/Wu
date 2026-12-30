@@ -6264,23 +6264,6 @@ Name: Reverie
 Author: Paisseon
 Icon: https://paisseon.github.io/icons/Reverie.png
 
-Package: local.minis.ios27flashlight
-Architecture: iphoneos-arm64e
-Version: 1.2.0
-Section: Tweaks
-Maintainer: Local Developer
-Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate
-Conflicts: com.wkk.glasssuitex
-Filename: debs/local.minis.ios27flashlight_1.2.0_iphoneos-arm64e_纯功能.deb
-Size: 1601560
-MD5sum: 9ac54480b543c74267d4a74ad99b736e
-SHA1: b4bb4997fd1766c2dfdfa8766c3930dc6226e93e
-SHA256: dbb262aefddd80d51afa887c0a5a20eadce3412d07f113a55a239c6d212ad25c
-SHA512: d579d362dc98f80c14e12b97805228c09216a83f8bd814ebf1065b59ba27972594bedcbc5003bbb4a18cff6d3a3694ba8ba7ea683f7be592fac54d9ff037aecf
-Description: 适用于隐根越狱的原生手电筒改版，支持iOS16至17；光束扩散硬件需iPhone14或15Pro系列。
-Name: iOS27手电筒
-Author: wkk
-
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64e
 Version: 9.3.78-2.0.1
