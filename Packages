@@ -6522,11 +6522,11 @@ Maintainer: 季伯腾
 Installed-Size: 2044
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/时间卡片-2.3.5-隐根.deb
-Size: 314484
-MD5sum: 3be950429037f47a46a4cc98318d4c36
-SHA1: 46101e0ea51e226aed350bc0da512446b8b7ff8d
-SHA256: b4e192a76bf274c62134e8ff82979f14d246553a8b508bf81e710797f183bf55
-SHA512: c651527504136cc166e326b0602d4545a55ad607fd70da7429983956ad9cd076cc3e26c8e4e8024510175baeb5602ad851156d6a24fea3f53ca95d9cd44398b7
+Size: 315580
+MD5sum: 16ca3ecb15bd13cfab175080d458edf3
+SHA1: fe2cdb18e2b21115fe6517a6f1bdd88924587137
+SHA256: a3a7feab91c144324204d704b4dc277bcbe1f36c03badb4b6a9a31abf773db78
+SHA512: 33bdf9e893af062655ce05fe10a42f1f315930472f40210a99ef6b11a84ca049ff01c8f62eb253a300806af43271a2da9e824e33eb2f60bf30fefd6e663a154f
 Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
  时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
  天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
