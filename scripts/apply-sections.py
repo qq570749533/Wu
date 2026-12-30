@@ -101,6 +101,9 @@ DEV_PRIORITY_IDS = {
     # 第三批截图
     'com.jaysuen.evocenter', 'com.evgeniy558.controlcenter18',
     'com.ning.ios27controlcenter',
+    # 仓库有源码补加
+    'com.developlab.animationspeed', 'com.wkk.photohide',
+    'org.coolstar.libhooker',
 }
 
 # 个别包关键词会误判的，明确指定
