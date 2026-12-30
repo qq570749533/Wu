@@ -5872,17 +5872,17 @@ Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: 应用增强
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 44034
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Installed-Size: 75783
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
 Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
-Size: 5739428
-MD5sum: 81988e256a498a568bcbbc79c5cc6e8e
-SHA1: 20813111575c5973a3aae39ebdd2b57047d21124
-SHA256: 4f6c0e5a19c1be5c20968ec7d99d406a4a51a3005cf9acf4014d9e498b06f708
-SHA512: 579f71b761b7fba2ee64909935a51384a2b6c9698c23d7a8d70a9476f6a537347eabee0ed77a0b89a7a90f441ca137431a66389087f261ba101b45278433190e
-Description: 运行需要更新iOS（最高iOS18）的AppStore应用程序。像往常一样从appStore获取应用程序。EncoreLite允许您的iPhone安装它，然后在手机上调整它，使其打开。这需要一点时间安装或更新，并在此之前打开应用程序。并非所有应用程序作品。
+Size: 9900124
+MD5sum: 0fb895adbf9b9c2ded6fded387bb8fc2
+SHA1: 4ac28ee32980b86f265b1b9ab0c243e63b9fc15c
+SHA256: 516972f23a945a16a2acae39004630cf7aa6de66c17d3872ff922eef81db70b9
+SHA512: 2cd0305f80871d32f10c05d3c1e73567c3766772b7a31efd9cc8200b0fd6b16ea72e0a6706422df343b223dc49d6feb438a9f66caae6cac407c5747b835a5cad
+Description: 运行需要更高iOS版本的应用最高支持iOS27照常从AppStore下载插件会让iPhone完成安装并在手机上适配打开每次安装或更新后需等待片刻提前打开会给出提示并非所有应用都能正常使用
 Name: Encore Lite
 Author: px86
 
