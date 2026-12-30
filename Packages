@@ -455,25 +455,6 @@ Description: 扩展原生「快捷指令」实现深度自动化；界面与动�
 Name: Powercuts 汉化补丁
 Author: 777qwq
 
-Package: cn.zqbb.3dtouch.inject.roothide
-Architecture: iphoneos-arm64e
-Version: 2.1
-Section: Tweaks
-Maintainer: zqbb
-Installed-Size: 168
-Depends: mobilesubstrate
-Conflicts: zp.3dtouchtounject
-Filename: debs/cn.zqbb.3dtouch.inject.roothide_2.1_iphoneos-arm64e.deb
-Size: 5676
-MD5sum: fac5dccba2d5eab0eb73ba3368a81f86
-SHA1: 939f2ec1eb0475fe80629abc6d5b819e426e79f2
-SHA256: 1600decaa0e6329c99e095db18405913162920f856b0cfe945b70841d3ea214b
-SHA512: 5b1567181306d5bdd487e6a5bffed0618f30f72b4ff3c01e845acde1677a60f3c766c9ffdb9b8c8dc52a4af482cda95558d451ef9ae8f6dc10949416f3543862
-Description: roothide白名单版 控制是否注入（也是操作plist文件，官方版不支持）
-Name: 白名单注入之长按图标 (RootHide)
-Author: zqbb
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.3dtouch.inject.roothide
-
 Package: cn.zqbb.disupdateapp
 Architecture: iphoneos-arm64e
 Version: 2.0.0-6
