@@ -3868,6 +3868,23 @@ Tag: role::developer
 Name: PatchLoader
 Author: roothide
 
+Package: com.safaridownloadclear
+Architecture: iphoneos-arm64e
+Version: 1.5
+Section: ★自研二改
+Maintainer: qq570749533
+Installed-Size: 96
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.safaridownloadclear_1.0_iphoneos-arm64e.deb
+Size: 7694
+MD5sum: 5f9b29ad533dcb32af08621a25e249e7
+SHA1: c242ce2a599551a1165b6f69a1481375206d2616
+SHA256: 88cd10c53945875e0948bd81a0c385fcf7cb345b8e84c009af88c8a0d726b3e3
+SHA512: b14ba2149ee20eecc9f3a9858aef259c728a7dac58add1f6a2676bf6149372e7b36e51ead02de0b294fb297d121f14cadd6c33e6619a507041d619174f8d12fd
+Description: Safari下载点清除删全部下载文件，左滑删除删对应文件
+Name: Safari下载清除
+Author: qq570749533
+
 Package: com.safarix.zh-hans
 Architecture: iphoneos-arm64e
 Version: 1.0-14
