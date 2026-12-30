@@ -20,19 +20,51 @@ DEPENDENCY_IDS = {
 }
 
 
-# 自用插件：本人仓库的包（按标识），或作者/维护者是本人
+# 自用插件：用户截图里已安装的 128 个包（按标识），未安装的不进自用
 SELF_IDS = {
-    'com.ning.ios27controlcenter', 'com.huayuarc.sneakycam', 'com.fan.ring',
-    'com.opa334.choicy', 'org.coolstar.libhooker',
-    'org.coolstar.libhooker-configurator', 'com.senrizh.cn',
-    'com.sini.menusleepinject', 'com.facedowntolock', 'com.sini.qpbatteryglass',
-    'com.tk.fiveglogo', 'com.wkk.photohide', 'com.azzou.rounderls',
-    'com.tk.sileodesccn', 'com.dvntm.oledkeyboards', 'com.local.kbdefault',
-    'com.notweakonce', 'com.mlgm.pulloverx', 'com.safarix.zh-hans',
-    'daniel.batman', 'com.nathan.internalstoragesettings', 'com.ccdatarate',
-    'com.wkk.dndmyrecording', 'com.iosdump.zone.longpress',
-    'com.sini.vitreuxpopupopaque', 'com.developlab.animationspeed',
-    'com.switchdata', 'com.autolockschedule', 'com.fouadraheb.appdata',
+    'com.icraze.alarmsearch', 'com.lenglengyu.ghallownetwork', 'com.opa334.altlist',
+    'com.developlab.animationspeed', 'com.zero.appstoread', 'com.fouadraheb.appdata',
+    'com.p2kdev.applock', 'com.crctdd.autocopyverify', 'com.tsangbaby.autoscroll',
+    'cn.llld.avphotos', 'awej', 'daniel.batman',
+    'com.a0.resumerecafterflip', 'com.opa334.ccsupport', 'ws.hbang.common',
+    'im.mjh.chatgptencorefix.roothide', 'com.clean.app', 'cn.dao.relaxin.cocoatop',
+    'com.evgeniy558.controlcenter18', 'com.icraze.darkpods', 'com.crctdd.disablecallpop',
+    'com.crctdd.disablecarrierpop', 'com.dynamicx.tweak', 'com.nan.enableccmutemodule',
+    'com.dvntm.fbos', 'com.mlgm.filzacrack', 'com.mlgm.filzapatch',
+    'com.tigisoftware.filza64bit', 'com.doimty.fixrepairsystempower', 'com.crctdd.fix-shellx',
+    'com.folder4', 'com.daodao.goodwifi', 'com.gtok.roothide',
+    'com.wkk.hideserialnumber', 'github.poqw312.icleanerpro', 'com.dao.infuseplus',
+    'com.iosdump.jumpselect', 'com.sini921.kayokolite', 'com.w3ltyyy.lead',
+    'oldabi', 'wiki.qaq.lenslock', 'com.mrgcgamer.libgcuniversal',
+    'org.coolstar.libhooker', 'com.opa334.libsandy', 'com.sini921.lockscreenhelper',
+    'com.wkk.magicsms', 'com.chargelimiter.mod', 'com.dao.neofreebird.bht',
+    'com.daodao.nocshare', 'com.brend0n.nopassafterrespringsafe', 'com.icraze.nosettingsads',
+    'com.roothide.patchloader', 'com.curtin.pkc', 'com.sini.powersettings',
+    'preferenceloader', 'com.doimty.promotion', 'com.sini921.pscamera',
+    'com.mlgm.pulloverx', 'com.crctdd.pyvideo', 'com.ning.qqencryption',
+    'local.qqallinone.control', 'com.sini921.quickpowerbutton', 'lilliana.reverie',
+    'cn.zqbb.inject.manager', 'com.roothide.patcher', 'rootless-compat',
+    'com.dao.ryukgram', 'com.safarix.zh-hans', 'com.0xkuj.safarix',
+    'com.sini.senri', 'com.senrizh.cn', 'com.dao.settingsrevamp',
+    'com.shepgoba.settingswidgets', 'com.iosdump.shellx', 'org.coolstar.sileo',
+    'com.wkk.ceshi', 'com.switchdata', 'com.huayuarc.sneakycam',
+    'com.spark.snowboard', 'cn.octoforce.squidextender', 'cn.octoforce.squidgesturepro',
+    'com.tsangbaby.stayput', 'com.tsangbaby.storeid', 'com.storeswitcher.appstore',
+    'com.sini.swipeselection', 'com.tsangbaby.tgglassoff', 'com.dengbai.tgassistant',
+    'com.sharehotspotvpn.tweak', 'com.huami.WCPulse', 'com.huayuarc.wifipro',
+    'com.dao.ytkace', 'com.wkk.zaire', 'com.lenglengyu.passbyccs',
+    'com.tencent.themebox', 'com.love.betterccbrightness', 'com.nathan.internalstoragesettings',
+    'com.unknown.notesreadonly', 'com.autolockschedule', 'com.25mao.leftpan',
+    'com.custom.pro.donk', 'aweme.x', 'com.sini.vitreux',
+    'com.xybp888.perfectdynamiclsland.roothide', 'com.ixdzs.bzhelper', 'com.custom.ctclient.donk',
+    'com.sini.qpbatteryglass', 'com.xybp888.callassist16.dopamine.roothide', 'com.kalert.tweak',
+    'fanqiefn.roothide', 'com.swing.tiktoknocreatbutton', 'com.local.kbdefault',
+    'com.wacljcr.suanji', 'com.crctdd.mobileslideshowhook', 'com.custom.mobilebusiness.donk',
+    'com.doimty.insulation', 'com.calclog.preview', 'com.facedowntolock',
+    'com.valo.reader.tweaks', 'com.82flex.removewidgetbg', 'com.fan.ring',
+    'com.sini.vitreuxpopupopaque', 'com.hang.keyboardeffects', 'com.notweakonce',
+    'com.icraze.keepmyjb', 'com.wkk.photohide', 'com.squidforce.hidenotificationbadges',
+    'com.llld.bfb', 'com.HBWechatHelper.ailun',
 }
 
 # 个别包关键词会误判的，明确指定
@@ -68,8 +100,7 @@ def has(text, *words):
 def classify(pkg, name, desc, section, author='', maintainer=''):
     t = (name + ' ' + pkg + ' ' + desc).lower()
     n = name.lower()
-    if pkg in SELF_IDS or '一个人的冬季' in author or '一个人的冬季' in maintainer \
-            or 'qq570749533' in author or 'qq570749533' in maintainer:
+    if pkg in SELF_IDS:
         return '自用插件'
 
     if pkg in OVERRIDES:
