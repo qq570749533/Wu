@@ -4092,21 +4092,23 @@ Author: Nightwind
 Package: com.sini.quickpowerbutton
 Architecture: iphoneos-arm64e
 Version: 0.0.1-40
-Section: 锁屏桌面
+Section: 美化动画
 Maintainer: SINI
-Installed-Size: 600
-Depends: mobilesubstrate (>= 0.9.5000)
+Installed-Size: 536
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.sini.qpbatteryglass, com.sini.vitpopupglass, com.sini921.quickpowerbutton, com.sini.liquidglassmerge
+Replaces: com.sini.qpbatteryglass, com.sini.vitpopupglass, com.sini921.quickpowerbutton, com.sini.liquidglassmerge
 Filename: debs/com.sini.quickpowerbutton_0.0.1-40_iphoneos-arm64e.deb
-Size: 82688
-MD5sum: c335c4f0df9a6fcbae28913b63f0f785
-SHA1: 47e60afa6aff258980d0329c0b0015db2df9a5c2
-SHA256: 23e804b93e16a8a4ec94a6c567946cc500837a7941ecdb45eaaf67c66ab6c99f
-SHA512: 60ea9ec2bd596088b5c955d4e1bb57d8661eb280057e8bd241a799deffe0e9775202ef02576cca545037aacf39156a37f34f6a23faf4c0fa7fac257e1ec1e760
-Description: 在锁屏界面手电筒与相机中间添加一个快捷按钮，点击后弹出电源选项；动作按钮文字改为黑色，关闭弹窗保留橙色，黑色字体
+Size: 83452
+MD5sum: 2c2b0d46152f6f41ac8aa25a65ead3b2
+SHA1: 682a882462d35f7d857511ccc8317903299ce061
+SHA256: 92a7143500134111cde36e9c36ae13ba25c62b9c0c827ebae57d8bde24a7af02
+SHA512: 20453b5ada87033c76242f534356e1dc9f45fd857196746c5b734b95f5def5c8ecf385296c880e6358382397d685adf4218ef9ab0193d1ea9dac689ab8a04437
+Description: 电源弹窗液态玻璃
 Name: QuickPowerButton(roothide)
+Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickpowerbutton.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickpowerbutton/js.json
-Author: SINI
 
 Package: com.sini.recorder-bubble
 Architecture: iphoneos-arm64e
