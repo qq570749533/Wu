@@ -5,12 +5,12 @@ Version: 1.1
 Codename: ios
 Architectures: iphoneos-arm64e
 Components: main
-Date: Wed, 30 Dec 2026 13:42:38 UTC
+Date: Wed, 30 Dec 2026 13:44:42 UTC
 Description: qq570749533 的越狱软件源（iphoneos-arm64e）
 Support: https://qq570749533.github.io/Wu/
 MD5Sum:
- 64a4f3b052d430f5e0e159023183a0f3  298586 Packages
- cd6be7d9973a95555faf68c1bd158718  120330 Packages.gz
+ 0e93bea6dbebddb1ff0b91fe74f10a27  298586 Packages
+ 4696db7be45337dc6513b014796fbea4  120330 Packages.gz
 SHA256:
- a73bf7b444fa3abeb2e38fa8e95cf92fbe25f1b6b8ebde17882df8bf215eaa3c  298586 Packages
- 40395c9b4efec17b71a809681d9abe2c4de457364d4104d78f7a49cc1e97f7cf  120330 Packages.gz
+ 54b91e5c0f2671fe878475d43bf19db3766e3ea3d27e6cdb7f274cc3baec628d  298586 Packages
+ d46410e1a20061ccb4fd05985aef6879caa47f6e7ed98313d406d239b2ead11c  120330 Packages.gz
