@@ -2627,18 +2627,18 @@ Icon: https://s1.imagehub.cc/images/2026/01/17/9209c2f3055f3d518df1df10d0fee36e.
 
 Package: com.fouadraheb.appdata
 Architecture: iphoneos-arm64e
-Version: 1.8.14
+Version: 1.8.16
 Section: Tweaks
 Maintainer: iosdump
 Installed-Size: 323
 Depends: firmware (>= 11.0), mobilesubstrate
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.iosdump.appdata
 Filename: debs/com.fouadraheb.appdata_1.5.0-1_iphoneos-arm64e.deb
-Size: 81900
-MD5sum: f2214cc4ab36277ed2de1dd4301d0993
-SHA1: bf683e8d0361781b5d460d6f7b95690c77f3d725
-SHA256: 7ea56cfd0b7621a1ff7260fa82be16779bbd4d286478d54cc388a3db1e7bab5f
-SHA512: d0d7db3e22526bf8cf6f166317788defaf31fdc8c9b32c647d800d362dc9e2a60530e441d629dbecbd52034a9fd76ba48f6ad9b3663e44cf104feb6121f0fe52
+Size: 83140
+MD5sum: 2a1dda3277d5f47a2fc9926f5aadbe9a
+SHA1: c1c69d6c4011c5cf93827d6f683a26cecdbbed5f
+SHA256: 42b307838475cc9bda98a51bcab7e7c74715c7fde2f08a614b0f324416155f56
+SHA512: 384fc087272b1ad78f857c50dcc672406c83c48d056cb30df6f4947fbf443c3738b7230f24f848169fb696bd1c365bbea0d1ccbae0da7a467048a079a7a2cdbd
 Description: 从主屏幕查看和管理应用数据
 Name: AppData
 Author: Fouad Raheb
