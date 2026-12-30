@@ -5945,24 +5945,6 @@ Name: 神奇的交互动画
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.tbhook
-Architecture: iphoneos-arm64e
-Version: 1.0-1
-Section: 美化
-Maintainer: wkk
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wkk.tbhook_1.0-1_iphoneos-arm64e.deb
-Size: 13910
-MD5sum: 9567539d876c1a8afd2cdda5b1f1ecce
-SHA1: 5726ffafc22b9150e4cfc91a936dee888bfb229b
-SHA256: f1fea6106a16098e6061f0a6af4ec59eae822573efcce6cc53d68280fa2f63f2
-SHA512: 47d226f20a6c20bfdb5ec9fc90d9cd4f75d63cc90fc62d804d84492409c98966d540a0a8e0b66173a211d8bda9cf7e3bba8c942b9ae6cb8da531976a3ca3e372
-Description: Sileo悬浮底栏
-Name: sileo悬浮底栏
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-
 Package: com.wkk.wxkeyhook
 Architecture: iphoneos-arm64e
 Version: 1.0-1
