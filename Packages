@@ -5637,24 +5637,6 @@ Name: HideSerialNumber
 Author: ichitaso <qiaozhani000@163.com>
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.ios26kbhook
-Architecture: iphoneos-arm64e
-Version: 1.0-2
-Section: Tweaks
-Maintainer: wkk
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wkk.ios26kbhook_1.0-2_iphoneos-arm64e.deb
-Size: 8208
-MD5sum: 918b27e094ab2169f8c080fb87b76d51
-SHA1: a7d7d7ba154a4020f28e3cb8f155c2a4a9ea7d59
-SHA256: 9c12ef7c21b91f21c484b4a0b77e14274fd2943dc28480ee7c7be4c4dc51dbe0
-SHA512: 55444658bff1443e5df74ea0f6c146e172193d102432e4a11d3998809f7f99c01dd0665f3cc499da28ede8760546fe083b8ff52ba5fc0644f4785f20eef34d9e
-Description: 解决26/9键布局问题，不要和源里的系统键盘圆角同时安装。
-Name: 仿IOS26键盘圆角
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-
 Package: com.wkk.kb2hook
 Architecture: iphoneos-arm64e
 Version: 1.0-1
