@@ -19,7 +19,7 @@ Author: crctdd
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64e
 Version: 3.1-1
-Section: 自用插件
+Section: 自研二改
 Maintainer: evgeniy558
 Installed-Size: 2380
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
@@ -55,7 +55,7 @@ Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
 Package: com.jaysuen.evocenter
 Architecture: iphoneos-arm64e
 Version: 4.2.0-beta.1
-Section: 控制中心
+Section: 自研二改
 Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
 Installed-Size: 2748
 Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
