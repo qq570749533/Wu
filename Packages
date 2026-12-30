@@ -4372,11 +4372,11 @@ Maintainer: SINI
 Installed-Size: 732
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
 Filename: debs/com.sini921.lockscreenhelper_0.0.1-21_去设置页固化默认.deb
-Size: 38306
-MD5sum: 3f32a6b9040b669b8c7294c14d82fe04
-SHA1: 361fb5e6f9e3e82e1a0110ca7f11b28339fa3233
-SHA256: afe7ee3291b184f3b0ffe30b5e5b4850cc6c6a378d580ae8f13a0b578a12990a
-SHA512: 0ed7ea9b4ddd715da50ad9ef0238c78c0115f13c287a25007843cc83bec6bb1a37fddb7baff349f812d9d378b50a27462cf94589ffdfe06f9f0a195e1e00bcca
+Size: 38340
+MD5sum: 46bb5663ac0c37cf9dde90e07835c659
+SHA1: 01585ce7f1420a674a2b69d51524350f93d0cbf1
+SHA256: a1d0a8c3b019fa3ecf4b19f92a5c0163d3dcdff682874378ba1d900aefdf0d8c
+SHA512: b65e7e73359e0ddab4f1c073e5934961d9d97ef8cb929b5e47e265a06f5917411e3ba05e5a91ee1f552e558b0582cd055365ce2a7bc61dd224a30acb82d903db
 Description: 锁屏界面相关的简单优化
 Name: LockScreenHelper(roothide)
 Author: SINI
