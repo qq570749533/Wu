@@ -1912,25 +1912,6 @@ Description: 全面的系统性能和电池优化调整
 Name: PerformanceTweak
 Author: Cylex <xuanhua880@gmail.com>
 
-Package: com.dao.3dbadgeclear
-Architecture: iphoneos-arm64e
-Version: 1.7.0.1
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 196
-Depends: firmware (>= 13.0), mobilesubstrate
-Conflicts: com.isklikas.3dbadgeclear, com.twickd.john-sklikas.3dbadgeclear
-Filename: debs/com.dao.3dbadgeclear_1.7.0.1_iphoneos-arm64e.deb
-Size: 23100
-MD5sum: d2210f9617ffc233b8081917ebc01bfd
-SHA1: 5c4442a2ca5a23d7bd0713bbb5a7709aa92ea738
-SHA256: fda93b83bfd38b80158731f12c655c13acd3a25fb08571202207f2870fbe7c53
-SHA512: fc63f240fb0f93fb35dbabefd5c6f19daf3a56c90e4b278cad19303051504cb377abafa5a6b51162e343b6d1fa0421931fb922388d1064f746597eec438d4e00
-Description: 长按/3DTouch「应用/文件夹」图标，即可通过“清理角标”一键清除所有通知角标。
-Name: 3DBadgeClear(RootHide)
-Author: isklikas
-SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/3dbadgeclear/js.json
-
 Package: com.dao.axon
 Architecture: iphoneos-arm64e
 Version: 2.6
