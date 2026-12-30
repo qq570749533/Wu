@@ -1543,13 +1543,13 @@ Maintainer: crctdd
 Installed-Size: 1328
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
 Filename: debs/com.crctdd.stayalivelite_0.4.3_iphoneos-arm64e.deb
-Size: 530552
-MD5sum: 132c86b921cae5eb9b3e6646490c8d1c
-SHA1: f365380e6098af774c09574b79918303e54cd806
-SHA256: 6ced1c193a37accffc304b71709e652e4614a3abe0a193ab7f0c27f74b9ff890
-SHA512: 6562e5d4c50f435a0c195042a9abfb1b83b7ad5252a7d3f59c1e39ffa3d20bcace6a47e3be44e0a7b6091a8ca048a4a39cc6c4b0c0a73abf1f20f34b48c3291c
+Size: 410192
+MD5sum: f01fcda63acc72412969d186deaadc15
+SHA1: ccabc8e741ecb65331f48151463749f605ccbd34
+SHA256: cccafc995abfe4cbcecf2faf48e0481c0e1dd74e7eed50a66b948f5ebd18d407
+SHA512: 6daf8fc8063cfb06c3107a1e5cfd2a2dacc48e97eb3ea1ce94e85a65c3a8e2666de775274073bab5e2b0010afe432b4dbd670bd1329ff0abc13a10ac433abdbd
 Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
-Name: StayAlive Lite
+Name: 后台守护
 Author: crctdd
 
 Package: com.curtin.pkc
