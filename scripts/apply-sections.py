@@ -137,12 +137,12 @@ def classify(pkg, name, desc, section, author='', maintainer=''):
     t = (name + ' ' + pkg + ' ' + desc).lower()
     n = name.lower()
     if pkg in DEV_PRIORITY_IDS:
-        return '自研二改'
+        return '★自研二改'
     if pkg in SELF_IDS:
-        return '自用插件'
+        return '★自用插件'
     if pkg in DEV_IDS or '一个人的冬季' in author or '一个人的冬季' in maintainer \
             or 'qq570749533' in author or 'qq570749533' in maintainer:
-        return '自研二改'
+        return '★自研二改'
 
     if pkg in OVERRIDES:
         return OVERRIDES[pkg]
