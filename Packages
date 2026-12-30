@@ -778,23 +778,6 @@ dev: HuangBai
 Sponsor: Mao
 Name: 黄白助手(微信娱乐插件)
 
-Package: com.SuperNetwork
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-Section: 系统增强
-Maintainer: Dragonmichael69 <(null)>
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/com.SuperNetwork_0.0.1_iphoneos-arm64e.deb
-Size: 2594
-MD5sum: d34c2b24ee7bacc6fec604d3c3033985
-SHA1: 920fcea8c56865f46bd4a8185cdc16c3e8a728be
-SHA256: c5acc356b06a0edf13171beddc956e37696614bb33b71cd5e5452ab3c2e5573f
-SHA512: 77e682d15d668f48539f73c7e0aad62d282fc797e78c2c80227b6ff709c5658f7e3aa202b9f89f50e22c539c28c9e810b254690316ee1f1d43ea243750f81c5a
-Description: 优化网络框架，提高网络速度。像在Windows上一样禁用Nagle算法，网络使用和优先级平衡。可以改善流媒体，提升下载速度。
-Name: SuperNetwork
-Author: Dragonmichael69
-
 Package: com.a0.resumerecafterflip
 Architecture: iphoneos-arm64e
 Version: 0.8.0
