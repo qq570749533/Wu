@@ -82,6 +82,24 @@ DEV_IDS = {
     'com.switchdata', 'com.autolockschedule', 'com.fouadraheb.appdata',
 }
 
+# 自研二改优先：用户两批截图指定的包，已安装也归自研二改，不进自用插件
+DEV_PRIORITY_IDS = {
+    # 第一批截图
+    'com.notweakonce', 'com.fan.ring', 'com.sini.vitreuxpopupopaque',
+    'com.doimty.insulation', 'com.calclog.preview', 'com.facedowntolock',
+    'com.valo.reader.tweaks', 'com.local.kbdefault', 'com.kalert.tweak',
+    'com.sini.qpbatteryglass', 'com.sini.vitreux', 'com.autolockschedule',
+    'com.nathan.internalstoragesettings', 'com.switchdata',
+    'com.huayuarc.sneakycam', 'com.spark.snowboard',
+    # 第二批截图
+    'com.clean.app', 'cn.dao.relaxin.cocoatop', 'com.safarix.zh-hans',
+    'com.0xkuj.safarix', 'com.sini.senri', 'com.senrizh.cn',
+    'com.dao.settingsrevamp', 'com.shepgoba.settingswidgets',
+    'com.fouadraheb.appdata', 'com.p2kdev.applock', 'daniel.batman',
+    'com.mlgm.pulloverx', 'com.wkk.hideserialnumber', 'com.dynamicx.tweak',
+    'com.sini921.kayokolite', 'com.sini921.lockscreenhelper',
+}
+
 # 个别包关键词会误判的，明确指定
 OVERRIDES = {
     'cn.zqbb.hello.mnt': '越狱依赖',
@@ -115,6 +133,8 @@ def has(text, *words):
 def classify(pkg, name, desc, section, author='', maintainer=''):
     t = (name + ' ' + pkg + ' ' + desc).lower()
     n = name.lower()
+    if pkg in DEV_PRIORITY_IDS:
+        return '自研二改'
     if pkg in SELF_IDS:
         return '自用插件'
     if pkg in DEV_IDS or '一个人的冬季' in author or '一个人的冬季' in maintainer \
