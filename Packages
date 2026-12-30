@@ -79,23 +79,6 @@ Icon: https://eleveny123.github.io/site/events/gta6-2026/evocenter-icon-192.png
 Depiction: https://eleveny123.github.io/evocenter.html
 SileoDepiction: https://eleveny123.github.io/EvoCenter/native.json?v=4.2.0-beta.1&r=beta42-20261117
 
-Package: com.roothide.lockdown
-Architecture: iphoneos-arm64e
-Version: 2.0
-Section: Tweaks
-Maintainer: roothide
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/Lockdown-Roothide-2.0-iphoneos-arm64e.deb
-Size: 5412
-MD5sum: 7a947eb00eeb7522ddf166627ac63fc8
-SHA1: 4ab8a00cc2e11a8e4f35858ea0f910b79a5f97ec
-SHA256: 2aeb212e6ac09e14c269126966442031903074de5d7e55c6f37e21d2d084151b
-SHA512: 90e612ab37235165a13923d26e40bf10f031092aa03d1f39701b3de2450691410c96e623c5f748c2ea164d63b291d6df2c664f913fab7f5e954bdcbd9982f55c
-Description: 让你的设备免受DarkSword/Coruna漏洞攻击。WebContent流程的JSC安全强化。配置JavaScriptCore选项，以消除漏洞原语（addrof/fakeobj、JIT类型混淆、GC UAF）。默认启用！
-Name: Lockdown-Roothide
-Author: roothide
-
 Package: com.sini.menusleepinject
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -757,24 +740,6 @@ SHA512: 01f49eeee7de4b680be2721420f1fd140992a14f209c37c361b3d36b8b8e338b44732c6b
 Description: 删除主屏幕上小部件的背景。
 Name: 透明小组件
 Author: Lessica <82flex@gmail.com>
-
-Package: com.82flex.touchvis2
-Architecture: iphoneos-arm64e
-Version: 4.2
-Section: Tweaks
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 344
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.82flex.touchvis2_4.2_iphoneos-arm64e.deb
-Size: 98724
-MD5sum: 266de6960bd631a98c1206b4185c7f89
-SHA1: 9865fef2e8a30ad79f273dd05a6e01fcdb0881cd
-SHA256: 007e6c602bbfdab690b8a22b13376e3ec06ceaf5be61123f5436af80fbc35c6c
-SHA512: 700d30828cd0a88c88b0f52694d35f3887a2976a8ccf4bd856d056a1afa2dfc1dce8b7e6f498191cda485ecab063a2497fa7509a56c1eaf2d2b575f7150df269
-Description: 根据 82flex 开源 Touch-Viz 二改，精简为无设置项默认鼠标素材（默认录屏时启用）
-Name: Touch-Viz
-Author: Lessica <82flex@gmail.com>
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.82flex.unseen
 Architecture: iphoneos-arm64e
@@ -1841,25 +1806,6 @@ Name: LiqLite(RootHide)
 Author: daodao
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/liqlite/js.json
 
-Package: com.dao.milkywayreborn
-Architecture: iphoneos-arm64e
-Version: 1.4
-Section: 嗨-系统
-Maintainer: MilkyWay Reborn
-Installed-Size: 308
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.milkyway.reborn
-Filename: debs/com.dao.milkywayreborn_1.4_iphoneos-arm64e.deb
-Size: 49220
-MD5sum: 3150bd7695a04d8b89a457ae2233031d
-SHA1: b743949e88ce39d8c630c0876124348d8a0fef77
-SHA256: 5f6bce55853466ff8f1cafe044746ed2c51168d17f4d4213fc8ded8ed4e9fc35
-SHA512: d57dc5e5331c9569bb556fd36228959b77b6688559e48bfc53ad93b5327dfd217d0db908829c1db1600b4b3eb590355ac764d03c010a15765388cac2678175a6
-Description: 窗口化分屏，长按APP图标菜单—>窗口分屏；或者后台界面，按住程序卡片1.5秒，即可将此程序分屏；点击红按钮—>关闭窗口(长按彻底杀死)、黄按钮—>最小化(长按胶囊彻底杀死)、绿按钮—>最大化。
-Name: MilkyWayReborn(RootHide)
-Author: MilkyWay Reborn
-SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/milkyway/js.json
-
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
 Version: 7.5.0.1
@@ -1915,24 +1861,6 @@ Description: 自由的休眠设备来节省电量。
 Name: Reverie 中文版(RootHide)
 Author: Paisseon
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/reverie/js.json
-
-Package: com.dao.rode
-Architecture: iphoneos-arm64e
-Version: 1.0
-Section: 嗨-工具
-Maintainer: rootfs & daodao
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: fr.rootfs.rode
-Filename: debs/com.dao.rode_1.0_iphoneos-arm64e.deb
-Size: 4476
-MD5sum: d6478352eced9d1c04626fd8c774d50c
-SHA1: 8881107426cee39ec848550c20d8554c2808ab42
-SHA256: 930600bb7f662629d37e52184ebf64f1a69ac4776cea3c31870a141536701be2
-SHA512: f65d0f8041473f70925a78a6fa208b56db9b8d085bcdc94157b3f25ee42932a6d59624252402ae25f494046e374864d9486db270bfac9159346f6d45f138f904
-Description: 打乱锁屏的密码盘，每次数字位置随机，无设置项。
-Name: Rode(RootHide)
-Author: rootfs
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64e
@@ -4027,27 +3955,6 @@ Description: 将美观的小部件带到设置的首页！
 Name: SettingsWidgets
 Author: shepgoba
 
-Package: com.shtm.neowave16
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Section: Tweaks
-Maintainer: SHTM
-Installed-Size: 8756
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.shtm.neowave16_1.0.0_iphoneos-arm64e.deb
-Size: 45508
-MD5sum: 3402d80186866d42af14116171e43633
-SHA1: df066bb026fc7521b3065ca80fe788072d7bba92
-SHA256: a5bc93dc3bab929b8168e506e2ec526774ec4a9f36e56ccb1192cf69834ecc17
-SHA512: eef3913d1d1ad052c3f1672bba07ccfc877989ddc89f27e6c3f337269f0244ea85844b428d7713b2e7568b81cf07f0a7fe53065965b6eb88213c759c45f75d85
-Description: Siri唤醒显示色彩渐变边缘动画
-Name: NeoWave16
-Author: SHTM
-Icon: https://orig.shtm.best/descriptions/com.shtm.neowave16/NeoWave16.png
-Depiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
-SileoDepiction: https://orig.shtm.best/descriptions/com.shtm.neowave16/sileo.json
-
 Package: com.simon.ccmusic
 Architecture: iphoneos-arm64e
 Version: 2.4
@@ -4578,25 +4485,6 @@ Name: 图标动画
 Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
-
-Package: com.sini921.smoothinstall
-Architecture: iphoneos-arm64e
-Version: 0.0.1-1
-Section: 越狱插件
-Maintainer: SINI
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.sini921.smoothinstall_0.0.1-1_iphoneos-arm64e.deb
-Size: 5584
-MD5sum: 7826538e46c6c871d1df73adc42b8d78
-SHA1: 5a74d9170bf201c380e02a1a1bf7cd1df31a1e11
-SHA256: 7ac676ae00228a7fbd313f43b2ca36bef00da4453580115a9ff324642eb65664
-SHA512: d2df015dec8552bb5469ca5b814ae100e2b16ff11c1edc945e6c4af52352422748f3be78f0ca5d139c7fe131044747093216e2db133695a65fd1437c12f022e6
-Description: 简化roothide越狱安装rootless插件时的流程
-Name: SmoothInstall(roothide)
-Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/smoothinstall.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/smoothinstall/js.json
 
 Package: com.sini921.zoomanimation
 Architecture: iphoneos-arm64e
