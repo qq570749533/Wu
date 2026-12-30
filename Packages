@@ -1013,17 +1013,17 @@ Author: Custom
 
 Package: com.autolockschedule
 Architecture: iphoneos-arm64e
-Version: 1.0.14
+Version: 1.0.23
 Section: Tweaks
 Maintainer: qq570749533
-Installed-Size: 248
+Installed-Size: 256
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.autolockschedule_1.0.0_iphoneos-arm64e.deb
-Size: 42306
-MD5sum: 76a12013f0d6ac227e3d0ff766eb7d33
-SHA1: 3e2fa82035ee577ca43bf26d523f1ccc2cd28f30
-SHA256: d887a4c4e35e6589844ed0006e7d9b0806177b4ab55f2633d15f7dbbd11b8490
-SHA512: e8c05ea194711d5679f668dfd34fb8c2e2a1815b04b75769d2892fa2e0d4c3218869fb58aaa0ac2d333743d7e5df7f915aaab588a49bd95b4a737a5519b2c528
+Size: 48218
+MD5sum: dc054c199ed42fdd98579e8498b422b1
+SHA1: 574a3f5634df196d78a907695a3e2111cc879546
+SHA256: d59e88484b0ae9880b2146448346be91a695f89a0ad3b5b0742b8c3a74574c35
+SHA512: b25c6fd6f40e3fab34e0df5d9a3c7d3df24aa5f81ae672f31d117b6c5d69cd410a487c9cf5d1d84520304fdeec221c4f4b9d112f3e61c3068e9c0095ed93f541
 Description: 按时段自动切换自动锁定时间，设置页可配
 Name: 定时自动锁定
 Author: qq570749533
