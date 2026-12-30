@@ -3536,17 +3536,17 @@ Name: 长按无插件启动
 
 Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
-Version: 2.0.1
+Version: 2.1
 Section: 工具应用
 Maintainer: Ntonia
 Installed-Size: 2760
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Filename: debs/com.ntonia.scrollshotcc_1.1.4_iphoneos-arm64e.deb
-Size: 1653646
-MD5sum: ffe1ea047e20303acf642768bed1c5c7
-SHA1: 474b6f1bcccc37b30ad2318540f4941350bceec6
-SHA256: 2e1aee0d50ca36d07ebf3803860c3ebf0914148ba101479bfd900c52a20128f9
-SHA512: 2e7d890aac481f6fd9e17711b64efe198134e353e6d3f760648bc7f716203fe1c3ad14b4fe98e42c899d84de8df05df9a6220e695d0e1b61a1bf26a8dcfebba7
+Size: 745064
+MD5sum: 141513cd8c9b88a979131bb5b50eb041
+SHA1: eae642a1892aaa27b00e9383bb895c76a6428fa7
+SHA256: 7a4c44d9405e15ca07eb5913d068e7e538732f7badf0b104fe5670e37e6943a5
+SHA512: 76e18eead8ab7104ec18c48c26106da216fcfdddd5134068bab007ee4a76107088b5a5692ca16d8b965c93c5f8cc8c59efceb7599c89faa94ac9511a93500327
 Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
 Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
