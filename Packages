@@ -4066,11 +4066,11 @@ Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Conflicts: com.sini.qpbatteryglass, com.sini.vitpopupglass, com.sini921.quickpowerbutton, com.sini.liquidglassmerge
 Replaces: com.sini.qpbatteryglass, com.sini.vitpopupglass, com.sini921.quickpowerbutton, com.sini.liquidglassmerge
 Filename: debs/com.sini.quickpowerbutton_0.0.1-40_iphoneos-arm64e.deb
-Size: 83452
-MD5sum: 2c2b0d46152f6f41ac8aa25a65ead3b2
-SHA1: 682a882462d35f7d857511ccc8317903299ce061
-SHA256: 92a7143500134111cde36e9c36ae13ba25c62b9c0c827ebae57d8bde24a7af02
-SHA512: 20453b5ada87033c76242f534356e1dc9f45fd857196746c5b734b95f5def5c8ecf385296c880e6358382397d685adf4218ef9ab0193d1ea9dac689ab8a04437
+Size: 84752
+MD5sum: 4c8d6efbc421ef057f1418aaabcc94c9
+SHA1: d209a96e255402b0aef233c4e7cae3f046c6fedf
+SHA256: 6ce83144c5726cb7632e1987728fae5b4b532df31eda207ce90a02640c39e9f3
+SHA512: 8c0df7c76f708951b4bd828899fd37b91fc1c798e28e31fe9a21a08931565ddda94877147c11bb162f371c0f65b922f17891dcab1d352b8267bd469078c3b6c2
 Description: 电源弹窗液态玻璃
 Name: QuickPowerButton(roothide)
 Author: SINI
