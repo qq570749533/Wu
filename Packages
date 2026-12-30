@@ -19,7 +19,7 @@ Author: crctdd
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64e
 Version: 3.1-1
-Section: 控制中心
+Section: 自用插件
 Maintainer: evgeniy558
 Installed-Size: 2380
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
@@ -82,7 +82,7 @@ SileoDepiction: https://eleveny123.github.io/EvoCenter/native.json?v=4.2.0-beta.
 Package: com.sini.menusleepinject
 Architecture: iphoneos-arm64e
 Version: 1.0.1
-Section: 自用插件
+Section: 系统增强
 Maintainer: 一个人的冬季
 Installed-Size: 96
 Pre-Depends: rootless-compat (>= 0.9)
@@ -171,7 +171,7 @@ Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
 Package: com.tk.sileodesccn
 Architecture: iphoneos-arm64e
 Version: 1.1-3
-Section: 自用插件
+Section: 汉化翻译
 Maintainer: 一个人的冬季
 Installed-Size: 96
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -188,7 +188,7 @@ Author: 一个人的冬季
 Package: com.sini.vitpopupglass
 Architecture: iphoneos-arm64e
 Version: 0.0.21
-Section: 自用插件
+Section: 美化动画
 Maintainer: 一个人的冬季
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Filename: debs/VitreuxPopupGlass16_0.0.8.deb
@@ -245,7 +245,7 @@ Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
 Package: awej
 Architecture: iphoneos-arm64e
 Version: 1.2.0
-Section: 抖音插件
+Section: 自用插件
 Maintainer: siwenjiajia
 Installed-Size: 360
 Pre-Depends: rootless-compat(>= 0.9)
@@ -264,7 +264,7 @@ Author: siwenjiajia
 Package: aweme.x
 Architecture: iphoneos-arm64e
 Version: 2.6.2
-Section: 抖音插件
+Section: 自用插件
 Maintainer: 𝙓
 Installed-Size: 11908
 Pre-Depends: rootless-compat (>= 0.9)
@@ -298,7 +298,7 @@ Name: CCVPN
 Package: cn.dao.relaxin.cocoatop
 Architecture: iphoneos-arm64e
 Version: 2.3.3.1
-Section: 工具应用
+Section: 自用插件
 Maintainer: SXX, Domo
 Installed-Size: 936
 Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject, cn.zqbb.cocoatop64.relaxin
@@ -316,7 +316,7 @@ Author: Domo, SXX
 Package: cn.llld.avphotos
 Architecture: iphoneos-arm64e
 Version: 1.0.1
-Section: 相机相册
+Section: 自用插件
 Maintainer: 来了老弟
 Depends: firmware (>=14.0), mobilesubstrate
 Filename: debs/cn.llld.avphotos_1.0.1_iphoneos-arm64e.deb
@@ -333,7 +333,7 @@ Icon: https://huayuarc.github.io/icon/avphotos.jpg
 Package: com.wkk.dndmyrecording
 Architecture: iphoneos-arm64e
 Version: 1.3.10
-Section: 自用插件
+Section: 系统增强
 Maintainer: gilshahar7, 0xkuj
 Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/cn.llld.dndmyrecording_1.2.1_iphoneos-arm64e.deb
@@ -367,7 +367,7 @@ Author: 来了老弟
 Package: cn.octoforce.squidextender
 Architecture: iphoneos-arm64e
 Version: 3.7.4K
-Section: 键盘输入
+Section: 自用插件
 Maintainer: SquidForce, Backup
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
@@ -386,7 +386,7 @@ icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 Package: cn.octoforce.squidgesturepro
 Architecture: iphoneos-arm64e
 Version: 2.7.6K-1
-Section: 系统增强
+Section: 自用插件
 Maintainer: SquidForce, Backup
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
@@ -612,7 +612,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
 Package: cn.zqbb.inject.manager
 Architecture: iphoneos-arm64e
 Version: 3.3.0-1
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: zqbb
 Installed-Size: 928
 Depends: firmware (>= 15.0)
@@ -670,7 +670,7 @@ SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
 Package: com.0xkuj.safarix
 Architecture: iphoneos-arm64e
 Version: 1.9.9.1
-Section: 应用增强
+Section: 自用插件
 Maintainer: 0xkuj
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
@@ -687,7 +687,7 @@ Author: 0xkuj
 Package: com.25mao.leftpan
 Architecture: iphoneos-arm64e
 Version: 2.0-2
-Section: 系统增强
+Section: 自用插件
 Maintainer: admin@25mao.com
 Installed-Size: 376
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -728,7 +728,7 @@ Depiction:
 Package: com.82flex.removewidgetbg
 Architecture: iphoneos-arm64e
 Version: 2.1.2
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: Lessica <82flex@gmail.com>
 Installed-Size: 404
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -762,7 +762,7 @@ Author: 82flex
 Package: com.HBWechatHelper.ailun
 Architecture: iphoneos-arm64e
 Version: 2.2.2
-Section: 微信插件
+Section: 自用插件
 Maintainer: HuangBai <QQ:1343309363@qq.com>
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 7.0), mobilesubstrate
@@ -798,7 +798,7 @@ Author: Dragonmichael69
 Package: com.a0.resumerecafterflip
 Architecture: iphoneos-arm64e
 Version: 0.8.0
-Section: 相机相册
+Section: 自用插件
 Maintainer: 王
 Installed-Size: 204
 Provides: com.local.resumerecafterflip
@@ -893,7 +893,7 @@ Author: qq570749533
 Package: com.azzou.rounderls
 Architecture: iphoneos-arm64e
 Version: 1.5.9
-Section: 自用插件
+Section: 锁屏桌面
 Maintainer: Azzou
 Installed-Size: 92
 Depends: mobilesubstrate, firmware (>= 13)
@@ -984,7 +984,7 @@ Author: original
 Package: com.brend0n.nopassafterrespringsafe
 Architecture: iphoneos-arm64e
 Version: 0.0.3
-Section: 系统增强
+Section: 自用插件
 Maintainer: Brend0n <brendonjkding@126.com>
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -1070,7 +1070,7 @@ Package: com.chargelimiter.mod
 Architecture: iphoneos-arm64e
 Version: 1.17.5
 Priority: optional
-Section: 系统增强
+Section: 自用插件
 Maintainer: tune
 Depends: firmware (>= 13.0)
 Filename: debs/com.chargelimiter.mod_1.17.5_iphoneos-arm64e.deb
@@ -1111,7 +1111,7 @@ Icon: https://TrollStoreX.Github.io/sileodepiction/Physpringboard/icon.png
 Package: com.tk.fiveglogo
 Architecture: iphoneos-arm64e
 Version: 1.0.1
-Section: 自用插件
+Section: 锁屏桌面
 Maintainer: 一个人的冬季
 Installed-Size: 96
 Depends: mobilesubstrate
@@ -1167,7 +1167,7 @@ Icon: https://lubenjian88.github.io/7513/depictions/com.cracklock.7513/icon.png
 Package: com.crctdd.autocopyverify
 Architecture: iphoneos-arm64e
 Version: 0.0.5
-Section: 系统增强
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 740
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -1288,7 +1288,7 @@ Author: crctdd
 Package: com.crctdd.disablecallpop
 Architecture: iphoneos-arm64e
 Version: 0.0.2
-Section: 系统增强
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 88
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -1305,7 +1305,7 @@ Author: crctdd
 Package: com.crctdd.disablecarrierpop
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 系统增强
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 72
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -1373,7 +1373,7 @@ Author: crctdd
 Package: com.crctdd.fix-shellx
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 工具应用
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 340
 Depends: mobilesubstrate, com.iosdump.shellx (= 11.3), firmware (>= 16.0), firmware (<< 17.0)
@@ -1480,7 +1480,7 @@ Author: crctdd
 Package: com.crctdd.mobileslideshowhook
 Architecture: iphoneos-arm64e
 Version: 0.0.5
-Section: 相机相册
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
@@ -1514,7 +1514,7 @@ Author: crctdd
 Package: com.crctdd.pyvideo
 Architecture: iphoneos-arm64e
 Version: 0.0.3
-Section: 应用增强
+Section: 自用插件
 Maintainer: crctdd
 Installed-Size: 2968
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
@@ -1573,7 +1573,7 @@ Package: com.curtin.pkc
 Architecture: iphoneos-arm64e
 Version: 0.9-9-Beta3
 Priority: optional
-Section: 微信插件
+Section: 自用插件
 Maintainer: curtinlv@126.com
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 5.0)
@@ -1592,7 +1592,7 @@ Icon: https://raw.githubusercontent.com/curtinlv/PKCUpdateLog/main/img/pkc_4_135
 Package: com.custom.ctclient.donk
 Architecture: iphoneos-arm64e
 Version: 5.0
-Section: 应用增强
+Section: 自用插件
 Maintainer: donk
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -1615,7 +1615,7 @@ Author: donk
 Package: com.custom.mobilebusiness.donk
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: 应用增强
+Section: 自用插件
 Maintainer: donk
 Filename: debs/com.custom.mobilebusiness.donk_1.0_iphoneos-arm64e.deb
 Size: 530664
@@ -1635,7 +1635,7 @@ Author: donk
 Package: com.custom.pro.donk
 Architecture: iphoneos-arm64e
 Version: 2.0
-Section: 应用增强
+Section: 自用插件
 Maintainer: donk
 Filename: debs/com.custom.pro.donk_2.0_iphoneos-arm64e.deb
 Size: 87084
@@ -1758,7 +1758,7 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/griddy/js.jso
 Package: com.dao.infuseplus
 Architecture: iphoneos-arm64e
 Version: 2.6.1
-Section: 应用增强
+Section: 自用插件
 Maintainer: dvntm
 Depends: mobilesubstrate
 Conflicts: com.dvntm.infuseplus
@@ -1811,7 +1811,7 @@ SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/liqlite/js.js
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
 Version: 7.5.0.1
-Section: 社交应用
+Section: 自用插件
 Maintainer: NeoFreeBird
 Installed-Size: 9656
 Depends: mobilesubstrate
@@ -1867,7 +1867,7 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/reverie/js.js
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64e
 Version: 2.1.0
-Section: 社交应用
+Section: 自用插件
 Maintainer: Ryuk
 Depends: mobilesubstrate
 Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
@@ -1884,7 +1884,7 @@ Author: Ryuk
 Package: com.dao.settingsrevamp
 Architecture: iphoneos-arm64e
 Version: 3.0.1.1
-Section: 工具应用
+Section: 自用插件
 Maintainer: SOPPPra
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
 Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.sop.settingsrevamp
@@ -1901,7 +1901,7 @@ Name: SettingsRevamp(RootHide)
 Package: com.spark.snowboard
 Architecture: iphoneos-arm64e
 Version: 2.0.6
-Section: 美化动画
+Section: 自用插件
 Maintainer: Spark
 Installed-Size: 788
 Depends: mobilesubstrate
@@ -1955,7 +1955,7 @@ SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/tvlock/js.jso
 Package: com.dao.ytkace
 Architecture: iphoneos-arm64e
 Version: 1.3.0
-Section: 应用增强
+Section: 自用插件
 Maintainer: daodao
 Installed-Size: 8000
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
@@ -1974,7 +1974,7 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.jso
 Package: com.daodao.goodwifi
 Architecture: iphoneos-arm64e
 Version: 1.7.5
-Section: 系统增强
+Section: 自用插件
 Maintainer: daodao
 Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
@@ -1993,7 +1993,7 @@ SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/goodwifi/js.j
 Package: com.daodao.nocshare
 Architecture: iphoneos-arm64e
 Version: 1.1.5
-Section: 系统增强
+Section: 自用插件
 Maintainer: Hades
 Depends: mobilesubstrate
 Conflicts: com.devvix.nocshare
@@ -2010,7 +2010,7 @@ Author: Devvix
 Package: com.dengbai.tgassistant
 Architecture: iphoneos-arm64e
 Version: 1.1.8
-Section: 社交应用
+Section: 自用插件
 Maintainer: DengBai
 Provides: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat
 Depends: firmware (>= 15.0)
@@ -2105,7 +2105,7 @@ Author: doimty
 Package: com.doimty.fixrepairsystempower
 Architecture: iphoneos-arm64e
 Version: 0.0.8-2
-Section: 系统增强
+Section: 自用插件
 Maintainer: doimty
 Installed-Size: 76
 Depends: mobilesubstrate
@@ -2140,7 +2140,7 @@ Author: doimty
 Package: com.doimty.promotion
 Architecture: iphoneos-arm64e
 Version: 1.0.15-1
-Section: 系统增强
+Section: 自用插件
 Maintainer: doimty
 Installed-Size: 112
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -2159,7 +2159,7 @@ Author: doimty
 Package: com.dvntm.fbos
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 应用增强
+Section: 自用插件
 Maintainer: dvntm
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2180,7 +2180,7 @@ SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/FilesBrowsingOnly/j
 Package: com.dvntm.oledkeyboards
 Architecture: iphoneos-arm64e
 Version: 0.0.6
-Section: 自用插件
+Section: 键盘输入
 Maintainer: dvntm
 Installed-Size: 96
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -2200,7 +2200,7 @@ SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/OledKeyboard/js.jso
 Package: com.dynamicx.tweak
 Architecture: iphoneos-arm64e
 Version: 1.5.1
-Section: 美化动画
+Section: 自用插件
 Maintainer: 半生年华
 Installed-Size: 2308
 Depends: mobilesubstrate, preferenceloader
@@ -2303,7 +2303,7 @@ Author: Lessica <82flex@gmail.com>
 Package: com.folder4
 Architecture: iphoneos-arm64e
 Version: 1.3-0
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: wkk
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2340,7 +2340,7 @@ Author: Fouad Raheb
 Package: com.gtok.roothide
 Architecture: iphoneos-arm64e
 Version: 2.7
-Section: 抖音插件
+Section: 自用插件
 Maintainer: g_tweaks
 Installed-Size: 18866
 Depends: mobilesubstrate
@@ -2376,7 +2376,7 @@ Author: hades
 Package: com.hang.keyboardeffects
 Architecture: iphoneos-arm64e
 Version: 1.7
-Section: 键盘输入
+Section: 自用插件
 Maintainer: 航
 Installed-Size: 856
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -2412,7 +2412,7 @@ Author: hang
 Package: com.huami.WCPulse
 Architecture: iphoneos-arm64e
 Version: 1.8-2
-Section: 微信插件
+Section: 自用插件
 Maintainer: huami
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.huami.WCPulse_1.7-8_iphoneos-arm64e.deb
@@ -2482,7 +2482,7 @@ Icon: https://huayuarc.github.io/icon/CustomVpnIcon.png
 Package: com.huayuarc.wifipro
 Architecture: iphoneos-arm64e
 Version: 2.5.5-1
-Section: 去广告
+Section: 自用插件
 Maintainer: doubao
 Installed-Size: 110
 Filename: debs/com.huayuarc.wifipro_2.5.5-1_iphoneos-arm64e.deb
@@ -2533,7 +2533,7 @@ Author: 半生年华
 Package: com.icraze.alarmsearch
 Architecture: iphoneos-arm64e
 Version: 1.1
-Section: 应用增强
+Section: 自用插件
 Maintainer: iCraze
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2606,7 +2606,7 @@ Author: iCraze & AlexBurneikis
 Package: com.icraze.darkpods
 Architecture: iphoneos-arm64e
 Version: 2.1
-Section: 系统增强
+Section: 自用插件
 Maintainer: iCraze
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2624,7 +2624,7 @@ Author: iCraze
 Package: com.icraze.keepmyjb
 Architecture: iphoneos-arm64e
 Version: 1.1
-Section: 系统增强
+Section: 自用插件
 Maintainer: iCraze
 Installed-Size: 152
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2659,7 +2659,7 @@ Author: iCraze
 Package: com.icraze.nosettingsads
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: 系统增强
+Section: 自用插件
 Maintainer: iCraze
 Installed-Size: 168
 Depends: mobilesubstrate
@@ -2748,7 +2748,7 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Package: com.iosdump.jumpselect
 Architecture: iphoneos-arm64e
 Version: 1.3
-Section: 工具应用
+Section: 自用插件
 Maintainer: iosdump
 Installed-Size: 612
 Depends: mobilesubstrate, preferenceloader
@@ -2782,7 +2782,7 @@ Author: iosdump
 Package: com.iosdump.shellx
 Architecture: iphoneos-arm64e
 Version: 11.3
-Section: 工具应用
+Section: 自用插件
 Maintainer: iosdump
 Installed-Size: 11452
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
@@ -2817,7 +2817,7 @@ Author: iosdump
 Package: com.iosdump.zone.longpress
 Architecture: iphoneos-arm64e
 Version: 1.2.1
-Section: 自用插件
+Section: 美化动画
 Maintainer: iosdump
 Installed-Size: 96
 Depends: firmware (>= 15.0)
@@ -2851,7 +2851,7 @@ Author: iosdump
 Package: com.itsevanesco
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: 自用插件
+Section: 锁屏桌面
 Maintainer: 一个人的冬季
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.cpdigitaldarkroom.evanesco, com.1conan.evanescoxi, com.randy420.evanescocc
@@ -2870,7 +2870,7 @@ icon: https://huayuarc.github.io/icon/evanesco.png
 Package: com.ixdzs.bzhelper
 Architecture: iphoneos-arm64e
 Version: 1.6.7-1
-Section: 去广告
+Section: 自用插件
 Maintainer: doubao
 Installed-Size: 2454
 Filename: debs/com.ixdzs.bzhelper_1.6.7-1_iphoneos-arm64e.deb
@@ -3095,7 +3095,7 @@ Author: Muirey03 & lclrc
 Package: com.lenglengyu.ghallownetwork
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 系统增强
+Section: 自用插件
 Maintainer: lenglengyu <lenglengyu@126.com>
 Installed-Size: 152
 Pre-Depends: rootless-compat (>= 0.9)
@@ -3116,7 +3116,7 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Package: com.lenglengyu.passbyccs
 Architecture: iphoneos-arm64e
 Version: 1.0.2
-Section: 控制中心
+Section: 自用插件
 Maintainer: lenglengyu
 Provides: com.lenglengyu.passbycc
 Pre-Depends: rootless-compat(>= 0.9)
@@ -3155,7 +3155,7 @@ Author: original
 Package: com.llld.bfb
 Architecture: iphoneos-arm64e
 Version: 0.1-1
-Section: 控制中心
+Section: 自用插件
 Maintainer: 来了老弟
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/com.llld.bfb_0.1-1_iphoneos-arm64e.deb
@@ -3204,7 +3204,7 @@ Author: 一个人的冬季
 Package: com.love.betterccbrightness
 Architecture: iphoneos-arm64e
 Version: 1.0.2
-Section: 控制中心
+Section: 自用插件
 Installed-Size: 304
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
@@ -3294,7 +3294,7 @@ Icon: https://mlgm66.github.io/icon/appdata.png
 Package: com.mlgm.filzacrack
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: 工具应用
+Section: 自用插件
 Maintainer: mlgm
 Installed-Size: 204
 Depends: firmware (>= 15.0), mobilesubstrate, com.tigisoftware.filza64bit (>= 5.0.0~), com.tigisoftware.filza64bit (<< 6~)
@@ -3312,7 +3312,7 @@ Icon: https://mlgm66.github.io/icon/FilzaCrack.png
 Package: com.mlgm.filzapatch
 Architecture: iphoneos-arm64e
 Version: 1.1.5
-Section: 工具应用
+Section: 自用插件
 Maintainer: mlgm
 Installed-Size: 143
 Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
@@ -3348,7 +3348,7 @@ Author: mlgm
 Package: com.mrgcgamer.libgcuniversal
 Architecture: iphoneos-arm64e
 Version: 1.7.0
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: MrGcGamer
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
 Pre-Depends: rootless-compat(>= 0.9)
@@ -3367,7 +3367,7 @@ Author: MrGcGamer
 Package: com.nan.enableccmutemodule
 Architecture: iphoneos-arm64e
 Version: 0.2.0
-Section: 控制中心
+Section: 自用插件
 Maintainer: zhaonan
 Depends: firmware (>> 11.0)
 Filename: debs/com.nan.enableccmutemodule_0.2.0_iphoneos-arm64e.deb
@@ -3477,7 +3477,7 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Package: com.ning.ios27controlcenter
 Architecture: iphoneos-arm64e
 Version: 2.4.1
-Section: 自用插件
+Section: 控制中心
 Maintainer: Ning
 Installed-Size: 2284
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
@@ -3497,7 +3497,7 @@ Package: com.ning.qqencryption
 Architecture: iphoneos-arm64e
 Version: 1.0.2
 Priority: optional
-Section: 社交应用
+Section: 自用插件
 Maintainer: Ning
 Depends: firmware (>= 15.0)
 Conflicts: com.ning.qqphotobase64
@@ -3603,7 +3603,7 @@ SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.nx.stheno.jso
 Package: com.opa334.altlist
 Architecture: iphoneos-arm64e
 Version: 1.0.11
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: opa334
 Installed-Size: 340
 Depends: firmware (>=7.0)
@@ -3622,7 +3622,7 @@ Author: opa334
 Package: com.opa334.ccsupport
 Architecture: iphoneos-arm64e
 Version: 1.3.13.1
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: ichitaso <willfeeltips@gmail.com>
 Installed-Size: 560
 Provides: com.ioscreatix.silo
@@ -3645,7 +3645,7 @@ Icon: https://cydia.ichitaso.com/depiction/ccsupport/icon.png
 Package: com.opa334.choicy
 Architecture: iphoneos-arm64e
 Version: 1.5.5-3
-Section: 自用插件
+Section: 工具应用
 Maintainer: opa334 <opa334@protonmail.com>
 Installed-Size: 608
 Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
@@ -3681,7 +3681,7 @@ Author: opa334
 Package: com.opa334.libsandy
 Architecture: iphoneos-arm64e
 Version: 1.1.6-4
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: opa334
 Installed-Size: 468
 Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
@@ -3734,7 +3734,7 @@ Icon: https://s1.imagehub.cc/images/2025/01/21/e16a2f8fe58b0bdadf3641c868a71141.
 Package: com.p2kdev.applock
 Architecture: iphoneos-arm64e
 Version: 1.1.1
-Section: 工具应用
+Section: 自用插件
 Maintainer: P2Kdev
 Installed-Size: 188
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -3836,7 +3836,7 @@ SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Lockdown/js.json
 Package: com.roothide.patcher
 Architecture: iphoneos-arm64e
 Version: 2.1.5
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: daodao
 Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil (>= 0.2.2-1), uikittools (>= 2.1.6-4)
 Conflicts: com.roothide.patcher
@@ -3854,7 +3854,7 @@ Author: roothide
 Package: com.roothide.patchloader
 Architecture: iphoneos-arm64e
 Version: 0.0.8
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: roothide
 Installed-Size: 132
 Filename: debs/com.roothide.patchloader_0.0.8_iphoneos-arm64e.deb
@@ -3923,7 +3923,7 @@ Author: original
 Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64e
 Version: 1.4.10
-Section: 系统增强
+Section: 自用插件
 Maintainer: zhuifeng
 Installed-Size: 1200
 Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
@@ -3943,7 +3943,7 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 Package: com.shepgoba.settingswidgets
 Architecture: iphoneos-arm64e
 Version: 1.2.4-1
-Section: 工具应用
+Section: 自用插件
 Maintainer: shepgoba
 Installed-Size: 240
 Depends: mobilesubstrate
@@ -4055,7 +4055,7 @@ Name: FixSet
 Package: com.sini.powersettings
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 系统增强
+Section: 自用插件
 Maintainer: Nightwind& 刀刀
 Installed-Size: 264
 Pre-Depends: rootless-compat(>= 0.9)
@@ -4113,7 +4113,7 @@ Author: sunshinesong
 Package: com.sini.senri
 Architecture: iphoneos-arm64e
 Version: 1.1
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: sini921
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 1.17)
@@ -4132,7 +4132,7 @@ icon: https://sini921.github.io/repo/sileodepiction/icon/senri.png
 Package: com.sini.swipeselection
 Architecture: iphoneos-arm64e
 Version: 2.0
-Section: 键盘输入
+Section: 自用插件
 Maintainer: iCraze
 Installed-Size: 156
 Pre-Depends: rootless-compat(>= 0.9)
@@ -4339,7 +4339,7 @@ Author: LacertosusDeus & SINI
 Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64e
 Version: 4.3.3-19
-Section: 工具应用
+Section: 自用插件
 Maintainer: SINI
 Installed-Size: 3136
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
@@ -4377,7 +4377,7 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/liquidglassswitch/
 Package: com.sini921.lockscreenhelper
 Architecture: iphoneos-arm64e
 Version: 0.0.1-21
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: SINI
 Installed-Size: 732
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
@@ -4396,7 +4396,7 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/j
 Package: com.sini921.pscamera
 Architecture: iphoneos-arm64e
 Version: 0.0.1-6
-Section: 相机相册
+Section: 自用插件
 Maintainer: PoomSmart & SINI
 Installed-Size: 600
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -4453,7 +4453,7 @@ Author: SINI
 Package: com.sini921.quickpowerbutton
 Architecture: iphoneos-arm64e
 Version: 0.0.1-41
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: SINI
 Installed-Size: 488
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -4548,7 +4548,7 @@ Sileodepiction: https://sopppra.mooo.com/depictions/com.sop.settingsrevamp.json
 Package: com.squidforce.hidenotificationbadges
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: SquidForce
 Installed-Size: 168
 Provides: com.squidforce.hidenotificationbadge
@@ -4587,7 +4587,7 @@ Author: shm
 Package: com.storeswitcher.appstore
 Architecture: iphoneos-arm64e
 Version: 1.0.6
-Section: 应用增强
+Section: 自用插件
 Maintainer: 0xkuj
 Depends: firmware (>= 11)
 Conflicts: com.yourepo.0xkuj.storeswitcher2rootless
@@ -4644,7 +4644,7 @@ Author: 一个人的冬季
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64e
 Version: 3.1.1
-Section: 微信插件
+Section: 自用插件
 Maintainer: admin@25mao.com
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.tencent.themebox_3.0.8_iphoneos-arm64e.deb
@@ -4677,7 +4677,7 @@ Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 5.0.1-8
-Section: 工具应用
+Section: 自用插件
 Maintainer: TIGI Software
 Installed-Size: 32536
 Depends: firmware (>= 15.0), com.mlgm.filzapatch
@@ -4716,7 +4716,7 @@ dev: tomaszpoliszuk
 Package: com.tsangbaby.autoscroll
 Architecture: iphoneos-arm64e
 Version: 0.0.5
-Section: 工具应用
+Section: 自用插件
 Maintainer: Tsangbaby
 Installed-Size: 56
 Depends: mobilesubstrate
@@ -4786,7 +4786,7 @@ Author: Tsangbaby
 Package: com.tsangbaby.stayput
 Architecture: iphoneos-arm64e
 Version: 0.2.1
-Section: 应用增强
+Section: 自用插件
 Maintainer: Tsangbaby
 Installed-Size: 428
 Pre-Depends: rootless-compat(>= 0.9)
@@ -4804,7 +4804,7 @@ Author: Tsangbaby
 Package: com.tsangbaby.storeid
 Architecture: iphoneos-arm64e
 Version: 0.3.2
-Section: 应用增强
+Section: 自用插件
 Maintainer: Tsangbaby
 Installed-Size: 396
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -4822,7 +4822,7 @@ Icon: https://tsangbaby.github.io/Icon/StoreID.png
 Package: com.tsangbaby.tgglassoff
 Architecture: iphoneos-arm64e
 Version: 1.0.9
-Section: 社交应用
+Section: 自用插件
 Maintainer: Tsangbaby
 Depends: mobilesubstrate
 Filename: debs/com.tsangbaby.tgglassoff_1.0.9_iphoneos-arm64e.deb
@@ -4858,7 +4858,7 @@ Author: ttt & daodao
 Package: com.unknown.notesreadonly
 Architecture: iphoneos-arm64e
 Version: 1.0.8
-Section: 应用增强
+Section: 自用插件
 Maintainer: unknown
 Installed-Size: 124
 Depends: firmware (>= 16.0), mobilesubstrate
@@ -4893,7 +4893,7 @@ Author: Liv
 Package: com.valo.reader.tweaks
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
-Section: 应用增强
+Section: 自用插件
 Maintainer: doubao
 Installed-Size: 1130
 Filename: debs/com.valo.reader.tweaks_1.0.0-1_iphoneos-arm64e.deb
@@ -4927,7 +4927,7 @@ Author: AutoVPNReconnect
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64e
 Version: 2.0.4
-Section: 社交应用
+Section: 自用插件
 Maintainer: w3ltyyy
 Installed-Size: 6404
 Filename: debs/com.w3ltyyy.lead_2.0.4_iphoneos-arm64e.deb
@@ -4943,7 +4943,7 @@ Author: w3ltyyy
 Package: com.wacljcr.suanji
 Architecture: iphoneos-arm64e
 Version: 1.1.0-10
-Section: 应用增强
+Section: 自用插件
 Maintainer: SuanJi
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 16.0), ellekit | mobilesubstrate
@@ -5034,7 +5034,7 @@ Icon: https://mieing.github.io/icon/CCTunnelTap.png
 Package: com.wkk.ceshi
 Architecture: iphoneos-arm64e
 Version: 0.0.1
-Section: 美化动画
+Section: 自用插件
 Maintainer: liuf
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
@@ -5106,7 +5106,7 @@ Icon: https://s1.imagehub.cc/images/2026/01/17/9209c2f3055f3d518df1df10d0fee36e.
 Package: com.wkk.hideserialnumber
 Architecture: iphoneos-arm64e
 Version: 1.0-4
-Section: 工具应用
+Section: 自用插件
 Maintainer: wkk
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
@@ -5214,7 +5214,7 @@ icon: https://s1.imagehub.cc/images/2025/01/21/41ef6b4004a05a669e5679b61a1bb012.
 Package: com.wkk.magicsms
 Architecture: iphoneos-arm64e
 Version: 0.0.1-9
-Section: 应用增强
+Section: 自用插件
 Maintainer: rain
 Installed-Size: 232
 Pre-Depends: rootless-compat(>= 0.9)
@@ -5489,7 +5489,7 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 Package: com.wkk.zaire
 Architecture: iphoneos-arm64e
 Version: 0.9.0
-Section: 工具应用
+Section: 自用插件
 Maintainer: wkk
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
@@ -5583,7 +5583,7 @@ Package: com.xybp888.callassist16.dopamine.roothide
 Architecture: iphoneos-arm64e
 Version: 3.8.6
 Priority: optional
-Section: 应用增强
+Section: 自用插件
 Maintainer: xybp888
 Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
 Conflicts:
@@ -5623,7 +5623,7 @@ Package: com.xybp888.perfectdynamiclsland.roothide
 Architecture: iphoneos-arm64e
 Version: 1.4.0
 Priority: optional
-Section: 锁屏桌面
+Section: 自用插件
 Maintainer: xybp888
 Depends: firmware (>= 16.0), mobilesubstrate
 Filename: debs/com.xybp888.perfectdynamiclsland.roothide_1.4.0_iphoneos-arm64e.deb
@@ -5712,7 +5712,7 @@ icon: https://huayuarc.github.io/icon/hideavcontrols.png
 Package: com.zero.appstoread
 Architecture: iphoneos-arm64e
 Version: 1.1.0-1+debug
-Section: 去广告
+Section: 自用插件
 Maintainer: zero
 Installed-Size: 212
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -5977,7 +5977,7 @@ Icon: https://ellekit.space/logos/logo.png
 Package: fanqiefn.roothide
 Architecture: iphoneos-arm64e
 Version: 3.6.1
-Section: 美化动画
+Section: 自用插件
 Maintainer: junhong
 Installed-Size: 7572
 Provides: fanqiefn
@@ -5998,7 +5998,7 @@ Author: junhong
 Package: github.poqw312.icleanerpro
 Architecture: iphoneos-arm64e
 Version: 7.10.0k
-Section: 工具应用
+Section: 自用插件
 Maintainer: MainRepo
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0)
@@ -6020,7 +6020,7 @@ Icon: https://apprecs.org/ios/images/app-icons/256/3a/1161431866.jpg
 Package: im.mjh.chatgptencorefix.roothide
 Architecture: iphoneos-arm64e
 Version: 1.2.0
-Section: 应用增强
+Section: 自用插件
 Maintainer: Junhong
 Installed-Size: 204
 Filename: debs/im.mjh.chatgptencorefix_1.0.0_iphoneos-arm64e.deb
@@ -6051,7 +6051,7 @@ Author: Junhong
 Package: com.doimty.insulation
 Architecture: iphoneos-arm64e
 Version: 1.0.2
-Section: 系统增强
+Section: 自用插件
 Maintainer: doimty
 Installed-Size: 968
 Provides: com.be-huge.insulation
@@ -6180,7 +6180,7 @@ Author: Banana
 Package: iya.iapple.siri
 Architecture: iphoneos-arm64e
 Version: 1.1.11-2
-Section: 自用插件
+Section: 系统增强
 Maintainer: 一个人的冬季
 Installed-Size: 1224
 Depends: mobilesubstrate, preferenceloader
@@ -6217,7 +6217,7 @@ Package: org.coolstar.libhooker-configurator
 Architecture: iphoneos-arm64e
 Version: 1.6.0
 Priority: optional
-Section: 自用插件
+Section: 越狱依赖
 Maintainer: Doimty
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-38)
 Filename: debs/libhooker-configurator_1.5.9_描述汉化_arm64单切片.deb
@@ -6233,7 +6233,7 @@ Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 Package: lilliana.reverie
 Architecture: iphoneos-arm64e
 Version: 0.0.3
-Section: 系统增强
+Section: 自用插件
 Maintainer: Paisseon
 Installed-Size: 788
 Pre-Depends: rootless-compat(>= 0.9)
@@ -6252,7 +6252,7 @@ Icon: https://paisseon.github.io/icons/Reverie.png
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64e
 Version: 9.3.78-2.0.1
-Section: 社交应用
+Section: 自用插件
 Maintainer: Hao
 Pre-Depends: rootless-compat(>= 0.9)
 Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64e.deb
@@ -6305,7 +6305,7 @@ icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Package: oldabi
 Architecture: iphoneos-arm64e
 Version: 2.0.1+roothide-1
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: Nightwind
 Installed-Size: 68
 Depends: ellekit (>= 0.4), cy+cpu.arm64e, firmware (>= 15.0)
@@ -6368,7 +6368,7 @@ Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
 Package: org.coolstar.sileo
 Architecture: iphoneos-arm64e
 Version: 5.5.1-19
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: wwg151 <wwg151@users.noreply.github.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Filename: debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64e.deb
@@ -6386,7 +6386,7 @@ SileoDepiction: https://featuredpage.getsileo.app/depiction.json
 Package: preferenceloader
 Architecture: iphoneos-arm64e
 Version: 2.3
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: ProcursusTeam <support@procurs.us>
 Installed-Size: 340
 Depends: mobilesubstrate
@@ -6403,7 +6403,7 @@ Name: PreferenceLoader
 Package: rootless-compat
 Architecture: iphoneos-arm64e
 Version: 2.0.1
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: roothide
 Installed-Size: 300
 Depends: com.roothide.patchloader (>= 0.0.4)
@@ -6436,7 +6436,7 @@ Description: 解压缩zip格式的文件
 Package: wiki.qaq.lenslock
 Architecture: iphoneos-arm64e
 Version: 0.1.0
-Section: 相机相册
+Section: 自用插件
 Maintainer: Lakr233 <git@qaq.wiki>
 Depends: firmware (>= 16.0), mobilesubstrate
 Filename: debs/wiki.qaq.lenslock_0.1.0_iphoneos-arm64e.deb
@@ -6453,7 +6453,7 @@ Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
 Package: ws.hbang.common
 Architecture: iphoneos-arm64e
 Version: 2.0-51
-Section: 越狱依赖
+Section: 自用插件
 Maintainer: HASHBANG Productions <support@hbang.ws>
 Installed-Size: 3260
 Depends: firmware (>= 15.0)
@@ -6582,7 +6582,7 @@ Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
 Package: com.clean.app
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: 工具应用
+Section: 自用插件
 Maintainer: kanuo
 Installed-Size: 188
 Depends: firmware (>= 15.0)
@@ -6599,7 +6599,7 @@ Author: kanuo
 Package: com.kalert.tweak
 Architecture: iphoneos-arm64e
 Version: 5.0.2-1+debug
-Section: 应用增强
+Section: 自用插件
 Maintainer: tanxiaolin
 Installed-Size: 456
 Filename: debs/番茄全系通用_5.0.2-1.deb
@@ -6615,7 +6615,7 @@ Author: tanxiaolin
 Package: com.swing.tiktoknocreatbutton
 Architecture: iphoneos-arm64e
 Version: 1.0.0
-Section: 抖音插件
+Section: 自用插件
 Maintainer: SWING
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
