@@ -11,6 +11,8 @@ else
   apt-ftparchive packages "$SCAN" | sed "s#^Filename: .*/#Filename: debs/#" > Packages
 fi
 [ -f overrides.json ] && command -v python3 >/dev/null 2>&1 && python3 scripts/apply-overrides.py
+# Section 统一成中文大类（规则分类，新包自动归类）
+python3 scripts/apply-sections.py
 # dates.json: 前端「按最新」排序依赖它，取每个 deb 最后一次提交时间
 python3 - <<'PYEOF'
 import subprocess, json, os
