@@ -98,6 +98,9 @@ DEV_PRIORITY_IDS = {
     'com.fouadraheb.appdata', 'com.p2kdev.applock', 'daniel.batman',
     'com.mlgm.pulloverx', 'com.wkk.hideserialnumber', 'com.dynamicx.tweak',
     'com.sini921.kayokolite', 'com.sini921.lockscreenhelper',
+    # 第三批截图
+    'com.jaysuen.evocenter', 'com.evgeniy558.controlcenter18',
+    'com.ning.ios27controlcenter',
 }
 
 # 个别包关键词会误判的，明确指定
