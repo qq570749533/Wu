@@ -5891,24 +5891,6 @@ Name: Sileo 隐藏分割线
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.sileosourcesearch
-Architecture: iphoneos-arm64e
-Version: 1.0-2
-Section: Tweaks
-Maintainer: wkk
-Installed-Size: 108
-Depends: org.coolstar.sileo
-Filename: debs/com.wkk.sileosourcesearch_1.0-2_iphoneos-arm64e.deb
-Size: 28244
-MD5sum: 20fc17d16318eb692e9435de09b31b23
-SHA1: 9ecaefdb97bf217ba3b285773ce5d5c96c241894
-SHA256: 6674d68c9c5072e70f5839f539b879774fd53775bf46d5a18961cad4e101a38e
-SHA512: 8a9880353a237fe04b683841b2d131a5a929df02da67f4f155ee9a28462f9284cec0a8bb4f2ee79a7a93e67f77102c3dd6ca6d0a239bb2814bb80a4ff8bfe5ec
-Description: 为 Sileo 软件源页面增加源名称和网址模糊搜索，点击搜索结果可直接进入对应软件源；同时在软件源左滑菜单中增加置顶和取消置顶，按置顶先后顺序排列，最多可置顶 5 个软件源。
-Name: Sileo 源搜索
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-
 Package: com.wkk.sileowarningblockx
 Architecture: iphoneos-arm64e
 Version: 1.0-1
