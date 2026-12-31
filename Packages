@@ -3762,7 +3762,7 @@ Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.mlgm.pulloverx
 Architecture: iphoneos-arm64e
-Version: 2.0.4
+Version: 2.1
 Priority: optional
 Section: ★自研二改
 Maintainer: mlgm
@@ -3772,10 +3772,10 @@ Conflicts: com.c1d3r.pulloverpro
 Replaces: com.c1d3r.pulloverpro
 Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64e.deb
 Size: 584152
-MD5sum: 96630cb30ee08e2af44bde5be4075171
-SHA1: e79c2aaad2b0087136ca5df82e2cc291c096fa8e
-SHA256: d509d8f61f0fa5556675f266a1c19c1e29032b53ecd201db2b7ad8f7e1151849
-SHA512: 4b9b327b810a54a28785a846dce8894dea551185548874e22138f1dbeb2a4a67496a2e8fa07492c0b692dd00f9b1aeb2b40f3314d832de214a6ed5fcba7b1dde
+MD5sum: 31b47256fbbe5225357a5f4a66f7604d
+SHA1: 3ca8cb97daceb95a27a6b56a7d6a29fb4182268f
+SHA256: 9ac9712207b8ea37c322d2688083ee1ab41de87ff410f80de309484e069f9e29
+SHA512: 02fc7c4657c86a9d8907a5c8ec49c90c35d37d0a938d1e426103e06380534fedeae351741f8c6ab1a58f86b24e8d399756ca59a57c45127d70acea4c893ece04
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: mlgm
