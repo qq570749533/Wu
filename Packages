@@ -4482,17 +4482,17 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickpowerbutton/j
 
 Package: com.sini921.randommagic
 Architecture: iphoneos-arm64e
-Version: 0.0.1-9
+Version: 0.0.1-10
 Section: 美化动画
 Maintainer: SINI
-Installed-Size: 295
+Installed-Size: 282
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
-Size: 95402
-MD5sum: 2c29e6a9524cbd08a53bf32d575ed4aa
-SHA1: 15e1ab06fa5201ceb730a8b4c686302968620a8c
-SHA256: 303babe619aff13377f483979f5aab942a7403ba16c74d9502ac701bbd9c9f4f
-SHA512: a782eaf32f2cf6b1fac059e52f2513618104bb2f5d3b24340a4bcf0fc387d78808408bd10953a97764a5e42dadf2709848ff07bd90d63b25d8a0ad5a66255dac
+Size: 73028
+MD5sum: de37074f97a04802463f181dad52fb80
+SHA1: dca0c7e730302b156257de6b17a031535fd1fb21
+SHA256: 9e33971723fa0f08364c1fcde0b88cc17ab8877351624a978b1c7901c5dd25fd
+SHA512: 3d1a8423d19c3dcdd3e3cb065beed43ba5f07492e8a9313ff6efc05d1df63a8da89a810ee4b5406097bb64c359895c16012fc0c0308dd5acaaba86209abd01b2
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Name: 图标动画
 Author: SINI
