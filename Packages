@@ -929,6 +929,25 @@ Description: 为您的锁定屏幕的“现在播放”卡片带来滑动关闭�
 Name: Please Stop The Music
 Author: b4db1r3
 
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Section: 系统增强
+Maintainer: doimty
+Installed-Size: 2924
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/com.be-huge.insulation_1.3.1_iphoneos-arm64e.deb
+Size: 257916
+MD5sum: d5a386b6785a1a78cbd8ce924cb5261a
+SHA1: 4ada916cb696f01e1dcccb8884ced94e6618309d
+SHA256: c602e49ba17af45a639a96744e0a7da5cce0bc1fc84ee12a39d4901f4aac96cf
+SHA512: e70a4e4c87cf5e5cd5e318a698dec397dda48a57d5f7ad18cd951c4ab2631e9a15967db8d2c32e9eb42ab09f4f353c50adbabfba41c0a991e6390b6bf74e7704
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: 解除温控
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
 Package: com.boardswipe
 Architecture: iphoneos-arm64e
 Version: 1.0.0
