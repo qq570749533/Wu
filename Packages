@@ -2314,11 +2314,11 @@ Installed-Size: 323
 Depends: firmware (>= 11.0), mobilesubstrate
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.iosdump.appdata
 Filename: debs/com.fouadraheb.appdata_1.5.0-1_iphoneos-arm64e.deb
-Size: 83140
-MD5sum: 2a1dda3277d5f47a2fc9926f5aadbe9a
-SHA1: c1c69d6c4011c5cf93827d6f683a26cecdbbed5f
-SHA256: 42b307838475cc9bda98a51bcab7e7c74715c7fde2f08a614b0f324416155f56
-SHA512: 384fc087272b1ad78f857c50dcc672406c83c48d056cb30df6f4947fbf443c3738b7230f24f848169fb696bd1c365bbea0d1ccbae0da7a467048a079a7a2cdbd
+Size: 83584
+MD5sum: 56a9b24120501ab311ff5730d9c5945d
+SHA1: 6f20cedd883a39a96670695a3258d6c6afb90f4e
+SHA256: 5f6bbf4ed96ef9129cec5096ead91608a424fcb72ae84cf055af29fe813bcba5
+SHA512: 2750d4e0ad0c746c9eaefe3f217b14930369b7cd05aa473a7058fd5fa70255e7efcbfdab34a3f05e892881eb3085916123a568513411eb6351e998dc6bdc0406
 Description: 从主屏幕查看和管理应用数据
 Name: AppData
 Author: Fouad Raheb
