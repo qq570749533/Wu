@@ -6412,20 +6412,22 @@ SileoDepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: preferenceloader
 Architecture: iphoneos-arm64e
-Version: 2.3
+Version: 2.4.1
 Section: ★自用插件
-Maintainer: ProcursusTeam <support@procurs.us>
-Installed-Size: 340
-Depends: mobilesubstrate
+Maintainer: Skitty
+Installed-Size: 452
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
 Filename: debs/preferenceloader_2.3_iphoneos-arm64e.deb
-Size: 38800
-MD5sum: d8c7ebae17bb7e44c44e4879c34a2bfb
-SHA1: 62f7f6255f05e6727adc2793a6391b110aa2eed7
-SHA256: 598f1b7bdceb7e743f58bebc248577f8ada3976c38ea311c7df257d76bdf470f
-SHA512: ac31225ea67ad554406e6f0dcce751c14ed4c4d2ef232ffce01ce110f9d19d56d13419f94f978f314ac64210075dafb57b1e9725b68ec3c411caac6194bff26e
-Description: 加载样式偏好
-Author: Dhinak G <dhinak@dhinak.net>
+Size: 106884
+MD5sum: 7978a9bf5bf8b19e11dfa56c3aba59b6
+SHA1: 78ddc521796eb7496535a847a917b3831b95102d
+SHA256: 786f0be5f0344e18b03a71365f3a840498df5fb8b044260668c8db66f1ad29ae
+SHA512: cdd136cede3d673c18ef28a979744c1a5d591fba1e7bc7ae110a549d5747e35481a7f13e2530f6bbe522c31a6e04cfd13bf02c7c7a921c74480598432cd31275
+Description: 基于MobileSubstrate的实用程序，允许开发人员向设置应用程序添加条目
 Name: PreferenceLoader
+Author: Dustin Howett <dustin@howett.net>
 
 Package: rootless-compat
 Architecture: iphoneos-arm64e
