@@ -1554,6 +1554,24 @@ Name: SiriProMax
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
+Package: com.crctdd.springflow
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: 美化动画
+Maintainer: crctdd
+Installed-Size: 172
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Filename: debs/com.crctdd.springflow_0.0.1_iphoneos-arm64e.deb
+Size: 7838
+MD5sum: 47d1628ecfdc07accad4ecf8a914061a
+SHA1: 828467e128bd42f9f731253623732a60c2bc21f1
+SHA256: 8b26868de010f2b6eeff6c02f12323b4dd6d6138d32ae63960c6d8321b90c513
+SHA512: 46652b2b776947bd348c734e7c60c6c35c89a4b762a0434af3d58036d3d3916fa5b96866b3f857ac00a1e046ba22464ee3f05c631e503103eac9f96c0ec01c8f
+Description: 优化打开应用 / 返回桌面的过渡动画；无设置项。(支持iOS 15-17)
+Tag: supports::roothide
+Name: SpringFlow
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.4.3
