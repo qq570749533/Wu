@@ -3423,17 +3423,17 @@ Author: 一个人的冬季
 
 Package: com.ntonia.batterycycletime
 Architecture: iphoneos-arm64e
-Version: 5.02
+Version: 5.02+roothide
 Section: 系统增强
 Maintainer: Ntonia
 Installed-Size: 1460
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Filename: debs/com.netskao.batterycycletime_3.3_iphoneos-arm64e.deb
-Size: 303564
-MD5sum: de04db0ee37dcbbdd9cd37367428cd8f
-SHA1: ae13d4740d763cb56f2a6b7ef64005109ec40ff8
-SHA256: 6c28152a24cb0df8535fc7652a6745f36cfe8a25a25de5ac781ddfaf3f1d9161
-SHA512: a936cf0caa9300481fd243e5a6a42750bb237d7099aa99dca2f53f265e06b20420d7470003230f08a56386ee5a9de6311919602ad9cb5295f6a93e58f75a20b8
+Size: 303498
+MD5sum: f70f16d77b916eafff28eea481945d6b
+SHA1: 683f5090a5d30fed14192702b7bb2971bc4687b8
+SHA256: d495ea2e26b5f183ceb38266d4f3723d3e1b074dfe92072d7a54c36f327139f4
+SHA512: 1ed114c18678d7907f3d85d96dbea1019997fd640002662e0706012e7d0fa2d65b8b6ef620e895709d369c94fdd3c94e845b9a4ce2ba506757aa6192d4fba942
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
  .
  新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
