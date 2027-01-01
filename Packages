@@ -3313,6 +3313,24 @@ Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 A
 Name: Filza Patch
 Icon: https://mlgm66.github.io/icon/FilzaPatch.png
 
+Package: com.mlgm.ilog
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Section: 工具应用
+Maintainer: mlgm
+Installed-Size: 3184
+Depends: firmware (>= 15.0), uikittools
+Filename: debs/com.mlgm.ilog_1.4.0_iphoneos-arm64e.deb
+Size: 1639636
+MD5sum: 06d5e3bb02f9e845cc16b024e7d81c54
+SHA1: 7dfb431714f305f7c9dd36207721642d84ec8be0
+SHA256: 0f0863a07996b9ac283f4e3ad139587dc9df7cda2bad422cecd6eececa1fd1d5
+SHA512: 4633d03e85debbcfe39712b544dbd37654615af882465931e57bb5cd696d92418d2d3f28ff1f9e0459c37966bc99b609bf4c826a83f3a81c67da928029787ee2
+Description: 查看、通知、分享和清理 iOS 日志
+Name: iLog
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+
 Package: com.mlgm.prefnest
 Architecture: iphoneos-arm64e
 Version: 1.2.4
