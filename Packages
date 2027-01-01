@@ -5137,16 +5137,17 @@ Architecture: iphoneos-arm64e
 Version: 1.0-4
 Section: ★自研二改
 Maintainer: wkk
+Installed-Size: 212
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
 Filename: debs/com.wkk.hideserialnumber_1.0-4_iphoneos-arm64e.deb
-Size: 58522
-MD5sum: 3da9fa5eda2540c0f4fcf5f049376369
-SHA1: d64d2756be02c22bf6fd289698b3c8691f8e5085
-SHA256: c475a8f6a8a5c315a2fbf4662253278bdf3e0e77b477640fa7f0d8d0490278dc
-SHA512: 5ff270193bd4e72adfc16d0a8b87711a285e271bb4880592bddcb7d2c06e211872e91f4dc8295d522ff8d6c16446e3337b826fa7c2e2af42cee01f3ed158efb9
+Size: 46220
+MD5sum: 69175207256b34630e5f14ae6e4c7d84
+SHA1: 4f9108412d7f88ae17f2792c9746f4e4b0c7e26e
+SHA256: d6de0dbfac1e734aceb062a0b3ee27ccb5748dae7d0f0a77af03dfb2a3572227
+SHA512: a86f75d1c15831b8ffc2cec1bc7788e2a3a6b3a1f13def66d286a586a394503709f0bd8c5ea5da5d582f18dc4f7c4358e2f52bf6818aeb64946be8f8a5dcc089
 Description: 自定义序列号机型等多个信息，装逼用。
-Name: HideSerialNumber
+Name: 隐藏序列号
 Author: ichitaso <qiaozhani000@163.com>
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
