@@ -6579,24 +6579,27 @@ Icon: https://huayuarc.github.io/icon/HammerIt.png
 
 Package: com.jiboteng.weatherclock
 Architecture: iphoneos-arm64e
-Version: 2.4.1
+Version: 2.4.5
 Section: 锁屏桌面
 Maintainer: 季伯腾
-Installed-Size: 2044
+Installed-Size: 2080
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/时间卡片-2.3.5-隐根.deb
-Size: 315580
-MD5sum: 16ca3ecb15bd13cfab175080d458edf3
-SHA1: fe2cdb18e2b21115fe6517a6f1bdd88924587137
-SHA256: a3a7feab91c144324204d704b4dc277bcbe1f36c03badb4b6a9a31abf773db78
-SHA512: 33bdf9e893af062655ce05fe10a42f1f315930472f40210a99ef6b11a84ca049ff01c8f62eb253a300806af43271a2da9e824e33eb2f60bf30fefd6e663a154f
+Size: 326248
+MD5sum: bb0559e5491a7b290ea266554af08158
+SHA1: 1710306df6235bd136dbe5270274396e2592aa88
+SHA256: 190ba0f3c041712956c13319ebff3aec074e95819fedf2b33e82d7a954fd67e0
+SHA512: 94975924241ebc5343276ec4c80efd8716709528cbe02c4c56163f73f65296c0234d6de15574773d3e3a30ee8c8dba07acb3e096433290b174ddffa2458b5b18
 Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
  时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
  天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
  系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
  外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
  其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
- 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.2：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.3：呼出曾试过「点真实时间优先、定位不到热区兜底」，底部提示本次呼出来源（橙点=热区、紫点=灵动岛），设置「时间呼出」组可关。
+ 2.4.4：修复灵动岛呼出有时要注销两次才生效：设置变更改为落盘后通知并延迟补发，SpringBoard 尾随重读最新偏好；拦截窗口挂错系统场景/被场景切换拆掉时 2 秒内自愈，灵动岛提示改为紫点「灵动岛呼出」。
+ 2.4.5：合并版，撤掉「点真实时间呼出」（多数机型点了没反应、还会把热区关掉），呼出回到纯热区；保留 2.4.4 的灵动岛免注销修复与来源提示，只需编译这一包。
  适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
 Name: 时间卡片
 Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
