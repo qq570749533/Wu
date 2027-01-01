@@ -5498,24 +5498,23 @@ Name: 神奇的交互动画
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.systembox
+Package: com.systembox
 Architecture: iphoneos-arm64e
-Version: 1.5-8-23end
+Version: 1.0
 Section: 系统增强
-Maintainer: wkk
-Installed-Size: 2792
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.wkk.clockglass
+Maintainer: 系统增强
+Installed-Size: 1298
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Conflicts: com.wkk.systembox, com.sini921.folderpro, com.fan.ring, com.local.kbdefault, com.dvntm.oledkeyboards, com.safaridownloadclear, com.autolockschedule, com.wkk.photohide, com.tk.fiveglogo, com.nathan.internalstoragesettings, com.love.betterccbrightness, com.wkk.piphook, com.wkk.photox, com.zero.appstoread, com.daodao.nocshare, com.devvix.nocshare, daniel.batman, com.dvntm.fbos, com.dvntm.fbo, com.fizz.ripple, com.hx.shihua, wiki.qaq.lenslock, com.icraze.alarmsearch, com.icraze.keepmyjb, com.lclrc.recordanywhere, com.dao.tvlock, com.wrp1002.tvlock, com.crctdd.mobileslideshowhook, cn.llld.avphotos, com.a0.resumerecafterflip, com.local.resumerecafterflip, com.cydiageek.morelinesnotifications, com.82flex.removewidgetbg, com.lenglengyu.ghallownetwork, com.sini921.quickappskill, com.unknown.notesreadonly, com.sini.swipeselection, com.wkk.zaire, com.snail.allowlocationonce.roothide, com.nan.enableccmutemodule, com.wkk.oleddarkmode, com.sini921.pscamera, com.tsangbaby.autoscroll, com.sini.recorder-bubble, com.iosdump.trollcmtweak, com.local.ios27statusbar, com.dao.ngc, com.0xkuj.notificationsgroupcount, com.itsevanesco, com.cpdigitaldarkroom.evanesco, com.b4db1r3.onenotificationlistffs, com.notiflyx.tweak, com.developlab.appbadges, com.developlab.appbadge, com.lclrc.exacttime, com.b4db1r3.swipeawaynowplaying, com.sini.powersettings, com.wkk.ceshi, com.sini921.freepip, com.wkk.explosiveicons, com.zhaoweijian.camerafullscreen
+Replaces: com.wkk.systembox, com.sini921.folderpro, com.fan.ring, com.local.kbdefault, com.dvntm.oledkeyboards, com.safaridownloadclear, com.autolockschedule, com.wkk.photohide, com.tk.fiveglogo, com.nathan.internalstoragesettings, com.love.betterccbrightness, com.wkk.piphook, com.wkk.photox, com.zero.appstoread, com.daodao.nocshare, com.devvix.nocshare, daniel.batman, com.dvntm.fbos, com.dvntm.fbo, com.fizz.ripple, com.hx.shihua, wiki.qaq.lenslock, com.icraze.alarmsearch, com.icraze.keepmyjb, com.lclrc.recordanywhere, com.dao.tvlock, com.wrp1002.tvlock, com.crctdd.mobileslideshowhook, cn.llld.avphotos, com.a0.resumerecafterflip, com.local.resumerecafterflip, com.cydiageek.morelinesnotifications, com.82flex.removewidgetbg, com.lenglengyu.ghallownetwork, com.sini921.quickappskill, com.unknown.notesreadonly, com.sini.swipeselection, com.wkk.zaire, com.snail.allowlocationonce.roothide, com.nan.enableccmutemodule, com.wkk.oleddarkmode, com.sini921.pscamera, com.tsangbaby.autoscroll, com.sini.recorder-bubble, com.iosdump.trollcmtweak, com.local.ios27statusbar, com.dao.ngc, com.0xkuj.notificationsgroupcount, com.itsevanesco, com.cpdigitaldarkroom.evanesco, com.b4db1r3.onenotificationlistffs, com.notiflyx.tweak, com.developlab.appbadges, com.developlab.appbadge, com.lclrc.exacttime, com.b4db1r3.swipeawaynowplaying, com.sini.powersettings, com.wkk.ceshi, com.sini921.freepip, com.wkk.explosiveicons, com.zhaoweijian.camerafullscreen
 Filename: debs/com.wkk.systembox_1.5-8-23end_iphoneos-arm64e.deb
-Size: 1307126
-MD5sum: 1641c21be95e6cad4753216271e1ea6b
-SHA1: c79880af9189b44fc0f7b13749f93b47bb9f17ef
-SHA256: 1806bd7d91efc9b8df5b2cda3833e817def2bd66aef05916363f99ee3b572808
-SHA512: 914822546e05a3dc026159103b406e0286787b3b3067770f45f6b91d704afb749ccc76083556fa58f430ba0bd86bd5fcc0eb16abc450637a47c42b110fac6122
-Description: 系统军刀不支持15系统。
-Name: SystemX
-Author: wkk
-icon: https://huayuarc.github.io/icon/systembox.png
+Size: 319760
+MD5sum: 57c0dcf1f610322af2ff93091df55b39
+SHA1: 1a60e3657db1723ae0cd98a644edca4c74eb0f57
+SHA256: cf5baaaec32223460e4bf96b97a7550b84106c6ddd0918ea0ecfdbd47edae5b0
+SHA512: 4f179d63c9ab42abe78a48e41947d4739891e361b4077b7cd74444d192b5ba6c8ced4b4c3a033069ddba7535059ff248710ac4a69872d225f69402671d902d91
+Description: 系统增强
+Name: 系统增强
 
 Package: com.wkk.wxkeyhook
 Architecture: iphoneos-arm64e
