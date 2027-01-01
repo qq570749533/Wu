@@ -6453,18 +6453,18 @@ Author: Dustin Howett <dustin@howett.net>
 
 Package: rootless-compat
 Architecture: iphoneos-arm64e
-Version: 2.0.1
+Version: 2.0.2
 Section: ★自用插件
 Maintainer: roothide
-Installed-Size: 300
-Depends: com.roothide.patchloader (>= 0.0.4)
+Installed-Size: 316
+Depends: com.roothide.patchloader(>= 0.0.4)
 Filename: debs/rootless-compat_2.0.1_iphoneos-arm64e.deb
-Size: 97318
-MD5sum: bf0c7dade3c579149f465ade77847b30
-SHA1: 87f88c3cd62213a5f50f855b3a9d765b9115bb31
-SHA256: 637a0275670fd0f58363bd92ba0b5bdef303791753631a18878053ab00976741
-SHA512: 73368385ed7a718ebef1a150488dfbf63b31a23f2c444bd928a884df52322afe151247c5d9ccfcda796b4e80bbec3344cec0d4f52bf6cf58091010550788cb43
-Description: 隐根越狱依赖插件。无根调整的兼容层。
+Size: 96396
+MD5sum: c2855e7528cc8e6e6065571c9c5af648
+SHA1: e19bc8c80b732b8766bc12b7f75b5e5f1d926737
+SHA256: 6c132a280fca345a826ab938b6131580f27bf9805f20d766a66f174289ef417d
+SHA512: b59aaadfde7ed1d075e745171748829837c8d8f2ee50107440797627d7940fda1da5c03b4a77d404a7d5819e04bf02c74dc919d70fdd7331aa0e97f6e25e2cf2
+Description: 无根调整的兼容层
 Name: rootless-compat
 Author: roothide
 
