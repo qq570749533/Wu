@@ -5914,16 +5914,16 @@ Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: 应用增强
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 84575
+Installed-Size: 85542
 Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
 Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
-Size: 10600464
-MD5sum: f97913c150e9842d75d6c8528df51f4b
-SHA1: dd61ad165a65513a0e32603803324c1fc499beea
-SHA256: 70847d65b28fab5c2aa474ee5937f560ce7d5f0e9b30063821afa2069a461a36
-SHA512: 71a8ed0eabfca067b488abcec235a9018ba48b9367ef9a1a49aa24c895729891233f3b16172d054958050b7e65789ea566a06c7c2ac70966ef521e3d838ae4b1
+Size: 10896704
+MD5sum: cae37d961c0b4bd41d1e4e158e54f6ee
+SHA1: ff20edec367f47e54371f4d5eb3a14d297e1e0ee
+SHA256: afec66b5e3b9eb0634a6637c1d467a9884d32a7c03d8f3e74e846d3bb5b14ac0
+SHA512: 9b153edad5b265dc93e1f40c985799922e8c0cd1a6a56513f4c35dec72df5c5ec69522758bef4773a967a901ab3cc3e36bf306eeae53d77ad764777b9127841b
 Description: 运行需要更新 iOS（最高支持 iOS 27）的 App Store 应用。
  像往常一样从 App Store 获取应用，Encore Lite 让你的 iPhone 能安装它，
  再在手机上对它进行适配，使其可以打开。每次安装或更新后都需要等待片刻，
