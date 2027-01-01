@@ -6434,19 +6434,19 @@ SileoDepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: preferenceloader
 Architecture: iphoneos-arm64e
-Version: 2.4.1
+Version: 2.4.2
 Section: ★自用插件
 Maintainer: Skitty
-Installed-Size: 452
+Installed-Size: 468
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: preferenceloader-legacy
 Replaces: preferenceloader-legacy
 Filename: debs/preferenceloader_2.3_iphoneos-arm64e.deb
-Size: 106884
-MD5sum: 7978a9bf5bf8b19e11dfa56c3aba59b6
-SHA1: 78ddc521796eb7496535a847a917b3831b95102d
-SHA256: 786f0be5f0344e18b03a71365f3a840498df5fb8b044260668c8db66f1ad29ae
-SHA512: cdd136cede3d673c18ef28a979744c1a5d591fba1e7bc7ae110a549d5747e35481a7f13e2530f6bbe522c31a6e04cfd13bf02c7c7a921c74480598432cd31275
+Size: 115190
+MD5sum: 23ad6eb1902c1c69c790fc8b2407fa67
+SHA1: 1476d9b42a26763ce45b71b5a8d68de60fb8c3cc
+SHA256: 7063286ba1e41976167adcbd074f1c7774989a347c4baafaac5c6717007a07eb
+SHA512: 1c56c0e905806b3b9407a1c180bf922993e04cd714cc100b89b24d0979e9b9c6d51eeedf00f7db9caf9d571fc5b210fc42c158f85a18963c23069c7566904e26
 Description: 基于MobileSubstrate的实用程序，允许开发人员向设置应用程序添加条目
 Name: PreferenceLoader
 Author: Dustin Howett <dustin@howett.net>
