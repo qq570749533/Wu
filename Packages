@@ -1814,18 +1814,18 @@ SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/liqlite/js.js
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
-Version: 7.5.0.1
+Version: 7.5.1
 Section: ★自用插件
 Maintainer: NeoFreeBird
-Installed-Size: 9656
+Installed-Size: 9610
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
 Filename: debs/com.dao.neofreebird.bht_7.3.2.1_iphoneos-arm64e.deb
-Size: 3613892
-MD5sum: 3e42cdeead4dfe1d4265dbb2661dae40
-SHA1: ae329070e7565116f1c1dbce14cd1db39463f96c
-SHA256: a1945f31c19417044715804d89d71b587cc45e92d61b5ecd099396be1687c8ad
-SHA512: bf39afd00ccd2d4fe6190a673cbaac295401afb34f9f6143add7416a2ad08582b43646c78a2ad196f2c79c0d66a6273a13bd213f6495c7bf50c104754627503e
+Size: 3626948
+MD5sum: 681f6d49c139ae74ea180f924459cb03
+SHA1: 5baa0cd766a9f7067d4202cb5b48d5b6a46fdeae
+SHA256: 487f89a3540a4c468374d0f52a70ae736f61239427da6e398b2951582734a0eb
+SHA512: 70da634a33d6e073363a4dba9375b26a21814514e15912e13566eb7a8253502c662f6479a91c8d102bec4bf4e58b77c0bcaff8d999e348aa5698a6fdd3f0f942
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(RootHide)
 Author: NeoFreeBird
