@@ -931,19 +931,19 @@ Author: b4db1r3
 
 Package: com.huayuarc.insulation
 Architecture: iphoneos-arm64e
-Version: 1.3.3
+Version: 1.3.4
 Section: 系统增强
 Maintainer: doimty
-Installed-Size: 2924
+Installed-Size: 1040
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.huayuarc.insulation
 Filename: debs/com.be-huge.insulation_1.3.1_iphoneos-arm64e.deb
-Size: 257812
-MD5sum: 77cc3e5f94b68b789b2ac8fc48a0e910
-SHA1: 08ce3e977765047d5d4f4352e522552b963ff451
-SHA256: dd54c422342750b13060175b1ea4b1b8c4148863fdaa54dc72149ba07f687f16
-SHA512: dbd19b10b4e0ad35b99fdc6335fc4bf30957bf7e111a96f5b63c1cd41989bf1a4c66616059b568aeaa4cb6cfaadb0df6930fb6b1f4697830db7af3cb98db9316
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Size: 127776
+MD5sum: 10c8e46e7b18ffb12a11834df72fd50f
+SHA1: 2f3e94648f5ed597a3f1d2e71784d51911b2d5b3
+SHA256: cff12b18bf1090e81dd40297dcfac64bd7e39598c26f4cbb47cea4f3454abc25
+SHA512: d56ef389c590e84a0ba8b9fc4928bc6e0e47f7ff38f3db87b7914c04d14da601a7a630fc169a58960c657acd0839e5d9a79ef862e16d42432b5389de27123ed3
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Hello 120Hz 帧率覆盖。
 Name: 解除温控
 Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
