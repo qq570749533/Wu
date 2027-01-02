@@ -1868,21 +1868,24 @@ Name: Reverie 中文版(RootHide)
 Author: Paisseon
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/reverie/js.json
 
-Package: com.dao.ryukgram
+Package: com.faroukbmiled.ryukgram
 Architecture: iphoneos-arm64e
-Version: 2.1.0
-Section: ★自用插件
+Version: 2.3.0
+Section: 社交应用
 Maintainer: Ryuk
+Installed-Size: 12204
 Depends: mobilesubstrate
-Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
+Replaces: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
 Filename: debs/com.dao.ryukgram_1.6.0_iphoneos-arm64e.deb
-Size: 20565512
-MD5sum: af80ec46a2bad50153f7792f001069e3
-SHA1: 37b900237a562362d8cdefce55243c2fe9b45555
-SHA256: 68353bbb4307c7f63694cb37f3f3ada808ebc70bc1d5124516a3cd25240f1115
-SHA512: 479a475f1e3f1bf11c013c6afad2de6b5d9c854d07f236af7eb32bfcfc0fa6c2b184dfde17adc084adb63967dc8dcdf3bb9c92539442c5f4b3f9a221364c7b7a
-Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
-Name: RyukGram(RootHide)
+Size: 37687848
+MD5sum: 77a276a317152fd1fa68e0cb8cec04a2
+SHA1: 350bf48957b44fac60a903a5c845e4f05e9232b7
+SHA256: a40eb99992900967cc06717c397886ddb3215f31daee5e9c3a6490ac60282fc3
+SHA512: 16fa112f76ce65687b043a02a964872fd001e0dde4f5d293b671aa991bfefbae51f1550862038002f5e44f79181f408bd9543adb6212f3f4d41d9ffdc71d031d
+Homepage: https://github.com/faroukbmiled/RyukGram
+Description: iOS上Instagram功能丰富的增强套件
+Name: RyukGram
 Author: Ryuk
 
 Package: com.dao.settingsrevamp
