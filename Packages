@@ -6104,17 +6104,17 @@ Author: Junhong
 
 Package: im.mjh.pressd.roothide
 Architecture: iphoneos-arm64e
-Version: 1.2.0
+Version: 1.3.2
 Section: 系统增强
 Maintainer: pressd
-Installed-Size: 532
-Depends: firmware (>= 15.0), preferenceloader, ellekit
+Installed-Size: 768
+Depends: firmware (>= 15.0), ellekit
 Filename: debs/im.mjh.pressd.roothide_1.0.0_iphoneos-arm64e.deb
-Size: 172114
-MD5sum: 1c1e11a55c7d7283b7cab01456a999c9
-SHA1: 636a33c24ca8d8573f7e0fbabcf90a648076394c
-SHA256: 839855979f869d515f187d62fb3b0015f5219988a41597e5171c9f865d7de2d2
-SHA512: 7f7df9e261482b3dfce0a16d556fbe9af2acd8a4cd9ad737c2ea72d4092c3470c42e552e58ed40106aef1c35010a47c1a3e674c857b16574eca745f5fb2837f0
+Size: 347372
+MD5sum: f6bb3e0f20cbfe56556eb364b27d7558
+SHA1: 00adcaa9f9189a39178790966b3bfb1ec1579951
+SHA256: 9ac16dfbc2d8ffce2e505e74c8406623fb9e99e702ff587e6b6090c24eea2fce
+SHA512: c0c2ca6710c72d7a23419a7a8b2828a5a2c0c0d8de3d117b98df2360e1acf155914b06ca97ca89100752766be5fcc3595edc3e081f813cb3cdae8234de894884
 Description: 在相册中手动压缩视频与图片（支持实况照片和动图），提供多档体积预估与自定义参数。 / 使用大小估算和自定义设置在“照片”中手动压缩视频、照片、实况照片和动画 GIF。
 Name: pressd (Roothide)
 
