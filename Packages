@@ -3679,11 +3679,11 @@ Maintainer: opa334 <opa334@protonmail.com>
 Installed-Size: 608
 Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
 Filename: debs/com.opa334.choicy_1.5.4-3_iphoneos-arm64e.deb
-Size: 108080
-MD5sum: 803115ce25b7b80a7b026cdd4524e27c
-SHA1: fb421a88b3d207928988bcf3d3c5c2609d7066e5
-SHA256: 23747c21d4fd2b5fe963bea59bf8d2938176cbf4b705c9bdcde84ab67ec30785
-SHA512: d4bfa8d7820ded2389075a6e86f816dcdb3429272f08caf2190924a06d5f2d325b917c3990308b021af4d777c1c90abbe01d188aff1fc43cc2ba7dcdac7e4acc
+Size: 108012
+MD5sum: a36258b1c82778c9701acf6595ba2ac4
+SHA1: 7fc4741903e44a75addade6dd044c79933b63af6
+SHA256: dca9df987fd52676567e5becf6e6fc32eeb69114a588194141d7cf197559bffa
+SHA512: caf735164e2bc11d0128d33588dd31d8259db658d5eae82ba2828187b96884d534156293f77ae5fe21009fbfa539e4396738d9c9d122357d2704a511f341b930
 Description: 高级调整配置！可单独为每个应用程序启用/禁用插件。
 Name: Choicy
 Depiction: https://opa334.github.io/depic/Choicy/index.html
