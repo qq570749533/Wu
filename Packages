@@ -21,14 +21,14 @@ Architecture: iphoneos-arm64e
 Version: 3.1-1
 Section: ★自研二改
 Maintainer: evgeniy558
-Installed-Size: 2380
+Installed-Size: 1517
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
 Filename: debs/ControlCenter18_汉化版(3).deb
-Size: 368952
-MD5sum: 707fd013287fc50e1625368eb07c1827
-SHA1: 785403709dba0347a651c40b5c302066b927e0e0
-SHA256: 97028a114a6055ae6cd6eac7f19d87ff0fd4f261ac547b4a01e68632c09fd8a4
-SHA512: 6a966c95a4bd58428854d6409b9a51c0fd5f14ba637cb32e0efa5a47be6df89ea92cb6259f3bf81de4c1cd1515693389c969ec45596bd45b47c11823392e7198
+Size: 368872
+MD5sum: 4fd68e8eb9bf2d703fc8817d4385f621
+SHA1: 1f260c6fdc41a5f15996256a1988922ef72b4adf
+SHA256: 13db527a4b455edcfc2e8dd2692d9947e292165ac9252e9ece6b66bcfb58d528
+SHA512: 93e1dc636d0ebc056e78122cc6a85a6c609a3e6d106b95302fa3efecf05e32e32b495c088c2ebe138d5ec47c6b1d66e048e00020953f89d4e2803801d9d85f24
 Description: 将iOS18风格的完整控制中心带到iOS16和17。
 Name: ControlCenter18
 Author: evgeniy558
